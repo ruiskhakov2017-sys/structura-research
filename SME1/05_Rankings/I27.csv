@@ -1,0 +1,2 @@
+﻿problem_id,problem,grade,score,known_weight,cases,source_ids,basis,measure
+P269AFEEE,Медленная реализация удлиняет хранение и задерживает возврат денег,B,38.6,28,R036,"RU031, RU032",Увеличение срока хранения подтверждено разными бизнесами,38.6

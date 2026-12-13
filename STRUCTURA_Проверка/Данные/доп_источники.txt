@@ -1,0 +1,15 @@
+38|katalog|AI56 · интегратор|Предлагает скрипты вёрстки каталогов из Excel. Отдельно проверить выгрузку из 1С.|https://ai56.ru/indesign.html
+40|swin|СуперОкна|Обмен с 1С, текстовыми файлами и Excel. Нестандартные ведомости требуют теста.|https://www.superokna.ru/faq/
+70|moving|Профи Переезд · услуга|Предусмотрена оценка переезда по фото или видео. Не доказательство автоматического расчёта.|https://profipereezd.ru/stoimost/otsenka-pereezda
+71|auta1|AutoTrader · калькулятор|Пример расчёта привоза машины с логистикой и пошлинами. Условия встраивания неизвестны.|https://autotrader.ru/calculator/
+75|rentv|Retrace · сторонний ориентир|Механика поиска велосипедов по объявлениям. Не российское решение для проката спецтехники.|https://retrace.bike/ru/
+111|docz1|CheckAIMed|Поставщик заявляет предварительную проверку реестров ОМС и ДМС. Эффективность независимо не установлена.|https://serv-med.ru/checkaimed/
+117|snx|Здраво|Цифровой дневник и маршрутные листы ухода. Голосовой режим не проверен.|https://xn--b1adcidzqardbm3jua9b.xn--p1ai/
+125|aa1|1С Розница и УНФ|ABC-анализ по выручке, анализ запасов, расчёт потребности и оборачиваемости.|https://torg.1c.ru/articles/instrumenty-na-baze-1s-roznitsy-i-1s-unf-dlya-uderzhaniya-klientov-i-stimulirovaniya-prodazh/
+125|bes|1С Салон красоты|Поступление и списание материалов по калькуляции услуги.|https://solutions.1c.ru/catalog/beauty-salon/features
+126|warr2|Инструкция к товару · пример|Для электронной гарантии использована ссылка по QR. Это не разрешение на продвижение вне площадки.|https://main-cdn.sbermegamarket.ru/hlr-system/-20/418/015/442/612/30/600021905566bi01.pdf#page=17
+137|cook|iikoChain · руководство 6.0|В карточках предусмотрено указание групп аллергенов. Нужна проверка действующей редакции и данных.|https://rapid.iiko.ru/userguide/6.0/RU_iikoChain_6.0.pdf#page=100
+139|shop|Shopify · другой рынок|Самостоятельное оформление клиентом заявки на возврат и её рассмотрение.|https://help.shopify.com/en/manual/fulfillment/managing-orders/returns/self-serve-returns
+150|prs1|Muck Rack · другой рынок|Отслеживание изменений мест работы журналистов из списка. Это не анализ всех статей.|https://help.muckrack.com/en/articles/3790952-journalist-job-updates
+157|enru1|яЭнергетик|Сбор данных и графики профиля мощности. Не подтверждение расчёта тарифных альтернатив.|https://help.yaenergetik.ru/ascue/
+166|eduq2|Yandex Cloud · формат обучения|Пример практических интенсивов с обратной связью. Это не проверка рыночной цены практикума.|https://yandex.cloud/ru/training/intensives

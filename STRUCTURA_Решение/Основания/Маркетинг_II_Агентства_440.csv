@@ -1,0 +1,441 @@
+﻿Код агентства;Агентство;Домены;Адреса;Страна;Страницы;Снимки;Наблюдения;Статус
+W1-01;LeftClick AI;1;https://leftclick.ai/;США/Канада;20;13;1;Частично
+W1-02;Axe Automation;1;https://www.axeautomation.co/;США;8;12;2;Частично
+W1-03;XRay.Tech;1;https://www.xray.tech/;США;30;16;1;Частично
+W1-04;LowCode Agency;1;https://www.lowcode.agency/;США/ЛатАм;98;17;1;Частично
+W1-05;Markovate;1;https://markovate.com/;США/Канада/Индия;158;38;1;Частично
+W1-06;Goji Labs;1;https://gojilabs.com/;США;135;34;1;Частично
+W1-07;LuMay AI;1;https://lumay.ai/;США/Великобритания;85;34;1;Частично
+W1-08;CloudMotiv;1;https://cloudmotiv.ai/;США;85;45;1;Частично
+W1-09;SuperDupr;1;https://superdupr.com/;США;80;33;1;Частично
+W1-10;Zyene;1;https://zyene.com/;США;19;30;2;Частично
+W1-11;Autoesta;1;https://www.autoesta.com/;США;153;56;1;Частично
+W1-12;CustomAI Studio;1;https://customaistudio.io/;США;63;29;1;Частично
+W1-13;RevPartners;1;https://revpartners.io/;США;38;25;1;Частично
+W1-14;The Kiln;1;https://www.thekiln.com/;США;14;13;1;Частично
+W1-15;Understory Agency;1;https://www.understoryagency.com/;США;14;23;1;Частично
+W1-16;ColdIQ / Frontal;1;https://www.coldiq.com/;США/Европа;484;28;1;Частично
+W1-17;Makeitfuture;1;https://www.makeitfuture.com/;Румыния/ЕС/Британия;183;55;2;Частично
+W1-18;Margins;1;https://margins.agency/;Европа/Великобритания;51;40;1;Частично
+W1-19;Brainpool AI;1;https://brainpool.ai/;Великобритания;0;0;0;Недоступно
+W1-20;Goodspeed Studio;1;https://www.goodspeed.studio/;Великобритания;109;35;1;Частично
+W1-21;Ovidius AI;1;https://ovidius.ai/;Нидерланды/ЕС/США;63;40;1;Частично
+W1-22;ennoia GmbH;1;https://ennoia.ai/;Германия;7;6;1;Частично
+W1-23;Flowlyn;1;https://flowlyn.com/;ЕС/Германия;49;26;1;Частично
+W1-24;elasticbrains (n8n-agentur.de);1;https://www.elasticbrains.de/;Германия;96;39;2;Частично
+W1-25;Unlocking Tech;1;https://www.unlockingtech.com/;Португалия/Европа;110;42;1;Частично
+W1-26;&act (andact.io);1;https://andact.io/;Германия/Австрия;31;20;1;Частично
+W1-27;AI Heroes;1;https://aiheroes.io/;Нидерланды;48;29;1;Частично
+W1-28;Nebor;1;https://www.nebor.ai/;Нидерланды;276;29;1;Частично
+W1-29;LeadGem;1;https://leadgem.nl/;Нидерланды;11;16;1;Частично
+W1-30;Addepto;1;https://addepto.com/;Польша;89;31;1;Частично
+W1-31;PinscherCRM;1;https://pinschercrm.ru/;Россия, Нижний Новгород;50;40;3;Частично
+W1-32;СОЛЬ;1;https://saltpro.ru/;Россия, СПб/Москва;34;45;6;Частично
+W1-33;Off Group;1;https://off-group.com/;Россия, СПб;29;22;1;Частично
+W1-34;Vitamin C;1;https://vitamine-c.ru/;Россия, МО;66;41;1;Частично
+W1-35;Softwarecenter;1;https://softwarecenter.ru/;Россия, Москва;92;48;1;Частично
+W1-36;2UP / Ragia;2;https://2-up.ru/ https://ragia.ru/;Россия, Ростов-на-Дону;33;26;2;Частично
+W1-37;Adeptum;1;https://adeptum.ru/;Россия, Смоленск/Москва;30;23;1;Частично
+W1-38;Doubletapp;1;https://doubletapp.ai/;Россия, Екатеринбург;47;22;1;Частично
+W1-39;Spectr;1;https://spectr.dev/;Россия, Пермь/Москва;47;28;1;Частично
+W1-40;R77 AI;1;https://r77.ai/;Россия, Москва;31;34;2;Частично
+W1-41;VibeLab;1;https://vibelab.ru/;Россия, СПб;91;37;1;Частично
+W1-42;BotCreators;1;https://botcreators.ru/;Россия, Москва;1;5;2;Частично
+W1-43;ChatLabs;1;https://chatlabs.ru/;Россия, Москва/Смоленск;46;25;2;Частично
+W1-44;V-AI Labs;1;https://v-ai-labs.ru/;Россия, Москва;15;16;1;Частично
+W1-45;i-ERP (РМС24);1;https://i-erp.ru/;Россия, Москва;18;28;1;Частично
+W1-46;ТУРБО (КОНСИСТ / ЛАНИТ);1;https://turbosolution.ru/;Россия, Москва;21;15;1;Частично
+W1-47;Yashcher («Ящер»);1;https://yashcher.com/;Казахстан, Алматы;13;16;2;Частично
+W2-01-01;Ailean;1;https://ailean.ru/;Россия;21;19;3;Частично
+W2-01-02;Dev-Bot («Дев-бот»);1;https://dev-bot.su/;Россия;99;64;6;Частично
+W2-01-03;AI Система (AI Sistema);1;https://aisistema.ru/;Россия;6;18;4;Частично
+W2-01-04;Noltis;1;https://noltis.ru/;Россия;127;44;4;Частично
+W2-01-05;NeuralOps;1;https://neuralops.ru/;Россия;55;50;2;Частично
+W2-01-06;Нейро Альянс (Neyro Alliance);1;https://neyroalliance.ru/;Россия;5;12;1;Частично
+W2-01-07;Do Digital;1;https://dodigital.ru/;Россия;16;28;1;Частично
+W2-01-08;КОД9 (Code9);1;https://code9.studio/;Россия;30;22;1;Частично
+W2-01-09;FirstDev Studio;1;https://firstdevstudio.com/;Россия;16;22;1;Частично
+W2-01-10;AVAT («Студия Ават»);1;https://avat.studio/;Россия;88;60;1;Частично
+W2-01-11;WebSeed / AI Агентство;2;https://webseed.ru/ https://ai-agentstvo.ru/;Россия;127;80;1;Частично
+W2-01-12;Airassvet (студия В. Ломтева);1;https://airassvet.ru/;Россия;4;15;3;Частично
+W2-01-13;NWIRE («Энвайр Профешнл»);1;https://nwire.ru/;Россия;14;10;1;Частично
+W2-01-14;3owls;1;https://3owls.ru/;Россия;175;37;1;Частично
+W2-01-15;Insight AI;1;https://insightai.ru/;Россия;1;3;1;Частично
+W2-01-16;Epsilon Metrics;1;https://epsilonmetrics.ru/;Россия;11;17;1;Частично
+W2-01-17;OSMI IT (OSMI AI);1;https://osmi-it.ru/;Россия;47;8;1;Частично
+W2-01-18;Lia AI («Лия»);1;https://lia.chat/;Россия;26;31;1;Частично
+W2-01-19;AIDA Tech;1;https://aidatech.pro/;Россия;15;12;1;Частично
+W2-01-20;Salyev IT Group;1;https://salyev-group.ru/;Россия;49;37;1;Частично
+W2-01-21;Secret Agents;1;https://secret-agents.ru/;Россия;45;28;1;Частично
+W2-01-22;KT.Team;1;https://kt-team.ru/;Россия;326;87;5;Частично
+W2-01-23;KTS;1;https://kts.tech/;Россия;31;27;1;Частично
+W2-01-24;Атвинта (Atwinta);1;https://atwinta.ru/;Россия;115;30;1;Частично
+W2-01-25;Аспирити (Aspirity);1;https://aspirity.ru/;Россия;97;51;1;Частично
+W2-01-26;EORA;1;https://eora.ru/;Россия;14;15;1;Частично
+W2-01-27;Cleverbots;1;https://cleverbots.ru/;Россия;69;43;1;Частично
+W2-01-28;VVERH.DIGITAL;1;https://vverh.digital/;Россия;38;27;1;Частично
+W2-01-29;Oxem;1;https://oxem.ru/;Россия;31;9;1;Частично
+W2-01-30;Unistory;1;https://unistory.app/;Россия;78;34;1;Частично
+W2-02-01;AiSol;1;https://aisol.kz/;Казахстан;43;46;6;Частично
+W2-02-02;Azamat.ai;1;https://azamat.ai/;Казахстан;52;31;6;Частично
+W2-02-03;ИИ.KZ;1;https://ии.kz/;Казахстан;16;24;1;Частично
+W2-02-04;Buzinov.tech;1;https://buzinov.tech/;Казахстан;67;48;1;Частично
+W2-02-05;SAV AI;1;https://savai.kz/;Казахстан;5;9;1;Частично
+W2-02-06;Koktem-AI;1;https://koktem-ai.kz/;Казахстан;17;15;1;Частично
+W2-02-07;Technokod;1;https://technokod.kz/;Казахстан;40;28;1;Частично
+W2-02-08;NeuroX AI;1;https://neurox.asia/;Казахстан;1;4;1;Частично
+W2-02-09;ININ (Intellect Innovations);1;https://inin.kz/;Казахстан;20;15;1;Частично
+W2-02-10;Aspan Digital;1;https://aspandigital.kz/;Казахстан;17;17;1;Частично
+W2-02-11;Aspex (Aspex AI);1;https://aspex.kz/;Казахстан;23;25;1;Частично
+W2-02-12;OpenSky (OSN.KZ);1;https://osn.kz/;Казахстан;40;34;1;Частично
+W2-02-13;Serp.kz;1;https://serp.kz/;Казахстан;1;6;1;Частично
+W2-02-14;Appify KZ;1;https://appify.kz/;Казахстан;14;16;2;Частично
+W2-02-15;PLAVNO;1;https://plavno.io/;Казахстан;5;9;1;Частично
+W2-03-01;JS Global;1;https://jsglobal.by/;Беларусь;46;39;5;Частично
+W2-03-02;Martin LAB;1;https://martinlab.by/;Беларусь;21;21;1;Частично
+W2-03-03;Проект Андрея Цыгана (atsyhan.by);1;https://atsyhan.by/;Беларусь;4;11;2;Частично
+W2-03-04;AI 24 (ООО «АИ 24»);1;https://ai24.by/;Беларусь;5;7;1;Частично
+W2-03-05;KUKI Agency;1;https://kuki.agency/;Беларусь;41;12;1;Частично
+W2-03-06;Glanit;1;https://glanit.by/;Беларусь;36;40;2;Частично
+W2-03-07;Berezovski.by;1;https://berezovski.by/;Беларусь;22;15;1;Частично
+W2-03-08;PRAS;1;https://pras.by/;Беларусь;117;32;1;Частично
+W2-03-09;Веб ВИКИ (Webviki);1;https://webviki.by/;Беларусь;77;26;1;Частично
+W2-03-10;Akveo;1;https://www.akveo.com/;Беларусь;181;69;1;Частично
+W2-03-11;XB Software;1;https://xbsoftware.com/;Беларусь;137;46;1;Частично
+W2-03-12;Belitsoft;1;https://belitsoft.com/;Беларусь;0;0;0;Недоступно
+W2-04-01;2V Automation;1;https://www.2vautomation.ai/;США;34;29;4;Частично
+W2-04-02;Streamline Agency;1;https://streamlineagency.ai/;США;17;16;1;Частично
+W2-04-03;Forgent Systems;1;https://www.forgentsystems.com/;США;58;24;2;Частично
+W2-04-04;Workiflow;1;https://www.workiflow.com/;США;118;35;1;Частично
+W2-04-05;Connex Digital;1;https://connex.digital/;США;28;0;1;Частично
+W2-04-06;Flow Digital;1;https://flow.digital/;США;32;25;1;Частично
+W2-04-07;Ace Workflow;1;https://aceworkflow.io/;США;54;38;1;Частично
+W2-04-08;Optimize IS;1;https://optimizeis.com/;США;27;21;1;Частично
+W2-04-09;Paramint;1;https://paramint.ai/;США;19;18;1;Частично
+W2-04-10;Stradia Partners;1;https://stradiapartners.com/;США;1;4;1;Частично
+W2-04-11;Buildberg;1;https://buildberg.co/;США;8;16;1;Частично
+W2-04-12;BrainBox Automations;1;https://www.brainboxautomations.com/;США;63;23;1;Частично
+W2-04-13;Esipick;1;https://esipick.tech/;США;59;31;2;Частично
+W2-04-14;Agent Architects;1;https://agentarchitects.io/;США;9;15;1;Частично
+W2-04-15;AutoDrive Systems;1;https://autodrivesystems.com/;США;3;6;1;Частично
+W2-04-16;SwiftBiz;1;https://www.swiftbiz.ai/;США;40;34;1;Частично
+W2-04-17;Amplence;1;https://amplence.com/;США;36;34;1;Частично
+W2-04-18;Metacto;1;https://metacto.com/;США;400;60;1;Частично
+W2-04-19;EdgeFirm;1;https://www.edgefirm.io/;США;109;62;1;Частично
+W2-04-20;RTS Labs;1;https://rtslabs.com/;США;69;31;1;Частично
+W2-04-21;Authority AI;1;https://authorityai.ai/;США;4;7;1;Частично
+W2-04-22;Uniamos;1;https://uniamos.com/;США;14;10;1;Частично
+W2-04-23;Clear Pilot Consulting;1;https://clearpilotconsulting.com/;США;21;23;1;Частично
+W2-04-24;NineTwoThree AI Studio;1;https://ninetwothree.co/;США;114;29;1;Частично
+W2-04-25;FullFunnel;1;https://fullfunnel.co/;США;27;15;1;Частично
+W2-04-26;RevOps HQ;1;https://revopshq.com/;США;108;48;1;Частично
+W2-04-27;Go Nimbly;1;https://gonimbly.com/;США;5;10;1;Частично
+W2-04-28;SoftSnow;1;https://softsnow.ai/;США;31;11;1;Частично
+W2-04-29;OperatorZero;1;https://operatorzero.ai/;США;47;24;1;Частично
+W2-04-30;HatchWorks AI;1;https://hatchworks.com/;США;61;35;1;Частично
+W2-05-01;Flowio;1;https://www.flowio.co.uk/;Великобритания;2;0;2;Частично
+W2-05-02;Solvaa;1;https://www.solvaa.co.uk/;Великобритания;13;16;1;Частично
+W2-05-03;Flowmondo;1;https://www.flowmondo.com/;Великобритания;0;0;0;Недоступно
+W2-05-04;AImpress;1;https://ai-impress.com/;Великобритания;14;16;1;Частично
+W2-05-05;Aristral;1;https://aristral.com/;Великобритания;62;27;1;Частично
+W2-05-06;Ampliflow;1;https://ampliflow.ai/;Великобритания;61;40;1;Частично
+W2-05-07;FlowGenix Automations;1;https://flowgenixautomations.com/;Великобритания;22;21;1;Частично
+W2-05-08;Luhhu;1;https://luhhu.com/;Великобритания;3;5;1;Частично
+W2-05-09;The AI Consultancy;1;https://theaiconsultancy.ai/;Великобритания;56;43;1;Частично
+W2-05-10;Automaly;1;https://automaly.io/;Великобритания;16;30;1;Частично
+W2-05-11;CodeLeap;1;https://codeleap.co.uk/;Великобритания;142;47;1;Частично
+W2-05-12;Ronins;1;https://www.ronins.co.uk/;Великобритания;37;25;1;Частично
+W2-05-13;Steer73;1;https://steer73.com/;Великобритания;39;17;1;Частично
+W2-05-14;&above;1;https://andabove.com/;Великобритания;15;15;1;Частично
+W2-05-15;Digital Souls Studios;1;https://thedigitalsouls.com/;Великобритания;12;11;1;Частично
+W2-05-16;Deeper Insights;1;https://deeperinsights.com/;Великобритания;30;33;1;Частично
+W2-05-17;Fuzzy Labs;1;https://fuzzylabs.ai/;Великобритания;30;17;1;Частично
+W2-05-18;Magora (Thinking Fish Ltd);1;https://magora-systems.com/;Великобритания;91;55;1;Частично
+W2-05-19;Advanced Client;1;https://advancedclient.io/;Великобритания;21;20;1;Частично
+W2-05-20;Six & Flow;1;https://www.sixandflow.com/;Великобритания;50;31;1;Частично
+W2-05-21;Digital Litmus;1;https://www.digitallitmus.com/;Великобритания;26;21;1;Частично
+W2-06-01;Symplytics;1;https://symplytics.com/;Канада;33;21;1;Частично
+W2-06-02;The Automators;1;https://theautomators.ai/;Канада;551;39;5;Частично
+W2-06-03;MAKEITFLOW;1;https://makeitflow.ca/;Канада;6;9;1;Частично
+W2-06-04;The Penguin Group;1;https://thepenguin.group/;Канада;28;21;1;Частично
+W2-06-05;Sodelia;1;https://sodelia.ca/;Канада;45;35;1;Частично
+W2-06-06;The Automation Company;1;https://theautomation.ca/;Канада;45;28;1;Частично
+W2-06-07;HypeStudio;1;https://hypestudio.org/;Канада;52;36;1;Частично
+W2-06-08;Salient AI;1;https://salientai.ca/;Канада;94;42;1;Частично
+W2-06-09;NOVAIO;1;https://novaio.ca/;Канада;21;15;1;Частично
+W2-06-10;Mihron AI;1;https://mihronai.ca/;Канада;52;42;1;Частично
+W2-06-11;Applure;1;https://applure.ca/;Канада;16;12;1;Частично
+W2-06-12;PacificAI Systems;1;https://pacificai.systems/;Канада;59;46;1;Частично
+W2-06-13;Compass AI Group;1;https://compassaigroup.com/;Канада;29;40;5;Частично
+W2-06-14;Vanwebdev LTD;1;https://vanwebdev.ca/;Канада;35;19;1;Частично
+W2-06-15;ITwill Solutions;1;https://itwill.ca/;Канада;29;22;1;Частично
+W2-06-16;IISTEC Inc.;1;https://iistec.ca/;Канада;108;49;1;Частично
+W2-06-17;EZAT Technology;1;https://ezat.io/;Канада;32;18;1;Частично
+W2-06-18;Proxen;1;https://proxen.ca/;Канада;58;23;1;Частично
+W2-06-19;DigiBenders;1;https://digibenders.com/;Канада;74;27;1;Частично
+W2-07-01;Flowtivity;1;https://flowtivity.ai/;Австралия;13;21;1;Частично
+W2-07-02;Fruition;1;https://fruitionservices.io/;Австралия;13;31;1;Частично
+W2-07-03;Osher Digital;1;https://osher.com.au/;Австралия;614;50;3;Частично
+W2-07-04;NexFlow;1;https://nex-flow.io/;Австралия;54;22;1;Частично
+W2-07-05;Agility HQ;1;https://agilityhq.au/;Австралия;17;15;1;Частично
+W2-07-06;FUZN;1;https://fuzn.com.au/;Австралия;71;34;1;Частично
+W2-07-07;AI Lab Australia;1;https://www.ailabaustralia.com/;Австралия;270;28;1;Частично
+W2-07-08;AI Automation Agency (AIAA);1;https://aiautomationagency.com.au/;Австралия;1;5;1;Частично
+W2-07-09;Digitalon AI;1;https://digitalon.ai/;Австралия;34;14;1;Частично
+W2-07-10;Get In The Cloud;1;https://getinthecloud.com.au/;Австралия;36;26;1;Частично
+W2-07-11;Yes AI (YesAI Automation);1;https://yesai.au/;Австралия;265;52;1;Частично
+W2-07-12;Aivy Automations;1;https://aivy.com.au/;Австралия;63;52;1;Частично
+W2-07-13;Lightning Ventures;1;https://www.lightningventures.com.au/;Австралия;90;46;1;Частично
+W2-07-14;AI4Tradies;1;https://ai4tradies.au/;Австралия;0;0;0;Недоступно
+W2-07-15;Advancer (The AI Agency);1;https://www.advancer.com.au/;Австралия;38;24;1;Частично
+W2-07-16;Team 400;1;https://team400.ai/;Австралия;67;35;1;Частично
+W2-07-17;BamLabs;1;https://www.bamlabs.ai/;Австралия;10;7;1;Частично
+W2-07-18;Neighbourhood;1;https://www.nbh.co/;Австралия;17;0;1;Частично
+W2-07-19;Quantana;1;https://quantana.com.au/;Австралия;82;38;1;Частично
+W2-08-01;Prozessgesteuert;1;https://prozessgesteuert.de/;Германия;92;21;1;Частично
+W2-08-02;Context Studios;1;https://contextstudios.ai/;Германия;176;34;1;Частично
+W2-08-03;NordFlux;1;https://nordflux.de/;Германия;115;35;1;Частично
+W2-08-04;Xmethod;1;https://xmethod.de/;Германия;76;19;1;Частично
+W2-08-05;8awake GmbH;1;https://www.8awake.com/;Германия;0;0;0;Недоступно
+W2-08-06;TK-Agency.dev;1;https://tk-agency.dev/;Германия;27;15;1;Частично
+W2-08-07;KI Agentur (Sequator);1;https://ki-agentur.com/;Германия;6;11;1;Частично
+W2-08-08;9x (nx UG);1;https://go9x.com/;Германия;19;18;1;Частично
+W2-08-09;Sailrs GmbH;1;https://sailrs.io/;Германия;90;30;1;Частично
+W2-08-10;DigiRift GmbH;1;https://digirift.com/;Германия;22;22;1;Частично
+W2-08-11;BLAID GmbH;1;https://www.blaid.eu/;Германия;16;11;1;Частично
+W2-08-12;hAiner GmbH;1;https://hainer.io/;Германия;5;8;1;Частично
+W2-08-13;InnoGE GmbH;1;https://innoge.de/;Германия;18;21;1;Частично
+W2-08-14;dida;1;https://dida.do/;Германия;89;35;1;Частично
+W2-08-15;KI-Helden;1;https://www.ki-helden.net/;Германия;63;46;1;Частично
+W2-08-16;Future AI Solutions;1;https://futureaisolutions.de/;Германия;2;0;1;Частично
+W2-08-17;Voisento;1;https://voisento.de/;Германия;12;13;1;Частично
+W2-08-18;Mandanten.KI;1;https://mandanten.ki/;Германия;9;15;1;Частично
+W2-08-19;simon&co;1;https://simonand.co/;Германия;12;10;1;Частично
+W2-08-20;AutomateDemand;1;https://www.automatedemand.com/;Германия;14;12;1;Частично
+W2-09-01;ALPENIQ;1;https://alpeniq.ch/;Швейцария;50;37;1;Частично
+W2-09-02;vant.ch;1;https://vant.ch/;Швейцария;15;11;1;Частично
+W2-09-03;Weissmann AI;1;https://weissmann.ai/;Швейцария;91;38;1;Частично
+W2-09-04;INFLECT;1;https://inflect.ch/;Швейцария;30;19;1;Частично
+W2-09-05;NexaLab;1;https://nexa-lab.ch/;Швейцария;24;19;1;Частично
+W2-09-06;Finalyn;1;https://finalyn.ch/;Швейцария;9;12;1;Частично
+W2-09-07;Olai Interactive;1;https://olai.com/;Швейцария;32;20;1;Частично
+W2-09-08;VIDARO;1;https://vidaro.ch/;Швейцария;7;8;1;Частично
+W2-09-09;Evoya AI (Avaia);1;https://evoya.ai/;Швейцария;167;64;1;Частично
+W2-09-10;AlpineAI;1;https://alpineai.ch/;Швейцария;20;10;1;Частично
+W2-09-11;Swiss Digital Science;1;https://www.swissdigitalscience.ch/;Швейцария;18;16;1;Частично
+W2-09-12;AETHER Digital;1;https://aetherdigital.ch/;Швейцария;48;19;1;Частично
+W2-09-13;smartive AG;1;https://smartive.ch/;Швейцария;129;27;1;Частично
+W2-09-14;Realization Zone;1;https://realization.zone/;Швейцария;25;29;1;Частично
+W2-09-15;NORDFABRIK AG;1;https://nordfabrik.ch/;Швейцария;23;19;1;Частично
+W2-10-01;modernagents;1;https://modernagents.ai/;Австрия;34;24;4;Частично
+W2-10-02;Provem AI;1;https://provem.ai/;Австрия;56;18;1;Частично
+W2-10-03;automatisierung.at;1;https://automatisierung.at/;Австрия;29;24;2;Частично
+W2-10-04;Zagnex;1;https://zagnex.com/;Австрия;9;17;1;Частично
+W2-10-05;Agency28;1;https://agency28.eu/;Австрия;22;19;1;Частично
+W2-10-06;AI Direkt;1;https://aidirekt.at/;Австрия;4;7;1;Частично
+W2-10-07;AI Innovation;1;https://ainnovation.at/;Австрия;2;5;1;Частично
+W2-10-08;WILHELM MEDIA;1;https://wilhelm-media.at/;Австрия;17;20;1;Частично
+W2-10-09;Xolvix;1;https://xolvix.ai/;Австрия;6;8;1;Частично
+W2-10-10;Dotbite;1;https://dotbite.at/;Австрия;60;36;1;Частично
+W2-10-11;Waterglass;1;https://www.waterglass.ai/;Австрия;34;16;1;Частично
+W2-10-12;Soverius AI;1;https://soverius.ai/;Австрия;24;18;1;Частично
+W2-10-13;psquared;1;https://psquared.dev/;Австрия;14;10;1;Частично
+W2-10-14;Ahoi Kapptn!;1;https://ahoikapptn.com/;Австрия;66;26;1;Частично
+W2-10-15;Wavect;1;https://wavect.io/;Австрия;259;57;1;Частично
+W2-10-16;holzweg;1;https://holzweg.com/;Австрия;48;12;1;Частично
+W2-10-17;Clickservice;1;https://clickservice.at/;Австрия;53;26;1;Частично
+W2-10-18;Vivid Planet;1;https://vivid-planet.com/;Австрия;39;16;1;Частично
+W2-11-01;n8n Solutions;1;https://n8nsolutions.nl/;Нидерланды;36;35;6;Частично
+W2-11-02;NinA AI;1;https://nina-ai.nl/;Нидерланды;112;51;1;Частично
+W2-11-03;NEXTRIQ;1;https://nextriq.nl/;Нидерланды;125;44;1;Частично
+W2-11-04;Montari;1;https://www.montari.nl/;Нидерланды;36;23;1;Частично
+W2-11-05;Sevenai;1;https://sevenai.nl/;Нидерланды;55;32;1;Частично
+W2-11-06;Tamboer AI;1;https://tamboerai.nl/;Нидерланды;36;21;1;Частично
+W2-11-07;SynAI;1;https://synai.eu/;Нидерланды;48;20;1;Частично
+W2-11-08;iReclam;1;https://ireclam.nl/;Нидерланды;60;42;1;Частично
+W2-11-09;AIFAIS;1;https://www.aifais.com/;Нидерланды;16;14;1;Частично
+W2-11-10;Productized;1;https://productized.nl/;Нидерланды;1;3;1;Частично
+W2-11-11;Crux Digits;1;https://cruxdigits.nl/;Нидерланды;141;39;1;Частично
+W2-11-12;Codelevate;1;https://codelevate.com/;Нидерланды;78;38;1;Частично
+W2-11-13;What's Next;1;https://whatsnext-ai.com/;Нидерланды;65;28;1;Частично
+W2-11-14;AI Wolf;1;https://aiwolf.nl/;Нидерланды;1;4;1;Частично
+W2-11-15;NedDev;1;https://neddev.com/;Нидерланды;58;18;1;Частично
+W2-11-16;Green Creatives;1;https://greencreatives.nl/;Нидерланды;69;25;1;Частично
+W2-11-17;Flux Revenue;1;https://www.fluxrevenue.com/;Нидерланды;1;3;1;Частично
+W2-11-18;closed:in;1;https://www.closedin.io/;Нидерланды;31;21;1;Частично
+W2-12-01;Flowful AI;1;https://flowful.ai/;Бельгия;0;0;0;Недоступно
+W2-12-02;VNCK;1;https://vnck.be/;Бельгия;16;11;1;Частично
+W2-12-03;ScaleOps;1;https://scaleops.be/;Бельгия;3;7;1;Частично
+W2-12-04;Autonoom;1;https://autonoom.ai/;Бельгия;26;13;1;Частично
+W2-12-05;CAIKMO;1;https://caikmo.be/;Бельгия;12;9;1;Частично
+W2-12-06;ClickForest;1;https://clickforest.com/;Бельгия;81;35;1;Частично
+W2-12-07;Hugarro;1;https://hugarro.be/;Бельгия;37;34;1;Частично
+W2-12-08;Aïves Consulting;1;https://aivesconsulting.com/;Бельгия;24;12;1;Частично
+W2-12-09;Faktion;1;https://www.faktion.com/;Бельгия;149;32;1;Частично
+W2-12-10;Sagacify;1;https://www.sagacify.com/;Бельгия;1;4;1;Частично
+W2-12-11;Brainjar;1;https://brainjar.ai/;Бельгия;31;28;1;Частично
+W2-12-12;B12 Consulting;1;https://www.b12-consulting.com/;Бельгия;67;24;1;Частично
+W2-12-13;Superlinear;1;https://superlinear.tech/;Бельгия;2;8;1;Частично
+W2-12-14;iterates;1;https://iterates.be/;Бельгия;153;30;1;Частично
+W2-12-15;KERN-IT;1;https://kern-it.be/;Бельгия;106;39;1;Частично
+W2-12-16;Zenjoy;1;https://zenjoy.be/;Бельгия;61;27;1;Частично
+W2-13-01;Agence Scroll;1;https://agence-scroll.com/;Франция;57;27;1;Частично
+W2-13-02;Hyperstack;1;https://hyperstack.studio/;Франция;53;28;1;Частично
+W2-13-03;Tandem;1;https://wearetandem.ai/;Франция;41;31;1;Частично
+W2-13-04;Waimia;1;https://waimia.com/;Франция;190;41;1;Частично
+W2-13-05;NoxCod;1;https://noxcod.com/;Франция;53;23;1;Частично
+W2-13-06;Naotech;1;https://naotech.io/;Франция;9;10;1;Частично
+W2-13-07;Contournement;1;https://contournement.io/;Франция;16;15;1;Частично
+W2-13-08;turnK;1;https://turnk.co/;Франция;56;17;1;Частично
+W2-13-09;Hack'celeration;1;https://hackceleration.com/;Франция;351;36;1;Частично
+W2-13-10;Nocode Factory;1;https://nocodefactory.fr/;Франция;38;23;1;Частично
+W2-13-11;Alegria.tech;1;https://alegria.group/;Франция;84;24;1;Частично
+W2-13-12;Gensai;1;https://gensai.ai/;Франция;27;21;1;Частично
+W2-13-13;ILLUIN Technology;1;https://illuin.tech/;Франция;1;3;1;Частично
+W2-13-14;Novasion;1;https://novasion.fr/;Франция;4;8;1;Частично
+W2-13-15;AetherIA;1;https://agenceaetheria.com/;Франция;0;0;0;Недоступно
+W2-13-16;MTECH Paris;1;https://www.mtechparis.com/;Франция;40;29;1;Частично
+W2-13-17;Selego;1;https://selego.co/;Франция;43;28;1;Частично
+W2-13-18;IZZY Agency;1;https://izzy.agency/;Франция;40;25;1;Частично
+W2-14-01;Zimply;1;https://zimply.ai/;Швеция;0;0;0;Недоступно
+W2-14-02;AI Hackers;1;https://aihackers.se/;Швеция;17;19;1;Частично
+W2-14-03;SNM Integrations;1;https://snmintegrations.se/;Швеция;1;4;1;Частично
+W2-14-04;Astrevi;1;https://astrevi.com/;Швеция;31;17;1;Частично
+W2-14-05;Nimo AI;1;https://nimoai.com/;Швеция;1;2;1;Частично
+W2-14-06;Automationshuset;1;https://automationshuset.se/;Швеция;14;14;1;Частично
+W2-14-07;Level Up Studio;1;https://levelupstudio.io/;Швеция;23;8;1;Частично
+W2-14-08;NAT5;1;https://nat5.com/;Швеция;39;25;1;Частично
+W2-14-09;Walma AI;1;https://walma.ai/;Швеция;34;20;1;Частично
+W2-14-10;Violet AI;1;https://www.violet.ai/;Швеция;5;6;1;Частично
+W2-14-11;Alice Labs;1;https://alicelabs.ai/;Швеция;56;18;1;Частично
+W2-14-12;Fiive;1;https://www.fiive.se/;Швеция;34;16;1;Частично
+W2-14-13;Modulai;1;https://modulai.io/;Швеция;15;16;1;Частично
+W2-14-14;Tenfifty;1;https://www.tenfifty.io/;Швеция;27;10;1;Частично
+W2-14-15;NordAxon;1;https://nordaxon.com/;Швеция;12;13;1;Частично
+W2-15-01;LynBro;1;https://lynbro.dk/;Дания;30;23;1;Частично
+W2-15-02;Implement AI;1;https://www.implement-ai.dk/;Дания;11;9;1;Частично
+W2-15-03;Mugisha AI;1;https://mugishamarketing.com/;Дания;22;17;1;Частично
+W2-15-04;AI-AG;1;https://ai-ag.dk/;Дания;12;16;1;Частично
+W2-15-05;NoWorkr;1;https://noworkr.com/;Дания;19;25;1;Частично
+W2-15-06;Automate Systems;1;https://www.automatesystems.ai/;Дания;8;12;1;Частично
+W2-15-07;RepeatFlow;1;https://repeatflow.dk/;Дания;42;13;1;Частично
+W2-15-08;Lai Solutions;1;https://laisolutions.dk/;Дания;7;7;1;Частично
+W2-15-09;TwinCurrent;1;https://www.twincurrent.dk/;Дания;5;8;1;Частично
+W2-15-10;DreamItAI;1;https://www.dreamitai.com/;Дания;53;14;1;Частично
+W2-15-11;Unravel AI;1;https://uai.dk/;Дания;1;2;1;Частично
+W2-15-12;CPH Agentic;1;https://www.cpha.dk/;Дания;3;4;1;Частично
+W2-15-13;Nornilo;1;https://nornilo.com/;Дания;11;15;1;Частично
+W2-15-14;Heyra;1;https://heyra.ai/;Дания;16;15;1;Частично
+W2-15-15;Neurospace;1;https://neurospace.io/;Дания;26;12;1;Частично
+W2-15-16;Abtion;1;https://abtion.com/;Дания;43;15;1;Частично
+W2-16-01;AIKI;1;https://www.aikias.no/;Норвегия;52;35;1;Частично
+W2-16-02;DevAI;1;https://devai.no/;Норвегия;21;15;1;Частично
+W2-16-03;Tenk Digitalt;1;https://tenkdigitalt.no/;Норвегия;12;14;1;Частично
+W2-16-04;Echo Algori Data;1;https://echoalgoridata.no/;Норвегия;23;15;1;Частично
+W2-16-05;Agentas;1;https://agentas.net/;Норвегия;24;13;1;Частично
+W2-16-06;Attentio;1;https://attentio.no/;Норвегия;17;12;1;Частично
+W2-16-07;Avalia Digital;1;https://avalia.no/;Норвегия;0;0;0;Недоступно
+W2-16-08;AI Agenten;1;https://aiagenten.no/;Норвегия;10;9;1;Частично
+W2-16-09;People Made Machines;1;https://peoplemademachines.com/;Норвегия;24;27;1;Частично
+W2-16-10;AISolutions;1;https://aisolutions.no/;Норвегия;19;21;1;Частично
+W2-16-11;Dalai Solutions;1;https://dalai.no/;Норвегия;5;11;1;Частично
+W2-16-12;Schjønhaug;1;https://www.schjonhaug.com/;Норвегия;19;17;1;Частично
+W2-16-13;Breathe IT;1;https://breathe.no/;Норвегия;44;17;1;Частично
+W2-16-14;Point Taken (Team Agentic);1;https://pointtaken.no/;Норвегия;46;17;1;Частично
+W2-16-15;Avo Consulting;1;https://avoconsulting.no/;Норвегия;18;12;1;Частично
+W2-17-01;KajoAI;1;https://www.kajoai.com/;Финляндия;3;7;1;Частично
+W2-17-02;Agentify (Havu AI);1;https://agentify.fi/;Финляндия;5;8;1;Частично
+W2-17-03;Aitomation;1;https://www.aitomation.fi/;Финляндия;8;9;1;Частично
+W2-17-04;Cocco Agency;1;https://www.coccoagency.com/;Финляндия;2;3;1;Частично
+W2-17-05;Aisteri;1;https://aisteri.fi/;Финляндия;39;21;1;Частично
+W2-17-06;Infinity Grow;1;https://infinitygrow.fi/;Финляндия;6;8;1;Частично
+W2-17-07;Uhma;1;https://www.uhma.ai/;Финляндия;11;7;1;Частично
+W2-17-08;AICA Finland;1;https://aicafinland.com/;Финляндия;1;2;1;Частично
+W2-17-09;Botlabs;1;https://botlabs.fi/;Финляндия;6;7;1;Частично
+W2-17-10;Poggers;1;https://poggers.fi/;Финляндия;44;21;1;Частично
+W2-17-11;Koukku.ai;1;https://koukku.ai/;Финляндия;3;5;1;Частично
+W2-17-12;Evolver;1;https://evolver.fi/;Финляндия;25;11;1;Частично
+W2-17-13;Softlandia;1;https://softlandia.com/;Финляндия;38;30;1;Частично
+W2-17-14;Soft Dev;1;https://softdev.fi/;Финляндия;3;4;1;Частично
+W2-17-15;OstraconAI;1;https://www.ostracon.ai/;Финляндия;25;18;1;Частично
+W2-17-16;DAIN Studios;1;https://dainstudios.com/;Финляндия;14;0;1;Частично
+W2-17-17;Sisua Digital;1;https://sisuadigital.com/;Финляндия;74;33;1;Частично
+W2-18-01;DigitalCube AI;1;https://digitalcube.ai/;Испания;20;15;1;Частично
+W2-18-02;AutomatizaPYME;1;https://automatizapyme.com/;Испания;11;9;2;Частично
+W2-18-03;Sobeklab;1;https://sobeklab.com/;Испания;17;12;5;Частично
+W2-18-04;NoCodeHackers;1;https://nocodehackers.es/;Испания;5;9;1;Частично
+W2-18-05;Minimum.run;1;https://minimum.run/;Испания;60;15;1;Частично
+W2-18-06;Multiconversion;1;https://multiconversion.com/;Испания;22;23;1;Частично
+W2-18-07;Obedic;1;https://obedic.com/;Испания;6;9;1;Частично
+W2-18-08;App Design;1;https://appdesign.dev/;Испания;75;26;1;Частично
+W2-18-09;Galileo Studio;1;https://galileostudio.ai/;Испания;28;16;1;Частично
+W2-18-10;Sabemos AI;1;https://sabemos.ai/;Испания;85;42;1;Частично
+W2-18-11;Scalability Labs;1;https://www.scalability.es/;Испания;39;19;1;Частично
+W2-18-12;AI Business Group;1;https://aibusinessgroup.es/;Испания;27;0;1;Частично
+W2-18-13;Sfera AI;1;https://www.sfera-ai.com/;Испания;11;13;1;Частично
+W2-18-14;AILÁBIKA;1;https://ailabika.com/;Испания;9;14;1;Частично
+W2-18-15;Codin;1;https://codin.es/;Испания;19;8;1;Частично
+W2-18-16;Tailor Hub;1;https://tailor-hub.com/;Испания;25;5;1;Частично
+W2-19-01;Data4Prime;1;https://www.data4prime.com/;Италия;1;3;1;Частично
+W2-19-02;Liquid Agency;1;https://liquidagency.eu/;Италия;13;11;2;Частично
+W2-19-03;M-AI;1;https://m-ai.it/;Италия;4;5;1;Частично
+W2-19-04;URETECH;1;https://www.uretech.it/;Италия;117;25;1;Частично
+W2-19-05;AI Automation Italia;1;https://www.aiautomationitalia.com/;Италия;0;0;0;Недоступно
+W2-19-06;Pasquali Informatica;1;https://www.pasqualinformatica.com/;Италия;17;12;1;Частично
+W2-19-07;Talea Consulting;1;https://www.taleaconsulting.it/;Италия;76;0;1;Частично
+W2-19-08;BizStudio;1;https://www.bizstudio.it/;Италия;96;21;1;Частично
+W2-19-09;PugliAI;1;https://www.pugliai.com/;Италия;31;21;1;Частично
+W2-19-10;Marco.Soft;1;https://www.marco-soft.com/;Италия;1;4;1;Частично
+W2-19-11;Gorilli;1;https://www.gorilli.io/;Италия;26;15;1;Частично
+W2-19-12;Castaldo Solutions;1;https://www.castaldosolutions.it/;Италия;28;17;1;Частично
+W2-19-13;Kode;1;https://www.kode-solutions.it/;Италия;0;0;0;Недоступно
+W2-19-14;Undici Tech;1;https://undici.tech/;Италия;13;11;1;Частично
+W2-19-15;Syncronika;1;https://www.syncronika.it/;Италия;144;35;1;Частично
+W2-19-16;Vedrai;1;https://www.vedrai.com/;Италия;30;21;1;Частично
+W2-20-01;AiAdvisors;1;https://aiadvisors.pl/;Польша;68;16;2;Частично
+W2-20-02;BaseAI (TechnOVO);1;https://baseai.pl/;Польша;16;11;3;Частично
+W2-20-03;Automation House;1;https://automation.house/;Польша;22;9;3;Частично
+W2-20-04;Prospere AI;1;https://prospere.ai/;Польша;9;11;1;Частично
+W2-20-05;NoCodeWork;1;https://nocodework.io/;Польша;29;12;1;Частично
+W2-20-06;Agisona AI;1;https://agisona.pl/;Польша;6;5;1;Частично
+W2-20-07;EasyAutomate;1;https://easyautomate.pl/;Польша;55;16;1;Частично
+W2-20-08;FETCHER Solutions;1;https://fetchersolutions.pl/;Польша;17;17;1;Частично
+W2-20-09;Agencja No-Code.pl;1;https://no-code.pl/;Польша;2;4;1;Частично
+W2-20-10;Automaize;1;https://www.automaize.pl/;Польша;11;12;1;Частично
+W2-20-11;Talknbot;1;https://talknbot.pl/;Польша;11;11;1;Частично
+W2-20-12;INNOVIX;1;https://innovix.pl/;Польша;2;0;1;Частично
+W2-20-13;Prodaut;1;https://www.prodaut.pl/;Польша;21;13;1;Частично
+W2-20-14;Startup House;1;https://startup-house.com/;Польша;56;37;1;Частично
+W2-20-15;EMBIQ;1;https://embiq.com/;Польша;150;21;1;Частично
+W2-20-16;Develtio;1;https://develtio.com/;Польша;31;18;1;Частично
+W2-20-17;deepsense.ai;1;https://deepsense.ai/;Польша;1;4;1;Частично
+W2-21-01;Value Added Tech (VATECH);1;https://vatech.io/;Чехия;6;13;1;Частично
+W2-21-02;DigiTale (Plexima);1;https://digitale.dev/;Чехия;28;27;1;Частично
+W2-21-03;Buinsoft;1;https://buinsoft.com/;Чехия;19;17;1;Частично
+W2-21-04;flylight.ai;1;https://flylight.ai/;Чехия;1;3;1;Частично
+W2-21-05;Duck Agency;1;https://duck-agency.com/;Чехия;5;9;1;Частично
+W2-21-06;Inovaflow;1;https://inovaflow.io/;Чехия;11;9;1;Частично
+W2-21-07;AutomateHQ;1;https://automatehq.eu/;Чехия;43;19;1;Частично
+W2-21-08;Digital Agents;1;https://digitalagents.cz/;Чехия;1;3;1;Частично
+W2-21-09;IBOMEA;1;https://ibomea.com/;Чехия;5;12;1;Частично
+W2-21-10;Rag AI;1;https://rag.ai/;Чехия;1;3;1;Частично
+W2-21-11;NUWORA;1;https://nuwora.cz/;Чехия;7;8;1;Частично
+W2-21-12;nextap;1;https://nextap.eu/;Чехия;19;14;1;Частично
+W2-21-13;CGP Systems;1;https://cgpsystems.cz/;Чехия;0;0;0;Недоступно
+W2-21-14;Gauss Algorithmic;1;https://gaussalgo.com/;Чехия;48;34;1;Частично
+W2-21-15;Datamole;1;https://datamole.ai/;Чехия;13;18;1;Частично
+W2-22-01;ShichifukuTekx;1;https://shichifukutekx.ai/;ОАЭ (Дубай и Абу-Даби);61;37;3;Частично
+W2-22-02;Boardroom AI;1;https://boardroom-ai.ae/;ОАЭ (Дубай и Абу-Даби);98;41;1;Частично
+W2-22-03;Cloud Concept;1;https://cloudconceptgroup.com/;ОАЭ (Дубай и Абу-Даби);38;23;1;Частично
+W2-22-04;FI Digital;1;https://fidigital.ae/;ОАЭ (Дубай и Абу-Даби);45;32;1;Частично
+W2-22-05;APPSGATE;1;https://appsgate.ae/;ОАЭ (Дубай и Абу-Даби);116;35;1;Частично
+W2-22-06;Bridges Creatives;1;https://bridgesuae.com/;ОАЭ (Дубай и Абу-Даби);1;0;1;Частично
+W2-22-07;DBS Digital Hub;1;https://dbsdigitalhub.com/;ОАЭ (Дубай и Абу-Даби);1;3;1;Частично
+W2-22-08;Zainlee Technologies;1;https://zainlee.com/;ОАЭ (Дубай и Абу-Даби);37;22;1;Частично
+W2-22-09;NeuronUAE;1;https://neuronuae.com/;ОАЭ (Дубай и Абу-Даби);23;29;1;Частично
+W2-22-10;Agentic for Business;1;https://agenticforbusiness.com/;ОАЭ (Дубай и Абу-Даби);18;12;1;Частично
+W2-22-11;Exequte AI;1;https://exequte.ai/;ОАЭ (Дубай и Абу-Даби);18;17;1;Частично
+W2-22-12;Birbal AI;1;https://birbalai.com/;ОАЭ (Дубай и Абу-Даби);350;56;1;Частично
+W2-22-13;GridStudio;1;https://gridstudio.ai/;ОАЭ (Дубай и Абу-Даби);35;25;1;Частично
+W2-22-14;Soluvide;1;https://soluvide.com/;ОАЭ (Дубай и Абу-Даби);131;50;3;Частично
+W2-22-15;Digital Graphiks;1;https://digitalgraphiks.ae/;ОАЭ (Дубай и Абу-Даби);79;25;1;Частично

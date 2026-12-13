@@ -1,0 +1,324 @@
+{
+  "name": "Demo 2: Dental Call QA -> Notion",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Тест № 2: Стоматология (Разбор звонка и возврат пациента)",
+        "formDescription": "Загрузите аудиозапись звонка (MP3/OGG/WAV/M4A) или вставьте текст диалога для быстрого теста. Результат упадёт в Notion (Demo 2).",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Название звонка / клиники",
+              "fieldType": "text",
+              "placeholder": "Например: Входящий 14:12 — Имплантация",
+              "requiredField": false
+            },
+            {
+              "fieldLabel": "Аудиозапись звонка (необязательно)",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "requiredField": false
+            },
+            {
+              "fieldLabel": "Или текст диалога (если нет MP3)",
+              "fieldType": "textarea",
+              "placeholder": "Если аудио не прикреплено, оставьте пустым — сработает встроенный тестовый диалог по имплантации, или вставьте свой.",
+              "requiredField": false
+            },
+            {
+              "fieldLabel": "Прайс и акции клиники (ориентир)",
+              "fieldType": "textarea",
+              "placeholder": "Имплантация под ключ: 180 000 ₽; Коронка цирконий: 45 000 ₽; Элайнеры: 220 000 ₽; Акция: бесплатный снимок КЛКТ + план хирурга.",
+              "requiredField": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "b2222222-2222-4222-8222-222222222201",
+      "name": "Форма теста Стоматологии",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.1,
+      "position": [
+        200,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first();\nconst f = item.json || {};\nconst hasAudio = !!(item.binary && Object.keys(item.binary).length > 0);\nconst binKey = hasAudio ? Object.keys(item.binary)[0] : \"\";\n\nconst fallbackDialog = `Пациент: Здравствуйте, подскажите, сколько у вас стоит поставить два импланта на верхнюю челюсть?\nАдминистратор: Добрый день! Имплант с коронкой у нас от 45 000 рублей за один, то есть за два примерно от 90 тысяч.\nПациент: Ого, понятно… Ну я подумаю, спасибо.\nАдминистратор: Пожалуйста, если надумаете — звоните! До свидания.`;\n\nconst callTitle = (f[\"Название звонка / клиники\"] || \"\").toString().trim() || (hasAudio ? (item.binary[binKey].fileName || \"Аудио звонка\") : \"Тестовый звонок — Имплантация 2 ед.\");\nconst dialogText = (f[\"Или текст диалога (если нет MP3)\"] || \"\").toString().trim() || fallbackDialog;\nconst clinicPrice = (f[\"Прайс и акции клиники (ориентир)\"] || \"\").toString().trim() || \"Имплантация под ключ: 180 000 ₽ (2 ед.); Коронка цирконий: 45 000 ₽; Элайнеры: 220 000 ₽; Акция: КЛКТ + план лечения хирурга 0 ₽, оплата в 3 этапа.\";\n\nconst out = {\n  json: {\n    hasAudio,\n    binKey,\n    callTitle,\n    dialogText,\n    clinicPrice\n  }\n};\n\nif (hasAudio) {\n  out.binary = { data: item.binary[binKey] };\n}\n\nreturn [out];"
+      },
+      "id": "b2222222-2222-4222-8222-222222222202",
+      "name": "1. Проверка: аудио или текст",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        430,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-audio",
+              "leftValue": "={{ $json.hasAudio }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "b2222222-2222-4222-8222-222222222203",
+      "name": "Есть аудиофайл?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        650,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/audio/transcriptions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer REDACTED"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "whisper-1"
+            },
+            {
+              "name": "language",
+              "value": "ru"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "data"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "b2222222-2222-4222-8222-222222222204",
+      "name": "2a. Whisper (Звук -> Текст)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        890,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const OPENROUTER_API_KEY = \"REDACTED_KEY\";\nconst model = \"google/gemini-2.5-flash\"; // при 0 балансе замените на любую :free модель OpenRouter\n\nconst meta = $('1. Проверка: аудио или текст').first().json;\nconst cur = $input.first().json;\nconst transcript = (cur.text || meta.dialogText || \"\").toString().trim();\n\nconst systemPrompt = `Ты — старший куратор лечения и аудитор звонков в стоматологической клинике.\nПроанализируй диалог администратора с пациентом, ориентируясь на прайс клиники:\n${meta.clinicPrice}\n\nВерни ТОЛЬКО валидный JSON без markdown:\n{\n  \"call_title\": \"короткий заголовок (например: Имплантация 2 ед. — слив без записи)\",\n  \"verdict\": \"Booked / Записан\" или \"Recover! / Вернуть!\" или \"Follow-up / Дожать\",\n  \"service\": \"Implants / Имплантация\" или \"Ortho / Ортопедия\" или \"CBCT / КТ\" или \"Hygiene / Гигиена\" или \"Other / Другое\",\n  \"lost_value_rub\": число в рублях (например 180000, или 0 если пациент записан),\n  \"missed_step\": \"какую ошибку допустил администратор по чек-листу\",\n  \"callback_script\": \"конкретный короткий скрипт для перезвона/сообщения в течение 15 минут с опорой на КЛКТ/акцию/рассрочку\"\n}`;\n\nreturn [{\n  json: {\n    callTitle: meta.callTitle,\n    transcript,\n    apiKey: OPENROUTER_API_KEY,\n    requestBody: {\n      model,\n      temperature: 0.1,\n      messages: [\n        { role: \"system\", content: systemPrompt },\n        { role: \"user\", content: `Название: ${meta.callTitle}\\n\\nРасшифровка звонка:\\n${transcript}` }\n      ]\n    }\n  }\n}];"
+      },
+      "id": "b2222222-2222-4222-8222-222222222205",
+      "name": "3. Сборка промпта для разбора",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1130,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://openrouter.ai/api/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $json.apiKey }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.requestBody) }}",
+        "options": {}
+      },
+      "id": "b2222222-2222-4222-8222-222222222206",
+      "name": "4. Аудит звонка по чек-листу (ИИ)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1370,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const resp = $input.first().json;\nconst prev = $('3. Сборка промпта для разбора').first().json;\n\nlet rawText = \"\";\ntry {\n  rawText = resp.choices[0].message.content || \"\";\n} catch (e) {\n  rawText = JSON.stringify(resp);\n}\n\nconst cleaned = rawText.replace(/```json\\s*/gi, \"\").replace(/```/g, \"\").trim();\nlet parsed = {};\ntry {\n  parsed = JSON.parse(cleaned);\n} catch (e) {\n  parsed = {\n    call_title: prev.callTitle,\n    verdict: \"Recover! / Вернуть!\",\n    service: \"Implants / Имплантация\",\n    lost_value_rub: 180000,\n    missed_step: \"Не удалось распарсить JSON: \" + rawText.slice(0, 300),\n    callback_script: \"Предложить бесплатную консультацию + снимок КЛКТ.\"\n  };\n}\n\nconst allowedVerdict = [\"Booked / Записан\", \"Recover! / Вернуть!\", \"Follow-up / Дожать\"];\nconst allowedService = [\"Implants / Имплантация\", \"Ortho / Ортопедия\", \"CBCT / КТ\", \"Hygiene / Гигиена\", \"Other / Другое\"];\n\nconst verdict = allowedVerdict.includes(parsed.verdict) ? parsed.verdict : \"Recover! / Вернуть!\";\nconst service = allowedService.includes(parsed.service) ? parsed.service : \"Implants / Имплантация\";\nconst lostVal = Number(parsed.lost_value_rub) || 0;\nconst callTitle = (parsed.call_title || prev.callTitle || \"Звонок клиники\").slice(0, 180);\nconst missedStep = (parsed.missed_step || \"—\").toString().slice(0, 1900);\nconst script = (parsed.callback_script || \"—\").toString().slice(0, 1900);\nconst transcript = (prev.transcript || \"\").toString().slice(0, 1900);\n\nconst notionPayload = {\n  parent: { database_id: \"427f9be0ad3a810da94ad734cf0bca5b\" },\n  properties: {\n    \"Call / Звонок\": { title: [{ text: { content: callTitle } }] },\n    \"Verdict / Статус\": { status: { name: verdict } },\n    \"Service / Услуга\": { select: { name: service } },\n    \"Lost Value / Упущено RUB\": { number: lostVal },\n    \"Missed Step / Ошибка\": { rich_text: [{ text: { content: missedStep } }] },\n    \"Callback Script / Скрипт\": { rich_text: [{ text: { content: script } }] },\n    \"Transcript / Текст\": { rich_text: [{ text: { content: transcript } }] }\n  }\n};\n\nreturn [{\n  json: {\n    callTitle,\n    verdict,\n    service,\n    lostVal,\n    missedStep,\n    script,\n    notionPayload\n  }\n}];"
+      },
+      "id": "b2222222-2222-4222-8222-222222222207",
+      "name": "5. Сборка карточки для Notion",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1610,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.notion.com/v1/pages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer REDACTED"
+            },
+            {
+              "name": "Notion-Version",
+              "value": "2022-06-28"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.notionPayload) }}",
+        "options": {}
+      },
+      "id": "b2222222-2222-4222-8222-222222222208",
+      "name": "6. Запись в Notion (Demo 2)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1850,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Форма теста Стоматологии": {
+      "main": [
+        [
+          {
+            "node": "1. Проверка: аудио или текст",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Проверка: аудио или текст": {
+      "main": [
+        [
+          {
+            "node": "Есть аудиофайл?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Есть аудиофайл?": {
+      "main": [
+        [
+          {
+            "node": "2a. Whisper (Звук -> Текст)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "3. Сборка промпта для разбора",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2a. Whisper (Звук -> Текст)": {
+      "main": [
+        [
+          {
+            "node": "3. Сборка промпта для разбора",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Сборка промпта для разбора": {
+      "main": [
+        [
+          {
+            "node": "4. Аудит звонка по чек-листу (ИИ)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4. Аудит звонка по чек-листу (ИИ)": {
+      "main": [
+        [
+          {
+            "node": "5. Сборка карточки для Notion",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "5. Сборка карточки для Notion": {
+      "main": [
+        [
+          {
+            "node": "6. Запись в Notion (Demo 2)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "6. Запись в Notion (Demo 2)": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

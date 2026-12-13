@@ -1,0 +1,117 @@
+oo|Gless · предложение интегратора|Разбор заказов из почты, фото и сообщений с созданием документа в 1С. Не типовой тариф.|https://www.gless-ai.ru/solutions/avtomatizaciya-obrabotki-zakazov
+mg2|1С УНФ|Расчёт себестоимости производства по заказам и сравнение плана с фактом.|https://v8.1c.ru/metod/article/sebestoimost-proizvodstva-v-1s-unf.htm
+te2|Контур.Закупки|Поиск закупок и аналитика победителей и снижения цены.|https://zakupki.kontur.ru/site/new-features/analitika-zakupok
+oc|1С РПД|Создание документов в базе по сканам, фото и файлам первички.|https://its.1c.ru/db/content/recognition/src/описание.htm
+km2|Битрикс24 Ответы|Поиск по базе знаний с применением ИИ.|https://helpdesk.bitrix24.ru/open/28508660/
+di1|Битрикс24|Условия и последовательность запуска роботов в CRM.|https://helpdesk.bitrix24.ru/open/21491832/
+sy|Синтека|Заявки, счета, поставщики и поставки для строительного снабжения.|https://cynteka.ru/
+su1|Futureinapps · услуга|Предложение по сопоставлению прайсов из файлов и почты. Типовая поставка и доступность в РФ не установлены.|https://futureinapps.com/ru/services/supplier-automation
+ut|1С УТ|Формирование заказов по потребностям со сроками поставок и среднедневным потреблением.|https://v8.1c.ru/trade/upravlenie-zakupkami/
+msq2|Цеховик|Регистрация брака на операции, уведомление и его стоимость в заказе.|https://cehovik-erp.ru/resheniya/brak-nahodyat-pozdno/
+pro|1С MES|Оперативное планирование и диспетчеризация производства.|https://solutions.1c.ru/upload/reestr/ab2/m3lf7kxjzawf5yw88xz5l2dyd850uzxt/Instruktsiya-po-ekspluatatsii-MES.pdf#page=1
+sm|Gectaro|Сметы, план и факт, снабжение и сроки монтажных работ.|https://gectaro.com/otrasli/montazhnye-raboty
+cl1|Планадо|Выезды, задания, время и материалы, отчётность.|https://planado.ru/features/postanovka-zadach
+qr|1С ERP · пример внедрения|Прослеживаемость от поступления сырья до готовой продукции в конкретной компании.|https://v8.1c.ru/news/1s-erp-pomoglo-kompanii-promtekhplast-organizovat-skvoznuyu-proslezhivaemost-syrya-i-na-10-procentov-uskorit-vypolnenie-zakazov.htm
+hc|1С КА|Условия предоставления, расчёт и начисление ретробонусов.|https://its.1c.ru/db/content/updinfo/src/arautomation20/2.5.19.44/index.htm
+et|Контур EDI|Признак промоакции в заказе. Автооспаривание не подтверждено.|https://services.kontur.ru/Files/Modules/Article/42205/Rukovodstvo_polzovatelya_modulya_Kontur_EDI_dlya_1S_versii_7_7.pdf?t=1769418932#page=41
+ed1|Диадок|Статусы электронных перевозочных документов и ошибки подписи.|https://support.kontur.ru/diadoc/88231-statusy_epd
+mt|HubEx|Подача заявки, мобильная отчётность, акты.|https://hubex.ru/blog/tpost/fefjjhaf11-sposobi-podachi-zayavok-v-fsm-sisteme-hu
+la1|1С LIMS|Учёт фактических показателей качества и статусов годности.|https://solutions.1c.ru/upload/images/15/Описание функциональных характеристик 1С LIMS Standart.pdf#page=5
+bn|1С Сверка 2.0|Фоновая сверка документов и уведомления о расхождениях.|https://portal.1c.ru/applications/1C-Sverka
+de|Sellty|B2B-портал. Start Cloud за 3 990 ₽ в месяц без синхронизации с 1С. Profi Cloud за 17 880 ₽ в месяц с ней.|https://sellty.ru/b2b-portal
+cwa|Контур.Фокус|Поиск клиентов, прежнее название Контур.Компас. Конкретный сигнал роста не проверен.|https://kontur.ru/press/news/83346-konturkompas_teper_poisk_klientov
+ca1|Битрикс24|Расшифровка и оценка звонков по скриптам.|https://helpdesk.bitrix24.ru/open/23240682/
+ok1|Okdesk|Подтверждение выполнения заявок, акты, трудозатраты и биллинг.|https://okdesk.ru/documents/
+pst|1С РПД|Сопоставление поставщиков, покупателей и номенклатуры по первичке. Это не свободная заявка.|https://portal.1c.ru/applications/1C-Document-Recognition
+rf2|Битрикс24|Анализ истории продаж и создание повторных сделок.|https://helpdesk.bitrix24.ru/open/25376986
+rq2|Mindbox|RFM-сегменты по покупкам для работы с разными группами клиентов.|https://help.mindbox.ru/docs/как-работает-rfm-сегментирование
+cp|Контур.Фокус|Мониторинг компаний и проверка арбитражных дел.|https://focus.kontur.ru/site/features
+av|STOCRM GoodGarage|Клиент видит этап ремонта и необходимость согласования сметы.|https://stocrm.ru/good-garage
+hds|Okdesk|Платные и сверхдоговорные работы, согласование, счета, выгрузка в 1С.|https://okdesk.ru/job-pricing/
+pd2|Билдокс · обзор|Журналы работ и входного контроля. Текущую версию надо сверить.|https://builddocs.ru/blog/17/
+qw|1С Такси и аренда автомобилей|Контроль сроков документов водителей и транспорта.|https://solutions.1c.ru/catalog/taxi/features
+sh|Verme|Планирование графиков по трафику и нормам, учёт рабочего времени.|https://verme.ru/funcopportunities
+db2|1С УНФ · пример|Контроль отгрузки по сумме задолженности и просрочке.|https://v8.1c.ru/metod/cases/kak-nayti-nuzhnuyu-zapchast-i-ne-otgruzit-tovar-dolzhniku-s-pomoshchyu-1s-unf.htm
+cad1|Битрикс24|Создание документа из шаблона и отправка на подпись.|https://helpdesk.bitrix24.ru/open/24146716/
+ya|Яндекс Метрика|Передача событий, совершённых вне сайта.|https://yandex.ru/support/metrica/ru/data/offline-conversion.html
+sm1|Gectaro|Мобильный отчёт прораба, фото, этапы и финансы объекта.|https://gectaro.com/otrasli/maloetazhnoe-stroitelstvo
+pi2|Wizart · зарубежный ориентир|Примерка покрытия на фото. Российская поставка и другие изделия не подтверждены.|https://wizart.ai/murals-visualizer
+pa|PlanRadar · зарубежный ориентир|Фиксация дефекта на плане с фото. Доступность в РФ не проверена.|https://www.planradar.com/ru/kontrol-kachestva-remontnyh-rabot-s-pomoshchyu-planradar/
+re2|bnMAP.pro · публикация|Аналитика цен сделок по новостройкам. Доступ к выгрузке не установлен.|https://bnmap.pro/news/V-Permi-srednyaya-cena-kvadratnogo-metra-v-sdelkah-vyrosla-na-8-6-za-pervoe-polugodie-2026-goda
+cr1|JoyWork|Подбор объектов и клиентов в CRM по недвижимости.|https://joywork.ru/
+ss|Saby|Разные правила расчёта стоимости работ по наряду и наряду из счёта.|https://saby.ru/help/mobile_work/new_duty/cost
+loq|Трансдоки|Привязка затрат перевозчика к конкретному рейсу.|https://www.transdoki.ru/
+loq1|Умная Логистика|Оформление заявок и взаиморасчёты.|https://ul.su/
+bl|ПланФакт|Разделение бизнесов по проектам в одном аккаунте.|https://help.planfact.io/article/6688
+at1|ATI.SU|Поиск груза, фильтры по маршруту и ставке, уведомления.|https://help.ati.su/kak-najti-podhodjaschij-gruz
+ex|Альта · инструкция|Работа с инвойсом в программе заполнения документов. Проверка расхождений не установлена.|https://www.alta.ru/pub/guide/zapoln.pdf#page=85
+qj1|Яндекс Translate · документация|Глоссарий переводчика. Проверить рабочую версию сервиса.|https://staging.aistudio.yandex.cloud/ru/docs/translate/concepts/glossary
+wa1|1С Переработка отходов|Приём, сортировка, переработка и перевозка отходов и вторсырья.|https://solutions.1c.ru/catalog/recycling-plant/features
+wh2|МПФИТ|Клиентские тарифы и счета. Старт до 10 клиентов за 24 990 ₽ в месяц. Бизнес без лимита клиентов до 30 000 товаров за 49 990 ₽ или 39 990 ₽ в месяц при оплате за год.|https://mpfit.ru/price-list/
+wh|NWMS|Биллинг в облаке. Ежемесячно 25 000 ₽ за склад плюс 1 ₽ за заказ и 0,25 ₽ за товар начиная с пятого в каждом заказе.|https://www.nwms.ru/prices/
+dk|TopLog WMS|Биллинг по услугам и тарифам конкретного поклажедателя.|https://www.toplogwms.ru/about/blog/avtomatizatsiya-sklada/
+av2|STOCRM|Календарь записи, посты, заказ-наряды, фото и осмотр.|https://stocrm.ru/
+ri|PASS24|Базовый тариф для одного объекта с ручным контролем въезда за 10 990 ₽ в месяц или 9 891 ₽ в месяц при годовой оплате.|https://pass24online.ru/pricing/
+ar2|1С Аренда и управление недвижимостью|История цен на услуги, автоматические счета и акты.|https://solutions.1c.ru/catalog/rentestate/features
+dct|1С Аренда · внедрение|Внедрение системы управления арендой у конкретного собственника.|https://solutions.1c.ru/projects/1451960/
+geo1|2ГИС Про|Аналитика окружения и подбор локации.|https://pro.2gis.ru/l/insights
+ora1|Saby Net|Общее пространство для работы владельца франшизы с партнёрами.|https://saby.ru/help/franchise/
+czi1|Яндекс DataLens|Визуализация показателей по источникам данных.|https://yandex.cloud/ru/docs/datalens/concepts/
+jlp|Контур.Фокус|Скоринговая оценка контрагента. Не доказывает проверку банковской выписки.|https://focus.kontur.ru/site/scoring
+iiq|Noroots|Сравнение версий и условий договоров.|https://noroots.ru/sravnenie
+le2|ПравоТех · материал|Проверка условий и рисков договора. Не доказательство полной автоматизации.|https://pravo.tech/product/consultant/situations/dogovory/analiz-riskov-predlozhennogo-dogovora
+lo|Case.one|Карточка дела, документы и задачи.|https://pravo.tech/documents/caseone/caseone-user-guide.pdf#page=27
+bi|Битрикс24|Создание и отправка счёта из сделки вручную или через робота.|https://helpdesk.bitrix24.ru/open/27705182/
+cm2|CM.Expert|Оценка легкового автомобиля через API. На спецтехнику не распространять.|https://tech.cm.expert/docs/appraisal-api/api/swagger.html
+yb|Brand Analytics|Мониторинг и анализ социальных медиа.|https://brandanalytics.ru/monitoring-socialnih-media/
+bi2|Битрикс24|Обмен со сделкой, счета и УПД из 1С.|https://helpdesk.bitrix24.ru/open/21050470/
+qbb1|1С Бухгалтерия|В описанной версии есть предупреждения о приближении к порогам. Не прогноз по нескольким базам.|https://its.1c.ru/db/content/updinfo/src/accounting/3.0.188/index.html
+ba|1С Облачный архив|Резервное копирование по расписанию.|https://portal.1c.ru/applications/1C-Cloud-backup
+lf1|Диадок|Интерфейс получения маршрутов согласования.|https://developer.kontur.ru/Docs/Diadoc_UM/methods/JeDO_SpisokMarshrutovSoglasovanijaVDiadoke.html
+bnl2|1С Управление холдингом|Сверка внутригрупповых операций в соответствующей модели учёта.|https://its.1c.ru/db/uhdoc32/content/50/hdoc
+tat|Saby|Сверка счёта с платёжным документом.|https://saby.ru/news/ereport/21554de4-7a93-4d59-87e3-8139a9ce5e3b
+pos|1С РПД · прайс|1 000 страниц за 4 500 ₽, срок пакета 12 месяцев. Проверить условия пакета и включённые страницы.|https://ocr.1c.ai/prices/
+mi|Контур.Экстерн|Оформление уведомлений по иностранным работникам.|https://support.kontur.ru/extern/90494-uvedomleniya_v_mvd_ob_inostrannyx_rabotnikax
+smk1|1С УНФ · проект|Пример учёта зуботехнической лаборатории. Сверка с начислениями клиники не доказана.|https://solutions.1c.ru/projects/1438706/
+med|МИС Мегаклиника|Запись в лист ожидания по инструкции.|https://infonom.ru/wp-content/uploads/2025/09/МИС-МЕГАКЛИНИКА-Руководство_пользователя.Амбулаторный_приём_пациентов.pdf#page=139
+vmd|Voice2Med · руководство|Голосовое заполнение медицинской документации.|https://citto.ru/upload/docs/1. Руководство пользователя для ОС семейства linux(v1)-69c11543d0792954731924.pdf#page=10
+yen2|YCLIENTS|Журнал записи и изменение данных визита. Детектор злоупотреблений не проверен.|https://partners.yclients.com/self-employed/calendar
+bb|Маркет Битрикс24|Стороннее приложение для чатов и товаров Авито.|https://www.bitrix24.ru/apps/app/integrationpart.avito_chaty_sdelki_tovary/
+ma|MPSTATS|Сопоставление показателей товаров с отчётом WB, включая возвраты и штрафы.|https://wiki.mpstats.io/ru/FAQ/Как_сравнивать_еженедельные_отчеты_WB_и_Товары
+sc1|Контур.Экстерн|Получение данных Ozon и формирование отчёта агента.|https://support.kontur.ru/extern/82522-osobennosti_integracii_s_ozon
+st|МойСклад|Прогноз спроса и расчёт количества к заказу в отчёте управления закупками.|https://support.moysklad.ru/hc/ru/отчеты/управление_закупками
+fn1|Forecast NOW!|Рекомендации о вводе, выводе или сохранении позиции в ассортименте.|https://help.fnow.ru/doku.php/рекомендации_по_ассортименту
+stk1|Forecast NOW!|Ограничения заказа по сумме, объёму и весу, настройка приоритетов.|https://help.fnow.ru/doku.php/ограничения_заказа
+bs1|InSales · инструкция|Создание магазина в Telegram. Поддержка MAX не следует из примера.|https://www.insales.ru/blogs/university/kak-sozdat-magazin-v-telegrame
+rbt|Albato|Интеграции мессенджеров с другими сервисами.|https://albato.ru/apps-messengers
+fr|UMI · обучение сети|База стандартов, назначение обновлений и тестов франчайзи.|https://umiweb.ru/lms-dlya-franshiz-i-setej/
+opm2|HiPo|Голосовые тренировки с виртуальным клиентом.|https://hipoapp.ru/
+ff1|iiko|Автоматический прогноз продаж и заказ поставщику.|https://iiko.ru/training/iiko-web/
+fo|Forecast NOW! · описание версии|Учёт дней нулевых продаж и низкого остатка. Сравнить с текущей версией.|https://fnow.ru/updates/3-5-forecast-now
+bo|TravelLine|Детские возрастные интервалы и цены размещения.|https://www.travelline.ru/support/knowledge-base/kak-dobavit-tseny-dlya-detskogo-razmeshcheniya/
+hr|Хантфлоу|Поиск в истории кандидатов по этапам, вакансиям и источникам.|https://huntflow.ru/help/knowledge-base/search/
+hb1|Поток · обзор|Сценарий первичного скрининга с ботом. Тариф не установлен.|https://potok.io/blog/hr-howto/candidate-evaluation-tools/
+sl2|Планадо · прайс|При годовой оплате за пользователя в месяц Базовый 935 ₽, Стандарт 1 402 ₽, Про 1 776 ₽ и Про+ 2 465 ₽.|https://planado.ru/pricing
+ev1|Eventicious|Личные сообщения, участники и встречи.|https://help.eventicious.com/ru_RU/features
+gya|1С Бухгалтерия элеватора|Количественно-качественный учёт зерна.|https://solutions.1c.ru/catalog/buh-elevator/features
+agro1|Agricom · Казахстан|Калькулятор продажи с места или через элеватор. Пример механики, не российское предложение.|https://agricom.kz/ru/kalkulyatory/s-mesta-ili-elevator
+klq1|Битрикс24|Создание задач и встреч из сообщения.|https://helpdesk.bitrix24.ru/open/22164104/
+us2|UserSide · документация|Расположение опор на карте. Поставка в РФ и сверка счетов не проверены.|https://wiki.userside.eu/Опоры
+kwq1|1С Документооборот · пример|Работа с входящими, исходящими и договорными документами.|https://solutions.1c.ru/projects/1467804/
+en1|1С Управление теплосетью 2|Расчёты производства и потерь тепла. Не подтверждает почасовой электроаудит.|https://solutions.1c.ru/catalog/teploset2/features
+tg2|Битрикс24|Уведомления и контроль дел в CRM.|https://helpdesk.bitrix24.ru/open/18356018/
+idp|Yandex AI Studio|Публикация агентов в мессенджерах.|https://yandex.cloud/ru/blog/ai-agents-messengers
+ol|1С БизнесСтарт|Мобильный доступ и передача форм и отчётов.|https://v8.1c.ru/1s-biznesstart/mobilnoe-prilozhenie/
+jet1|Финтабло|Заявки на оплату и порядок согласования.|https://help.fintablo.ru/article/21801
+qt1|РаскройОнлайн|Анализ DXF и параметры для предварительного расчёта.|https://calc.amdmetall.ru/guide/dxf
+qv|Smetroom|Пример 3D-конструктора забора с расчётом материалов.|https://smetroom.ru/kalkulyator-zabora/
+qk|PackTuning|Расчёт стоимости гофроупаковки. Доступность в РФ уточнить.|https://packtuning.com/boxpricecalc/
+gr|ГРАНД-Смета|Проверка позиций сметы на соответствие нормативной базе.|https://help.grandsmeta.ru/analiz-oshibok-i-pereschjot-smety-all/analiz-oshibok-i-pereschjot-smety/vozmozhnye-oshibki/kak-proverit-chto-vse-pozitsii-smety-sootvetstvuyut-tekushchej-normativnoj-baze
+qag1|ЭТЛпро · инструкция|Учёт и составление протоколов электроизмерений. Версию уточнить.|https://www.etlpro.ru/guide-for-dnd-etlpro/o-programme.html
+qsh|OnlineГИБДД|Автоматическая проверка штрафов и рассылка.|https://onlinegibdd.ru/articles/view/avtomaticheskaya-proverka-shtrafov/
+rfo1|1С Консалтинг · пример|Проект подсистемы учёта движения лома.|https://consulting.1c.ru/cases/print.php?id=213512
+qf|Контур.Эльба|Подготовка ответа на требования по НДС.|https://support.kontur.ru/elba/80477-trebovaniya_po_nds
+qq|RentySoft|Доступ на срок бронирования по коду. Условия поставки в РФ уточнить.|https://rentysoft.com/
+edu1|Антиплагиат|Учёт загруженных документов и работ.|https://docs.antiplagiat.ru/ru/Pdf/expert_administrator_guide.pdf#page=33
+reac|Битрикс24|Контроль и объединение дублей CRM зависят от тарифа.|https://helpdesk.bitrix24.ru/open/25368844/
+im|Google Поиск|Документация для владельцев сайтов об ИИ-функциях Google.|https://developers.google.com/search/docs/appearance/ai-features?hl=ru&product=breeze

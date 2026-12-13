@@ -1,0 +1,201 @@
+{
+  "name": "Demo 1: Logistics POD & Rate Quote -> Notion",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Тест № 1: Логистика (Проверка фото ТТН и расчёт ставки)",
+        "formDescription": "Загрузите фото накладной (ТТН/УПД) и/или напишите запрос маршрута. Результат сразу улетит в вашу таблицу Notion.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Режим теста",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Проверка фото ТТН / УПД (печать и подпись)"
+                  },
+                  {
+                    "option": "Расчёт ставки на рейс"
+                  },
+                  {
+                    "option": "Оба сразу (фото + ставка)"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Фото ТТН / УПД",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "requiredField": false
+            },
+            {
+              "fieldLabel": "Маршрут, кузов и комментарий",
+              "fieldType": "textarea",
+              "placeholder": "Например: Самара — Екатеринбург, тент 20т, боковая погрузка (или номер рейса #842)",
+              "requiredField": false
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a1111111-1111-4111-8111-111111111101",
+      "name": "Форма теста Логистики",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ============================================================================\n// ВСТАВЬТЕ ВАШ КЛЮЧ OPENROUTER ИЛИ OPENAI В ОДНУ ИЗ ДВУХ СТРОК НИЖЕ:\n// ============================================================================\nconst OPENROUTER_API_KEY = \"REDACTED_KEY\";\nconst OPENAI_API_KEY     = \"REDACTED_KEY\";\n\nconst item = $input.first();\nconst f = item.json || {};\n\nconst mode = f[\"Режим теста\"] || \"Проверка фото ТТН / УПД (печать и подпись)\";\nconst noteText = (f[\"Маршрут, кузов и комментарий\"] || \"\").toString().trim();\n\n// Ищем загруженное фото в бинарных полях формы\nlet imageDataUrl = \"\";\nlet uploadedFileName = \"\";\nif (item.binary && Object.keys(item.binary).length > 0) {\n  const binKey = Object.keys(item.binary)[0];\n  const binMeta = item.binary[binKey];\n  uploadedFileName = binMeta.fileName || \"pod_photo.jpg\";\n  const mime = binMeta.mimeType || \"image/jpeg\";\n  const buf = await this.helpers.getBinaryDataBuffer(0, binKey);\n  imageDataUrl = `data:${mime};base64,${buf.toString(\"base64\")}`;\n}\n\nconst useOpenAI = (!OPENROUTER_API_KEY || OPENROUTER_API_KEY.includes(\"PASTE_\")) && OPENAI_API_KEY.trim().startsWith(\"sk-\");\nconst apiKey = useOpenAI ? OPENAI_API_KEY.trim() : OPENROUTER_API_KEY.trim();\nconst apiUrl = useOpenAI\n  ? \"https://api.openai.com/v1/chat/completions\"\n  : \"https://openrouter.ai/api/v1/chat/completions\";\nconst model = useOpenAI ? \"gpt-4o-mini\" : \"google/gemini-2.5-flash\";\n\nconst tariffMatrix = [\n  \"Самара — Екатеринбург (980 км): базовая себестоимость 72 000 ₽, тент 20т\", \n  \"Москва — Казань (820 км): базовая себестоимость 64 000 ₽, тент 20т\",\n  \"Москва — Санкт-Петербург (710 км): базовая себестоимость 58 000 ₽, тент 20т\",\n  \"Екатеринбург — Новосибирск (1600 км): базовая себестоимость 118 000 ₽, тент 20т\",\n  \"Надбавки: боковая/верхняя погрузка +3 500 ₽, рефрижератор +15%, целевая маржа компании >= 15%\"\n].join(\"\\n\");\n\nconst systemPrompt = `Ты — ИИ-диспетчер и контролёр первичных документов (ТТН/УПД) в транспортной компании.\nТвоя задача: проверить загруженное фото накладной (если есть) и/или рассчитать ставку по тарифной матрице.\n\nТарифная матрица:\n${tariffMatrix}\n\nВерни ТОЛЬКО валидный JSON без markdown-обёртки с такими полями:\n{\n  \"doc_title\": \"короткое название документа или маршрута (например: ТТН №004912 · Самара–Екб)\",\n  \"type\": \"POD Check / Проверка ТТН\" или \"Rate Quote / Ставка\",\n  \"verdict\": \"OK / Принято\" или \"Retake / Переснять\" или \"Quote Ready / Ставка\",\n  \"blue_stamp\": \"Yes / Есть\" или \"Missing / Нет\" или \"N/A\",\n  \"signature\": \"Yes / Есть\" или \"Missing / Нет\" или \"N/A\",\n  \"rate_and_margin\": \"строка со ставкой, себестоимостью и маржой (или '—' если только проверка фото)\",\n  \"details\": \"чёткий разбор на русском (номер ТТН, ИНН, читаемость, есть ли печать/подпись, почему ОК или почему переснять до выезда с рампы, формула ставки)\"\n}`;\n\nconst userContent = [];\nuserContent.push({\n  type: \"text\",\n  text: `Режим: ${mode}\\nИмя файла: ${uploadedFileName || \"не приложен\"}\\nЗапрос / комментарий: ${noteText || \"нет\"}`\n});\nif (imageDataUrl) {\n  userContent.push({\n    type: \"image_url\",\n    image_url: { url: imageDataUrl }\n  });\n}\n\nreturn [{\n  json: {\n    apiUrl,\n    apiKey,\n    uploadedFileName,\n    mode,\n    requestBody: {\n      model,\n      temperature: 0.1,\n      messages: [\n        { role: \"system\", content: systemPrompt },\n        { role: \"user\", content: userContent }\n      ]\n    }\n  }\n}];"
+      },
+      "id": "a1111111-1111-4111-8111-111111111102",
+      "name": "1. Ключ API и подготовка фото",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        470,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.apiUrl }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $json.apiKey }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.requestBody) }}",
+        "options": {}
+      },
+      "id": "a1111111-1111-4111-8111-111111111103",
+      "name": "2. Анализ фото и ставки (ИИ)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        730,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const resp = $input.first().json;\nconst prev = $('1. Ключ API и подготовка фото').first().json;\n\nlet rawText = \"\";\ntry {\n  rawText = resp.choices[0].message.content || \"\";\n} catch (e) {\n  rawText = JSON.stringify(resp);\n}\n\nconst cleaned = rawText.replace(/```json\\s*/gi, \"\").replace(/```/g, \"\").trim();\nlet parsed = {};\ntry {\n  parsed = JSON.parse(cleaned);\n} catch (e) {\n  parsed = {\n    doc_title: prev.uploadedFileName || \"Проверка логистики\",\n    type: \"POD Check / Проверка ТТН\",\n    verdict: \"Retake / Переснять\",\n    blue_stamp: \"N/A\",\n    signature: \"N/A\",\n    rate_and_margin: \"—\",\n    details: rawText\n  };\n}\n\nconst allowedVerdict = [\"OK / Принято\", \"Retake / Переснять\", \"Quote Ready / Ставка\"];\nconst allowedType = [\"POD Check / Проверка ТТН\", \"Rate Quote / Ставка\"];\nconst allowedYN = [\"Yes / Есть\", \"Missing / Нет\", \"N/A\"];\n\nconst verdict = allowedVerdict.includes(parsed.verdict) ? parsed.verdict : \"OK / Принято\";\nconst type = allowedType.includes(parsed.type) ? parsed.type : \"POD Check / Проверка ТТН\";\nconst blueStamp = allowedYN.includes(parsed.blue_stamp) ? parsed.blue_stamp : \"N/A\";\nconst signature = allowedYN.includes(parsed.signature) ? parsed.signature : \"N/A\";\nconst docTitle = (parsed.doc_title || prev.uploadedFileName || \"Тест логистики\").slice(0, 180);\nconst rateMargin = (parsed.rate_and_margin || \"—\").toString().slice(0, 1800);\nconst details = (parsed.details || \"\").toString().slice(0, 1900);\n\nconst notionPayload = {\n  parent: { database_id: \"427f9be0ad3a81feb3f4de15308e4841\" },\n  properties: {\n    \"Doc / Документ\": { title: [{ text: { content: docTitle } }] },\n    \"Verdict / Вердикт\": { status: { name: verdict } },\n    \"Type / Тип\": { select: { name: type } },\n    \"Blue Stamp / Печать\": { select: { name: blueStamp } },\n    \"Signature / Подпись\": { select: { name: signature } },\n    \"Rate & Margin / Ставка\": { rich_text: [{ text: { content: rateMargin } }] },\n    \"Details / Детали\": { rich_text: [{ text: { content: details } }] }\n  }\n};\n\nreturn [{\n  json: {\n    docTitle,\n    verdict,\n    type,\n    blueStamp,\n    signature,\n    rateMargin,\n    details,\n    notionPayload\n  }\n}];"
+      },
+      "id": "a1111111-1111-4111-8111-111111111104",
+      "name": "3. Сборка результата для Notion",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        990,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.notion.com/v1/pages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer REDACTED"
+            },
+            {
+              "name": "Notion-Version",
+              "value": "2022-06-28"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.notionPayload) }}",
+        "options": {}
+      },
+      "id": "a1111111-1111-4111-8111-111111111105",
+      "name": "4. Запись в Notion (Demo 1)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1250,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Форма теста Логистики": {
+      "main": [
+        [
+          {
+            "node": "1. Ключ API и подготовка фото",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Ключ API и подготовка фото": {
+      "main": [
+        [
+          {
+            "node": "2. Анализ фото и ставки (ИИ)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Анализ фото и ставки (ИИ)": {
+      "main": [
+        [
+          {
+            "node": "3. Сборка результата для Notion",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Сборка результата для Notion": {
+      "main": [
+        [
+          {
+            "node": "4. Запись в Notion (Demo 1)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4. Запись в Notion (Demo 1)": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

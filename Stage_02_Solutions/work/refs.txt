@@ -1,0 +1,49 @@
+M01|Microsoft Power Query. Объединение|Соединение таблиц, в том числе поиск несовпавших строк. Выбор неверного ключа размножает операции.|https://learn.microsoft.com/en-us/power-query/merge-queries-overview
+M02|Microsoft Power Query. Добавление|Добавление строк нескольких наборов по именам столбцов. Согласовать типы и пропуски.|https://learn.microsoft.com/en-us/power-query/append-queries
+M03|pandas.merge|Контроль соотношения ключей, индикатор происхождения записи. Пустые ключи отбраковывать до соединения.|https://pandas.pydata.org/docs/reference/api/pandas.merge.html
+M04|PostgreSQL. Ограничения|Первичный, уникальный и внешний ключ, проверки строки. Межстрочные денежные лимиты требуют отдельной транзакции.|https://www.postgresql.org/docs/current/ddl-constraints.html
+M05|PostgreSQL. Доступ к строкам|Политики видимости строк. Различать роли, владельца таблицы и привилегии обхода.|https://www.postgresql.org/docs/current/ddl-rowsecurity.html
+M06|Python decimal|Десятичные операции и правила округления. Точность и валюту определяет методика клиента.|https://docs.python.org/3/library/decimal.html
+M07|Google OR-Tools. Очередь операций|Очередность этапов и запрет пересечения на одном ресурсе. Нужны длительности и зависимости.|https://developers.google.com/optimization/scheduling/job_shop
+M08|Google OR-Tools. Расписание смен|Назначение доступных исполнителей с ограничениями. Местные правила рабочего времени вводит работодатель.|https://developers.google.com/optimization/scheduling/employee_scheduling
+M09|Google OR-Tools. Маршруты с интервалами|Выбор маршрутов с окнами прибытия. Требуется отдельная матрица времени в пути.|https://developers.google.com/optimization/routing/vrptw
+M10|n8n. Запуск по времени|Интервал или календарный запуск. Проверить часовой пояс и активацию процесса.|https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/
+M11|n8n. Webhook|Приём входящего события. Дубли, пропуски и повторную доставку обрабатывает прикладная логика.|https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/
+M12|n8n. Проверка человеком вызова инструмента|Приостановка до решения проверяющего. Не гарантирует правильность решения модели.|https://docs.n8n.io/advanced-ai/human-in-the-loop-tools/
+M13|1С. Стандартный интерфейс REST|OData 3.0, метаданные и чтение объектов. Нужна публикация и права на выбранные объекты конкретной конфигурации.|https://v8.1c.ru/platforma/rest-interfeys/
+M14|Битрикс24. crm.item.list|Выборка доступных элементов CRM с фильтром. Проверить тип сущности, набор полей, версию и разрешения.|https://apidocs.bitrix24.ru/api-reference/crm/universal/crm-item-list.html
+M15|amoCRM. Сделки|Список сделок и параметры выборки. Проверить доступ интеграции и пользовательские поля.|https://www.amocrm.ru/developers/content/crm_platform/leads-api
+M16|Wildberries. Документы и бухгалтерия|Список и детализация отчётов реализации. Сопоставить редакцию схемы, периоды и возвраты.|https://dev.wildberries.ru/docs/openapi/documents-and-accounting
+M17|Яндекс Маркет. Отчёт по стоимости услуг|Запрос отчёта о расходах продавца. Не распространять набор полей на другие площадки.|https://yandex.ru/dev/market/partner-api/doc/ru/reference/reports/generateUnitedMarketplaceServicesReport
+M18|Wildberries. Методы финансового API|Ограничения типа токена и методов. Право доступа продавца проверять до проектирования обмена.|https://dev.wildberries.ru/knowledge-base/articles/01a1b6ff-85d0-706d-84bd-483b36849b3e
+A01|Tesseract OCR|Распознавание печатного текста на изображениях. Координаты и качество зависят от подготовки и языкового пакета.|https://github.com/tesseract-ocr/tesseract
+A02|OpenAI Whisper|Распознавание и временная разметка речи. Возможны вставки и ошибки имён, роли говорящих отдельно не подтверждаются.|https://github.com/openai/whisper
+A03|PaddleOCR|Разбор структуры документов и таблиц. Проверить конкретные макеты, языки и версию модели.|https://github.com/PaddlePaddle/PaddleOCR
+A04|Sentence Transformers. Поиск по смыслу|Кандидаты по близости представлений запроса и документов. Близость не равна тождеству.|https://sbert.net/examples/sentence_transformer/applications/semantic-search/README.html
+A05|pgvector|Хранение и поиск векторов PostgreSQL. Приближённый индекс может пропустить нужный фрагмент.|https://github.com/pgvector/pgvector
+A06|Ollama. Структурированные ответы|Задание схемы полей результата для локального запуска. Схема не гарантирует истинность содержания.|https://docs.ollama.com/capabilities/structured-outputs
+A07|scikit-learn. TimeSeriesSplit|Разделение по времени без обучения на будущих датах. Согласовать равные интервалы и разрыв валидации.|https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html
+A08|scikit-learn. Выбросы|Выделение необычных наблюдений. Сигнал требует разбора, вывод о нарушении не допускается.|https://scikit-learn.org/stable/modules/outlier_detection.html
+A09|scikit-learn. Признаки прошлых периодов|Пример прогноза ряда, отложенной проверки и оценки неопределённости. Точность на ином наборе неизвестна.|https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html
+A10|OpenCV. Обработка изображений|Фильтрация и подготовка кадра. Отдельно настраиваются свет, масштаб и положение изделия.|https://docs.opencv.org/4.x/d4/d13/tutorial_py_filtering.html
+A11|Anomalib|Модели визуальных отклонений на промышленных кадрах. Для конкретного дефекта требуется свой испытательный набор.|https://github.com/open-edge-platform/anomalib
+A12|Ollama. Вызов инструментов|Модель может предложить вызов функции, проверка полномочий и исполнение остаются в коде.|https://docs.ollama.com/capabilities/tool-calling
+A13|Metabase. Оповещения|Оповещение по результату запроса. Проверить тип вопроса, уведомления и доступ получателей.|https://www.metabase.com/docs/latest/questions/alerts
+A14|PostgreSQL. Оконные функции|Сравнение внутри группы и накопительный итог. Указать порядок событий и границы окна.|https://www.postgresql.org/docs/current/tutorial-window.html
+A15|Grafana Alerting|Правила по временным рядам и уведомления. Проверить, что отсутствие сигнала не считается штатным значением.|https://grafana.com/docs/grafana/latest/alerting/
+A16|Odoo 18. Партии|Пример отслеживания партий в складских операциях. Нужны сохранённые идентификаторы партии.|https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/product_management/product_tracking/lots.html
+A17|Odoo 18. Правила пополнения|Пример параметров минимума, максимума и кратности пополнения. Фактические сроки поставщика задаются отдельно.|https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.html
+A18|Odoo 18. Контроль оплаты|Пример работы с неоплаченными счетами и сроками. Оплаты и споры требуют сверки.|https://www.odoo.com/documentation/18.0/applications/finance/accounting/payments/follow_up.html
+T01|LangGraph. Прерывания|Приостановка и возобновление цепочки с сохранённым состоянием. При повторе шага нужна защита от дублей.|https://docs.langchain.com/oss/python/langgraph/interrupts
+T02|Camunda 8. Задачи человека|Поручения, исполнитель и завершение задачи в процессе. Не подтверждает физическое исполнение.|https://docs.camunda.io/docs/components/modeler/bpmn/user-tasks/
+T03|Camunda 8. Таймеры|Таймеры ожидания и эскалации. Проверить календарь и допустимую задержку обработки.|https://docs.camunda.io/docs/components/modeler/bpmn/timer-events/
+T04|n8n. Ожидание|Пауза до события или срока. Требуются срок действия и проверка источника подтверждения.|https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/
+T05|Nextcloud. Версии WebDAV|Перечень версий файла. Полнота архива зависит от настроек хранения.|https://docs.nextcloud.com/server/stable/developer_manual/client_apis/WebDAV/versions.html
+T06|n8n. Извлечение из файла|Обработка табличных выгрузок CSV и XLSX. Нужен контроль заголовков и типов.|https://github.com/n8n-io/n8n-docs/blob/main/docs/integrations/builtin/core-nodes/n8n-nodes-base.extractfromfile.md
+T07|QGIS. Сетевой анализ|Пример расчёта зон доступности по сети. Историческая документация, проверить версию и актуальность дорог.|https://docs.qgis.org/3.10/en/docs/user_manual/processing_algs/qgis/networkanalysis.html
+L01|Россия. 152-ФЗ, статья 18|Проверить условия сбора и места обработки персональных данных граждан РФ, применимость исключений.|https://www.consultant.ru/document/cons_doc_LAW_61801/cbf4e15b7c330f9372e876cdf2bc928bad7950ef/
+L02|Казахстан. Закон о персональных данных|Правительственная публикация. Проверить актуальные условия трансграничной передачи по статье 16.|https://www.gov.kz/org/telecom/documents/details/175?lang=ru
+L03|Беларусь. 99-З, статья 9|Справочная копия. Проверить уровень защиты в стране получателя и допустимое основание передачи по действующей редакции.|https://service.securitm.ru/docs/zakon-rb-99-3/statia-9
+L04|n8n. Условия лицензии|Различать внутреннее использование, консалтинг и предоставление сервиса другим лицам. Перед тиражированием уточнить лицензию.|https://docs.n8n.io/sustainable-use-license/
+L05|Россия. 152-ФЗ, статья 12|Проверить процедуру трансграничной передачи, основания и уведомление до подключения внешнего сервиса.|https://www.consultant.ru/document/cons_doc_LAW_61801/e4ebbe1780de623c7cf32a59ca82a7bb523a25dd/
+L06|Казахстан. Хранение, статья 12|Справочная копия. Проверить размещение базы хранения в Казахстане и редакцию закона.|https://adilet.kz/ru/laws/doc-72730/st-12/

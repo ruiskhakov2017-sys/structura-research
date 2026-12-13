@@ -1,0 +1,201 @@
+{
+  "name": "Demo 3: Mfg RFQ Quoting -> Notion",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Тест № 3: Производство (Заявка со сленгом -> Смета КП)",
+        "formDescription": "Вставьте текст заявки со сленгом (или оставьте пустым, чтобы прогнать встроенный пример заявки от снабженца). ИИ переведёт сленг, а точный код посчитает цены строго по прайсу.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Название заявки / заказчика",
+              "fieldType": "text",
+              "placeholder": "Например: КП №418 — СтройПром",
+              "requiredField": false
+            },
+            {
+              "fieldLabel": "Текст или таблица заявки",
+              "fieldType": "textarea",
+              "placeholder": "Если оставить пустым, прогонится тестовая заявка: Труба проф 60х40 120м; Кабель 3х2.5 1400м; Лист г/к 4мм 3шт; Кронштейн по эскизу 10шт.",
+              "requiredField": false
+            },
+            {
+              "fieldLabel": "Колонка скидки",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Базовый прайс (0%)"
+                  },
+                  {
+                    "option": "Опт-1 (-5%)"
+                  },
+                  {
+                    "option": "Опт-2 (-10%)"
+                  }
+                ]
+              },
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "c3333333-3333-4333-8333-333333333301",
+      "name": "Форма теста Производства",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.1,
+      "position": [
+        200,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const OPENROUTER_API_KEY = \"REDACTED_KEY\";\nconst model = \"google/gemini-2.5-flash\"; // при 0 балансе можно сменить на любую :free модель OpenRouter\n\nconst item = $input.first();\nconst f = item.json || {};\n\nconst rfqTitle = (f[\"Название заявки / заказчика\"] || \"\").toString().trim() || \"КП №418 — Заявка со сленгом (СтройПром)\";\nconst discountLabel = (f[\"Колонка скидки\"] || \"Базовый прайс (0%)\").toString();\nconst discountFactor = discountLabel.includes(\"-10%\") ? 0.90 : (discountLabel.includes(\"-5%\") ? 0.95 : 1.0);\n\nconst defaultRfq = `Добрый день! Просчитайте срочно до обеда:\n1. Труба проф 60х40х2 - 120 метров\n2. Кабель ВВГнг 3х2.5 - 1400 м\n3. Лист г/к 4х1500х6000 Ст3 - 3 шт\n4. Швеллер 12П - 24 м\n5. Кронштейн нестандартный по эскизу цеха - 10 шт`;\n\nconst rfqText = (f[\"Текст или таблица заявки\"] || \"\").toString().trim() || defaultRfq;\n\n// Эталонный мини-прайс завода (цены и пересчёт единиц считаются строго кодом, не ИИ!)\nconst catalog = [\n  { sku: \"TUBE-60-40-2\", name: \"Труба профильная 60x40x2 ГОСТ 8645-68\", unit: \"т\", pricePerUnit: 78500, kgPerMeter: 3.417, packRule: \"пересчёт м -> т\" },\n  { sku: \"CABLE-3-25\", name: \"Кабель ВВГнг(А)-LS 3x2.5 ГОСТ\", unit: \"бухта 200м\", pricePerUnit: 19400, metersPerPack: 200, packRule: \"кратно 200м\" },\n  { sku: \"SHEET-4-1500\", name: \"Лист г/к 4x1500x6000 Ст3сп5 ГОСТ 19903\", unit: \"шт\", pricePerUnit: 18200, packRule: \"поштучно\" },\n  { sku: \"CHAN-12P\", name: \"Швеллер 12П ГОСТ 8240-97\", unit: \"т\", pricePerUnit: 81000, kgPerMeter: 10.4, packRule: \"пересчёт м -> т\" },\n  { sku: \"DUCT-ELBOW-250\", name: \"Отвод 90° оцинк. d250\", unit: \"шт\", pricePerUnit: 1450, packRule: \"поштучно\" },\n  { sku: \"MAT-MP75\", name: \"Мат прошивной МП-75 50мм (рулон 6м2)\", unit: \"рулон\", pricePerUnit: 2950, m2PerPack: 6, packRule: \"кратно 6м2\" }\n];\n\nconst catalogText = catalog.map(c => `${c.sku}: ${c.name} (${c.packRule})`).join(\"\\n\");\n\nconst systemPrompt = `Ты — ИИ-парсер промышленных заявок.\nСопоставь строки из заявки покупателя со справочником завода:\n${catalogText}\n\nПравила:\n- НИКОГДА не выдумывай цены и не пересчитывай деньги сам.\n- Если позиция подходит под SKU из справочника — укажи sku, иначе sku: \"CUSTOM\" (для нестандарта/эскизов).\n- Верни ТОЛЬКО валидный JSON:\n{\n  \"items\": [\n    { \"raw_line\": \"исходная строка\", \"sku\": \"TUBE-60-40-2 или CUSTOM\", \"qty\": число, \"input_unit\": \"м|шт|м2|рулон\", \"note\": \"если нестандарт - что уточнить технологу\" }\n  ]\n}`;\n\nreturn [{\n  json: {\n    rfqTitle,\n    discountLabel,\n    discountFactor,\n    catalog,\n    apiKey: OPENROUTER_API_KEY,\n    requestBody: {\n      model,\n      temperature: 0,\n      messages: [\n        { role: \"system\", content: systemPrompt },\n        { role: \"user\", content: rfqText }\n      ]\n    }\n  }\n}];"
+      },
+      "id": "c3333333-3333-4333-8333-333333333302",
+      "name": "1. Справочник завода и промпт",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://openrouter.ai/api/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "={{ 'Bearer ' + $json.apiKey }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.requestBody) }}",
+        "options": {}
+      },
+      "id": "c3333333-3333-4333-8333-333333333303",
+      "name": "2. Разбор сленга заявки (ИИ)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        700,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const resp = $input.first().json;\nconst prev = $('1. Справочник завода и промпт').first().json;\nconst catalog = prev.catalog || [];\nconst discountFactor = prev.discountFactor || 1.0;\n\nlet rawText = \"\";\ntry {\n  rawText = resp.choices[0].message.content || \"\";\n} catch (e) {\n  rawText = JSON.stringify(resp);\n}\n\nconst cleaned = rawText.replace(/```json\\s*/gi, \"\").replace(/```/g, \"\").trim();\nlet parsedItems = [];\ntry {\n  const obj = JSON.parse(cleaned);\n  parsedItems = Array.isArray(obj.items) ? obj.items : [];\n} catch (e) {\n  parsedItems = [];\n}\n\nlet matchedCount = 0;\nlet customHoldCount = 0;\nlet totalRub = 0;\nconst lines = [];\n\nfor (const row of parsedItems) {\n  const skuObj = catalog.find(c => c.sku === row.sku);\n  const qty = Number(row.qty) || 0;\n  const u = (row.input_unit || \"\").toLowerCase();\n\n  if (!skuObj) {\n    customHoldCount++;\n    lines.push(`⏸ [ТЕХНОЛОГУ] ${row.raw_line} (${row.note || \"нет в прайсе\"})`);\n    continue;\n  }\n\n  matchedCount++;\n  let billQty = qty;\n  let calcExplain = `${qty} ${skuObj.unit}`;\n\n  if (skuObj.kgPerMeter && (u === \"м\" || u === \"m\" || u === \"м.п.\")) {\n    billQty = Number(((qty * skuObj.kgPerMeter) / 1000).toFixed(3));\n    calcExplain = `${qty} м -> ${billQty} т`;\n  } else if (skuObj.metersPerPack && (u === \"м\" || u === \"m\")) {\n    billQty = Math.ceil(qty / skuObj.metersPerPack);\n    calcExplain = `${qty} м -> ${billQty} бухт`;\n  } else if (skuObj.m2PerPack && (u === \"м2\" || u === \"m2\")) {\n    billQty = Math.ceil(qty / skuObj.m2PerPack);\n    calcExplain = `${qty} м2 -> ${billQty} рул.`;\n  }\n\n  const lineSum = Math.round(billQty * skuObj.pricePerUnit * discountFactor);\n  totalRub += lineSum;\n  lines.push(`✓ ${skuObj.name} | ${calcExplain} | ${lineSum.toLocaleString(\"ru-RU\")} ₽`);\n}\n\nconst status = customHoldCount > 0 ? \"Needs Engineer / Технологу\" : \"Ready Draft / Готово\";\nconst linesText = (`Скидка: ${prev.discountLabel}\\n` + lines.join(\"\\n\")).slice(0, 1900);\n\nconst notionPayload = {\n  parent: { database_id: \"427f9be0ad3a8160a883cc4de1500586\" },\n  properties: {\n    \"RFQ / Заявка\": { title: [{ text: { content: prev.rfqTitle.slice(0, 180) } }] },\n    \"Status / Статус\": { status: { name: status } },\n    \"Matched SKUs / По прайсу\": { number: matchedCount },\n    \"Custom Hold / Нестандарт\": { number: customHoldCount },\n    \"Quote Total / Сумма RUB\": { number: totalRub },\n    \"Line Items / Строки\": { rich_text: [{ text: { content: linesText } }] }\n  }\n};\n\nreturn [{\n  json: {\n    rfqTitle: prev.rfqTitle,\n    status,\n    matchedCount,\n    customHoldCount,\n    totalRub,\n    linesText,\n    notionPayload\n  }\n}];"
+      },
+      "id": "c3333333-3333-4333-8333-333333333304",
+      "name": "3. Точный расчёт по прайсу (Код)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.notion.com/v1/pages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer REDACTED"
+            },
+            {
+              "name": "Notion-Version",
+              "value": "2022-06-28"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.notionPayload) }}",
+        "options": {}
+      },
+      "id": "c3333333-3333-4333-8333-333333333305",
+      "name": "4. Запись в Notion (Demo 3)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1220,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Форма теста Производства": {
+      "main": [
+        [
+          {
+            "node": "1. Справочник завода и промпт",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Справочник завода и промпт": {
+      "main": [
+        [
+          {
+            "node": "2. Разбор сленга заявки (ИИ)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2. Разбор сленга заявки (ИИ)": {
+      "main": [
+        [
+          {
+            "node": "3. Точный расчёт по прайсу (Код)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3. Точный расчёт по прайсу (Код)": {
+      "main": [
+        [
+          {
+            "node": "4. Запись в Notion (Demo 3)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4. Запись в Notion (Demo 3)": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

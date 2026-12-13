@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>Каталог проблем и решений · Исследование МСП</title>
+<style>
+:root{--ink:#192e30;--muted:#546d70;--deep:#103835;--teal:#09685e;--mint:#e1f3ee;--line:#dbe3de;--paper:#f4f6f2;--gold:#ebc575;--side:258px;--bar:74px;--radius:16px}
+*{box-sizing:border-box}
+html{font:15px/1.53 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);scroll-padding-top:88px}
+body,p,h1,h2,h3,fieldset,dl,dd{margin:0}button,input,select,textarea{font:inherit;color:inherit;min-width:0}button,summary,select,input[type=checkbox]{cursor:pointer}button{border:0;background:none;line-height:1.3;padding:0}a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+button:disabled{opacity:.38;cursor:default}:focus-visible{outline:3px solid #de961e;outline-offset:3px}button:focus:not(:focus-visible){outline:0}svg{width:18px;height:18px;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}input[type=checkbox]{width:17px;height:17px;accent-color:var(--teal);flex:none;margin:0}
+[hidden]{display:none!important}b,strong{font-weight:650}.flex,.btn,.seg,.switch,.line{display:flex;align-items:center;gap:9px}.line{justify-content:space-between}.wrap{flex-wrap:wrap}.btn{border:1px solid #cbd9d3;border-radius:9px;background:#fff;min-height:38px;padding:8px 12px;font-size:14px;font-weight:600;justify-content:center;transition:background .15s,color .15s}.btn.icon{width:38px;padding:6px}.btn:hover:not(:disabled),.seg button:hover,.switch button:hover{background:#e9f1ed}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.btn.primary:hover:not(:disabled){background:#064f47}.seg,.switch{background:#e8eeea;border-radius:10px;padding:4px;gap:2px}.seg button,.switch button{display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 11px;color:#486461;font-size:14px;border-radius:7px;font-weight:600;min-height:31px}.seg button.on,.switch button.on{background:white;color:var(--deep);box-shadow:0 1px 4px #123c3220}.tiny{font-size:13px;line-height:1.48;color:var(--muted)}.caps{font-size:11px;font-weight:700;letter-spacing:1.45px;text-transform:uppercase}.tag{display:inline-flex;align-items:center;gap:6px;background:var(--mint);color:#0a6359;border-radius:7px;padding:4px 9px;font-weight:600;font-size:13px;line-height:1.42}.tag.plain{background:#eef1ee;color:#44635e}.tag.alt{color:#855513;background:#fff2d9}
+aside{position:fixed;inset:0 auto 0 0;background:var(--deep);color:white;width:var(--side);z-index:5;overflow:auto;padding:25px 19px 28px;scrollbar-color:#446663 var(--deep);scrollbar-width:thin}
+.brand{gap:12px;margin:2px 0 25px}.brand b{font-size:19px;letter-spacing:-.52px;display:block;line-height:1.25}.brand .caps{color:#bad0ca;font-size:10px}.brand svg{width:34px;height:38px;color:var(--gold)}.progress{padding:16px;border:1px solid #38605a;border-radius:13px;background:#1a4642;color:#eafaef;font-size:13px}.progress b{font-size:15px;color:#fff;font-variant-numeric:tabular-nums}.meter{background:#426962;height:5px;border-radius:8px;overflow:hidden;margin:11px 0}.meter span{display:block;height:100%;background:var(--gold);min-width:0}.progress small{font-size:12px;color:#c3d9d4}.progress button{color:var(--gold);font-size:12px;text-align:left;font-weight:600}.sidehead{margin:26px 0 14px}.sidehead .caps{color:#b4cdc6}.sidehead button{color:var(--gold);font-size:13px}.sidehead button:hover,.progress button:hover{text-decoration:underline}.filter{display:block;color:#c6dad6;font-size:12px;font-weight:500;margin:10px 0}.filter select,.filter input{display:block;appearance:none;width:100%;padding:7px 25px 8px 10px;border:1px solid #3b635e;background:#1a4642;border-radius:8px;margin-top:5px;font-size:14px;line-height:1.36;color:#fff;text-overflow:ellipsis}.filter select:hover{border-color:#8cb7ad}.filter option{color:var(--ink);background:white}.filter .sel{position:relative;display:block}.filter .sel svg{position:absolute;right:8px;top:calc(50% - 7px);width:15px;height:15px;pointer-events:none}.filter.active select{background:#24544d;border-color:var(--gold);color:#ffe6b7}.filter.active .sel svg{color:var(--gold)}.divider{height:1px;background:#345b56;margin:18px 0}.side-help{font-size:12px;color:#b8d3cd;margin-top:18px}.asideclose,.mobile{display:none}#curtain{position:fixed;inset:0;background:#0a292990;z-index:4}
+main{margin-left:var(--side);min-width:0}header{position:sticky;top:0;z-index:3;background:#f4f6f2f7;border-bottom:1px solid var(--line)}.max{max-width:1500px;margin:auto;padding-left:clamp(16px,2.65vw,46px);padding-right:clamp(16px,2.65vw,46px)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:var(--bar);padding-block:14px}.search{min-width:100px;display:flex;align-items:center;gap:9px;flex:1;max-width:610px;font-size:14px;border:1px solid #ccd8d3;background:white;border-radius:10px;padding:0 13px;height:41px;color:#516f69}.search input{width:100%;height:100%;border:0;outline:0;background:none;color:var(--ink)}.search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px #09685e24}.search kbd{border:1px solid var(--line);font:13px "Segoe UI";border-radius:4px;padding:1px 6px}.toolbar .btn{min-height:40px}.toolbar .seg{flex:none}.toolbar .seg svg{width:16px}
+#workspace{padding-top:19px;padding-bottom:56px}.navline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.navline>.flex{flex-wrap:wrap;gap:10px}.navline .switch button{font-size:13px}.navline strong{font-size:14px}.jump{font-size:14px;display:flex;align-items:center;gap:7px;color:var(--muted);font-variant-numeric:tabular-nums}.jump input{border:1px solid #d2dfd8;border-radius:8px;padding:5px 3px;width:50px;text-align:center;background:#fff;color:var(--ink);font-weight:650;appearance:textfield}.jump input::-webkit-inner-spin-button,.jump input::-webkit-outer-spin-button{-webkit-appearance:none}.jump button{padding-inline:8px;font-size:13px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.chips:empty{display:none}.chips button{border:1px solid #bfd9d0;background:#e5f1eb;color:#155a51;border-radius:20px;display:flex;align-items:center;gap:6px;font-size:13px;padding:6px 10px}.chips svg{width:14px;height:14px}
+.reading{display:grid;grid-template-columns:minmax(0,1fr) clamp(239px,19vw,300px);align-items:start;gap:20px}.panel{border:1px solid var(--line);background:white;border-radius:var(--radius);box-shadow:0 2px 4px #183b2f03;min-width:0;overflow-wrap:anywhere}.story{padding:clamp(22px,2.2vw,40px)}.where{color:var(--teal);font-size:14px;font-weight:650;display:flex;align-items:center;flex-wrap:wrap;gap:8px}.where .dot{color:#70847d}.where svg{width:17px}.where .country{font-weight:550;color:var(--muted)}.type{font-weight:650;font-size:19px;letter-spacing:-.4px;margin:5px 0 0}.type::first-letter{text-transform:uppercase}.dept{margin:2px 0 20px;color:var(--muted);font-size:14px}.problem{padding:19px 22px 21px;background:#f5f4ee;border-radius:13px}.problem .caps{color:#7a591d}.problem h1{font-size:clamp(23px,1.85vw,32px);line-height:1.22;letter-spacing:-.65px;font-weight:650;margin:9px 0 12px;text-wrap:pretty}.problem p,.story .body{font-size:16px;line-height:1.62;white-space:pre-line}.problem p{color:#374648}.variant{padding:20px 0 4px}.variant label{margin-bottom:7px}.variant button{color:#456763;font-size:13px;font-weight:600;padding:7px 10px;border-radius:8px;border:1px solid #d3e1db;display:flex;gap:5px;align-items:center}.variant button.on{color:#fff;background:var(--teal);border-color:var(--teal)}.variant button:hover:not(.on){background:#edf6f1}.variant .tiny{margin-top:7px}.part{padding-top:20px}.part h2,.demo h2{font-size:16px;letter-spacing:-.16px;line-height:1.38;display:flex;align-items:center;gap:9px;margin-bottom:8px;font-weight:670}.part h2 svg{color:var(--teal);width:19px;height:19px}.part h3{font-size:21px;line-height:1.28;letter-spacing:-.48px;color:var(--teal);margin:2px 0 8px}.part .body{color:#344d4d}.part.result,.demo{background:#eff8f3;padding:16px 19px;margin-top:19px;border-radius:12px}.part.result h2{color:#145749}.demo{background:#f4f6f8;border-left:3px solid #728d98;border-radius:0 10px 10px 0;margin:22px 0}.demo h2{font-size:14px;color:#3c616b}.demo .body{font-variant-numeric:tabular-nums;font-size:15px}.measure{margin-top:20px;color:#455d5c;font-size:15px}.measure b{color:var(--ink);display:block;margin-bottom:4px}
+details{border-top:1px solid var(--line)}summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 0;font-size:15px;font-weight:630}summary::-webkit-details-marker{display:none}summary:hover{color:var(--teal)}details[open]>summary>svg{transform:rotate(180deg)}details:last-child:not([open]) summary{padding-bottom:0}dt{font-size:13px;color:var(--muted);font-weight:650;margin:0 0 4px}dd{margin:0 0 17px;white-space:pre-line}.sourceList{list-style:none;margin:6px 0 18px;padding:0}.sourceList li{display:flex;align-items:baseline;gap:9px;margin:10px 0;font-size:14px}.sourceList .sid{font:12px Consolas,monospace;color:var(--muted)}.sourceList svg{width:13px;height:13px;vertical-align:baseline;margin-left:6px}
+.rail{display:grid;gap:16px;min-width:0}.rail>.panel{padding:18px}.rail h2{font-size:16px;letter-spacing:-.2px;line-height:1.38;margin-bottom:14px}.savebox label{font-size:14px;font-weight:600}.savebox button{justify-content:flex-start;width:100%;margin:7px 0;border-color:#dce4df;gap:11px;font-weight:550;min-height:37px}.savebox button.on{background:#e7f2ed;border-color:#9ac6b6;color:var(--teal)}.savebox button[data-flag=fav].on{background:#fff6dc;color:#805717;border-color:#e8cc89}.savebox button[data-flag=reject].on{background:#fff1ee;color:#994230;border-color:#e9bcb1}.savebox button.on svg{fill:currentColor;fill-opacity:.15}.savebox .commentarea{display:block;margin:17px 0 3px}.commentarea textarea{display:block;width:100%;resize:vertical;background:#fafbf9;border:1px solid #cddad3;min-height:92px;max-height:420px;font-size:14px;line-height:1.5;font-weight:400;border-radius:8px;padding:10px 11px;margin-top:7px}.saveinfo{font-size:12px;color:#526c67}.checkline{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);cursor:pointer}.rail dl{font-size:14px}.rail dt{font-weight:500}.rail dd{font-weight:550;line-height:1.4;margin-bottom:12px}.rail dd:last-child{margin-bottom:0}.rail .key{margin:13px 0 0;border-top:1px solid var(--line);padding-top:11px;font-size:12px;color:var(--muted)}.sticky{position:sticky;top:calc(var(--bar) + 16px);align-self:start}.bottom{padding-top:20px}.bottom .btn{font-size:14px}.bottom .tiny{text-align:center}
+.tablepane{overflow:auto;max-height:calc(100vh - 250px);min-height:220px;border-top:1px solid var(--line)}.tablepane table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;min-width:900px;text-align:left}.tablepane th{position:sticky;top:0;z-index:1;background:#e8efeb;padding:12px 10px;color:#3a5752;font-size:13px;font-weight:650;vertical-align:middle;border-bottom:1px solid #cddbd4;white-space:nowrap}.tablepane td{padding:14px 10px;border-bottom:1px solid #e1e9e4;vertical-align:top;line-height:1.45}.tablepane tbody tr:last-child td{border-bottom:0}.tablepane td:first-child,.tablepane th:first-child{padding-left:16px;width:44px}.tablepane tbody tr:hover{background:#f3f9f5}.tablepane tbody tr{cursor:pointer}.tablepane tr.current{background:#f1f8f5}.tablepane .openrow{font-weight:650;text-align:left;color:#075e56;line-height:1.42;font-size:14px}.tablepane .openrow:hover{text-decoration:underline}.tablepane td small{display:block;color:var(--muted);font-size:12px;line-height:1.4;margin-top:4px}.tablepane .tag{font-size:12px;padding:3px 6px}.tablehead{padding:12px 16px;font-size:14px}.tablehead label,.tablepane label{cursor:pointer}.tablehead button:not(.btn){color:var(--teal);font-size:13px;font-weight:600}.empty{padding:48px 18px;text-align:center}.empty h2{font-size:22px}.empty p{margin:10px auto 20px}.empty button{margin:auto}
+dialog{max-width:min(480px,calc(100vw - 22px));width:480px;border:none;color:var(--ink);border-radius:17px;padding:23px;box-shadow:0 16px 100px #08141740}dialog::backdrop{background:#0a282988}dialog h2{font-size:20px}dialog .sub{margin:13px 0;text-align:left}.dlgtitle{padding-top:16px;margin-top:16px;border-top:1px solid var(--line);font-weight:650}.tools .btn{width:100%;margin:10px 0}.tools .tiny{margin:6px 0}.warn{padding:10px;margin:8px 0;background:#fff1d2;border-radius:9px;color:#795312;font-size:14px}.notice{position:fixed;bottom:20px;left:50%;max-width:calc(100vw - 24px);transform:translateX(-50%);background:var(--deep);color:white;box-shadow:0 5px 16px #142b2930;padding:12px 19px;border-radius:12px;z-index:8;font-size:14px}.loading{padding:36px}
+</style>
+<style>
+aside .brand b{font-size:18px}
+.filter select:focus-visible{outline-color:#e9c97c}.filter select{cursor:pointer}summary span{flex:1}.study-head{padding-bottom:16px;font-size:13px;color:var(--muted)}.rail .status dd{font-weight:500}.copy{font-size:13px;color:var(--muted)}.sidenote{margin:10px 0}.nojs{margin:20px auto;max-width:600px;padding:18px}.small-link{color:var(--teal);font-size:13px;font-weight:600}.story .where{font-size:16px}.variant .flex button{white-space:normal;text-align:left}.tablepane th button{font-weight:inherit}.tablepane th button:hover{color:#06463e;text-decoration:underline}.tablepane tbody td:nth-child(3){min-width:180px}.tablepane tbody td:nth-child(4),.tablepane tbody td:nth-child(5){min-width:174px}.tag{max-width:100%;white-space:normal}.navline .btn{flex:none}.stat{min-width:0}.filter option{font:14px system-ui}.checkline input{margin-right:1px}.tablehead strong{color:var(--teal)}.notes{overflow-wrap:anywhere}.nosave{font-size:13px;line-height:1.4;color:#894706}.tiny.actions{margin:12px 0}.groupnames{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.panel .where{font-weight:650}textarea{font-family:inherit}
+@media(max-height:765px){.sticky{position:static}.rail{gap:12px}}
+@media(max-width:1230px){:root{--side:235px}.toolbar{gap:9px}.max{padding-inline:20px}.reading{gap:14px}.rail>.panel{padding:15px}.btn{padding-inline:10px}.seg button{padding-inline:9px}.story{padding:22px}.problem{padding:17px 18px}}
+@media(max-width:1060px){:root{--side:280px}aside{display:none}.drawer aside{display:block}.asideclose{display:block;position:absolute;top:9px;right:10px;padding:6px;color:#d6e9df}main{margin-left:0}.mobile{display:flex}.toolbar .seg button span{display:none}.search kbd{display:none}.max{padding-inline:18px}}
+@media(max-width:775px){.reading{display:flex;flex-direction:column;gap:12px}.story,.rail{width:100%}.sticky{position:static}.rail{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar .btn span{display:none}.toolbar .btn{padding-inline:9px}.toolbar .seg button{padding-inline:9px}.navline .switch button{font-size:12px;padding:6px 8px}.navline>.flex{gap:7px}.navline{gap:10px}.max{padding-inline:14px}.btn,.switch button{font-size:13px}.tablepane{max-height:68vh}.brand{margin-top:14px}.toolbar{min-height:62px;padding-block:10px}.problem h1{font-size:23px}.story{padding:20px}.jump .btn{min-height:34px}}
+@media(max-width:525px){:root{--side:min(300px,93vw)}html{font-size:14px}.max{padding-inline:10px}.rail{grid-template-columns:1fr}.toolbar{gap:6px}.toolbar .seg button{padding-inline:6px}.search{padding-inline:9px;gap:6px}.search input{font-size:14px}.toolbar .btn{padding-inline:8px}#workspace{padding-top:13px}.story{padding:15px}.problem{padding:16px}.problem h1{font-size:21px}.story .body,.problem p{font-size:15px;line-height:1.58}.part h3{font-size:19px}.navline,.navline>.flex,.jump{width:100%;justify-content:space-between;gap:5px}.navline strong{font-size:13px}.bottom .tiny{display:none}.notice{width:max-content;bottom:13px}.type{font-size:18px}.seg svg{width:15px}.filter select{font-size:16px}.search svg{display:none}.toolbar .search{min-width:65px}.rail>.panel{padding:17px}.rail .btn{min-height:42px}.tablepane .openrow{font-size:15px}.navline .jump input{width:46px}.navline .jump button{padding:7px}.jump .btn svg{width:14px}.navline .btn{font-size:13px}.navline .switch button{padding-inline:6px}}
+@media print{aside,header,.navline,.bottom,.chips,.savebox,dialog,.notice,#curtain{display:none!important}main{margin:0}.reading,.rail{display:block}.panel,.problem,.part.result,.demo{border:none;padding:8px;background:white;color:black}.sticky{position:static}.tablepane{overflow:visible;max-height:none}.tablepane table{min-width:0}.story h1{font-size:20px}body,html{background:white}}
+</style>
+</head>
+<body>
+<noscript><p class="nojs">Для работы локального каталога нужно разрешить выполнение JavaScript в браузере.</p></noscript>
+<aside id="filters" aria-label="Отбор решений">
+<button type="button" class="asideclose" id="closeFilters" aria-label="Закрыть фильтры" data-icon="x"></button>
+<div class="brand flex"><svg viewBox="0 0 34 38" aria-hidden="true"><rect x="2" y="6" width="25" height="30" rx="4"/><path d="M8 2h20a4 4 0 0 1 4 4v24M8 14h13M8 21h13M8 28h7"/></svg><div><b>Каталог решений</b><span class="caps">Исследование МСП</span></div></div>
+<div class="progress"><div class="line"><span>Просмотрено</span><b id="count">—</b></div><div class="meter"><span id="meter"></span></div><div class="line wrap"><small id="nFav"></small><button id="resume">Продолжить</button></div></div>
+<div class="sidehead line"><b class="caps">Фильтры</b><button id="clear">Сбросить всё</button></div>
+<div id="filterFields"></div>
+<div class="side-help">Отметки и заметки хранятся в этом браузере. Перед переносом файла сохраните их через «Экспорт».</div>
+<div class="side-help">Стрелки ← и → листают карточки. Клавиша / открывает поиск.</div>
+</aside>
+<div id="curtain" hidden></div>
+<main>
+<header>
+<div class="toolbar max">
+<button class="btn mobile" id="openFilters" aria-label="Фильтры" title="Фильтры" data-icon="filter"><span>Фильтры</span></button>
+<label class="search"><span data-icon="search"></span><input id="search" type="search" autocomplete="off" placeholder="Поиск по каталогу" aria-label="Поиск по тексту и ID"><kbd>/</kbd></label>
+<div class="seg" id="view" aria-label="Вид каталога"><button data-view="card" title="Карточки" aria-label="Карточки" class="on" data-icon="card"><span>Карточки</span></button><button data-view="table" title="Таблица" aria-label="Таблица" data-icon="table"><span>Таблица</span></button></div>
+<button id="tools" class="btn primary" aria-label="Экспорт и импорт" title="Экспорт и импорт" data-icon="download"><span>Экспорт</span></button>
+</div></header>
+<div id="workspace" class="max">
+<div id="storage" class="warn" role="status" hidden>Браузер запретил запись на диск. Отметки доступны до закрытия страницы. Сохраните их в JSON через «Экспорт».</div>
+<div class="navline">
+<div class="flex"><strong aria-live="polite" id="found"></strong><div class="switch" id="mode"><button data-mode="all">Все</button><button data-mode="ai">С ИИ</button><button data-mode="classic">Без ИИ</button></div></div>
+<div class="jump" id="jump"><button class="btn" data-step="-1" data-icon="left">Предыдущая</button><label><input type="number" id="index" aria-label="Номер карточки" min="1"></label><span id="total"></span><button class="btn" data-step="1">Следующая <span data-icon="right"></span></button></div>
+</div>
+<div class="chips" id="chips"></div>
+<div id="desk"><p class="loading">Загрузка карточек…</p></div>
+</div>
+</main>
+<dialog id="dialog" class="tools">
+<div class="line"><h2>Экспорт и импорт</h2><button class="btn icon" id="closeDialog" aria-label="Закрыть окно" data-icon="x"></button></div>
+<p class="tiny sub">Файлы сохраняются на вашем устройстве. Исходные материалы исследования не меняются.</p>
+<div class="dlgtitle">Выбранные решения</div>
+<p class="tiny" id="selectionInfo"></p>
+<button class="btn primary" id="exportSelection" data-icon="download">Скачать решения в CSV</button>
+<button class="btn" id="exportJSON" data-icon="download">Скачать решения в JSON</button>
+<div class="dlgtitle">Все отметки и комментарии</div>
+<button class="btn" id="backup" data-icon="download">Сохранить копию в JSON</button>
+<button class="btn" id="restore" data-icon="upload">Импортировать копию</button>
+<input type="file" accept=".json,application/json" id="file" hidden>
+<p class="tiny">Копия включает заметки, отметки и историю просмотров. При импорте можно проверить количество совпадений до замены.</p>
+<div id="importInfo" role="status"></div>
+<button class="btn primary" id="confirmImport" hidden>Применить импорт</button>
+</dialog>
+<div class="notice" id="notice" role="status" hidden></div>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),norm=v=>String(v||'').toLowerCase().replaceAll('ё','е').replace(/\s+/g,' ').trim();
+const paths={x:'M6 6l12 12M6 18 18 6',down:'m5 9 7 7 7-7',search:'M16 16l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0',left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7',card:'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M7 8h10M7 12h10M7 16h6',table:'M4 4h16q1 0 1 1v14q0 1-1 1H4q-1 0-1-1V5q0-1 1-1M3 10h18M3 15h18M10 10v10',filter:'M3 6h9m4 0h5M3 12h3m4 0h11M3 18h10m4 0h4M12 4v4m-4 2v4m7 2v4',download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',upload:'M12 15V3M7 8l5-5 5 5M4 16v4h16v-4',fav:'m12 2 3.1 6.5 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z',reject:'M8 8l8 8M8 16l8-8M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0',later:'M6 3h12v18l-6-4-6 4Z',solve:'M4 13l5 5L20 6',steps:'M4 5h2M4 12h2M4 19h2M10 5h10M10 12h10M10 19h10',result:'M3 6l9-4 9 4v12l-9 4-9-4ZM3 6l9 5 9-5m-9 5v11',limits:'M12 8v5m0 4h.01M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0',ext:'M10 14 21 3m-8 0h8v8M9 5H4v15h15v-5'};
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
+document.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)));
+const input=JSON.parse($('dataset').textContent);
+
+const degree={A:'Полное устранение',B:'Существенное уменьшение',C:'Частичное уменьшение',D:'Предотвращение',E:'Раннее обнаружение',F:'Прогноз риска',G:'Поддержка решения',H:'Контроль процесса',I:'Изменения в организации работы',J:'Технология нецелесообразна',K:'Технический способ не найден',L:'Недостаточно данных'};
+const grades={A:'Есть работающий аналог',B:'Подтверждены компоненты',C:'Нужна проверка',D:'Зависит от условий',E:'Нет подтверждения'};
+const conf={A:'Высокая',B:'Достаточная',C:'Предварительная',D:'Гипотеза'};
+const diff={1:'Простая автоматизация',2:'Несколько связей',3:'Прикладное решение',4:'Сложное решение',5:'Программная платформа'};
+const flags={fav:'Избранное',later:'Изучить позже',reject:'Не подходит'}, labels={fav:'В избранное',later:'Изучить позже',reject:'Не подходит'};
+const options=[['country','Страна','Все страны'],['industry','Отрасль','Все отрасли'],['type','Тип бизнеса','Все типы бизнеса'],['dept','Подразделение','Все подразделения'],['variant','Вариант','Все варианты'],['tech','Технология','Все технологии'],['difficulty','Сложность','Любая сложность',diff],['status','Степень решения','Любая степень',degree],['local','Достоверность проблемы','Все уровни',conf],['grade','Подтверждение решения','Все уровни',grades],['features','Особенности','Все записи',{agent:'ИИ-агенты',org:'Организационные меры',hidden:'Скрытые потребности',main:'Только основные'}],['marks','Мои отметки','Любые отметки',{...flags,pick:'Выбрано для экспорта',note:'С комментариями',unread:'Не просмотрено',read:'Просмотрено'}]];
+const rows=Array.isArray(input)?input:input.rows;
+const stringify=x=>typeof x==='object'&&x!==null?JSON.stringify(x):String(x??'');
+const keys=new Map(), group=new Map(), searchText=new Map();
+for(const r of rows){
+ keys.set(r.id,r);
+ if(!group.has(r.mid))group.set(r.mid,[]);
+ group.get(r.mid).push(r);
+ searchText.set(r.id,norm([r.id,r.mid,r.pid,r.country,r.industry,r.type,r.dept,r.title,r.problem,r.name,r.help,r.steps,r.result,r.limits,r.metric,r.example,r.tech,r.degree,r.variant,...Object.values(r.details||{}).map(stringify),...(r.sources||[]).map(x=>x.title),...(r.refs||[]).map(x=>x.title)].join(' ')));
+}
+const unique=(arr)=>[...new Set(arr.filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b),'ru',{numeric:true}));
+const prefs='sme-stage2-review-v1';
+let canSave=true, state={marks:Object.create(null),seen:Object.create(null),last:''}, filters={}, mode='all',view='card',items=[],idx=0,sort='',reverse=false,pending,noticeTimer;
+const current=()=>items[idx],marks=id=>state.marks[id]||{},seen=id=>!!state.seen[id];
+function clean(raw){
+ const z={marks:Object.create(null),seen:Object.create(null),last:''};
+ if(!raw||typeof raw!=='object'||!raw.marks||typeof raw.marks!=='object'||Array.isArray(raw.marks)||!raw.seen||typeof raw.seen!=='object'||Array.isArray(raw.seen))throw Error('Нужен файл отметок, сохранённый через «Сохранить копию в JSON».');
+ for(const id of keys.keys()){
+  if(raw.seen[id]===true)z.seen[id]=true;
+  const a=raw.marks[id];
+  if(!a||typeof a!=='object')continue;
+  const b={};
+  for(const k of [...Object.keys(flags),'pick'])if(a[k]===true)b[k]=true;
+  if(typeof a.note==='string'&&a.note)b.note=a.note;
+  if(Object.keys(b).length)z.marks[id]=b;
+ }
+ if(keys.has(raw.last))z.last=raw.last;
+ return z;
+}
+try{const x=localStorage.getItem(prefs);if(x)state=clean(JSON.parse(x));}catch{canSave=false;$('storage').hidden=false}
+function save(){
+ if(canSave)try{localStorage.setItem(prefs,JSON.stringify(state))}catch{canSave=false;$('storage').hidden=false}
+ const tip=$('saveTip');
+ if(tip)tip.textContent=canSave?'Сохранено в этом браузере':'Только до закрытия страницы';
+}
+function notify(msg){$('notice').textContent=msg;$('notice').hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('notice').hidden=true,3200)}
+function progress(){
+ const n=Object.keys(state.seen).length;
+ $('count').textContent=n+' из '+rows.length;
+ $('meter').style.width=(rows.length?100*n/rows.length:0)+'%';
+ $('nFav').textContent='В избранном · '+rows.filter(r=>marks(r.id).fav).length;
+ $('resume').disabled=!rows.some(r=>!seen(r.id));
+ $('resume').textContent=$('resume').disabled?'Все просмотрены':'Продолжить →';
+}
+function mark(id,k,v){
+ if(!keys.has(id))return;
+ const a=state.marks[id]||{};
+ if(v)a[k]=v;else delete a[k];
+ if(k==='reject'&&v){delete a.fav;delete a.later}
+ if((k==='fav'||k==='later')&&v)delete a.reject;
+ if(Object.keys(a).length)state.marks[id]=a;else delete state.marks[id];
+ save();progress();
+}
+function fillFilters(){
+ $('filterFields').innerHTML=options.map(([k,label,placeholder,choices])=>{
+  let all=rows;
+  if(k==='type'&&filters.industry)all=rows.filter(x=>x.industry===filters.industry);
+  const vals=k==='status'?Object.keys(degree).filter(a=>rows.some(r=>String(r.status).includes(a))):choices&&!['local','grade','difficulty'].includes(k)?Object.keys(choices):unique(all.map(r=>String(r[k]??'')));
+  const val=filters[k]||'';
+  if(val&&!vals.includes(val))vals.push(val);
+  const optionsHtml=vals.map(x=>{
+   const desc=choices?.[x];
+   const name=desc?(k==='features'||k==='marks'?desc:x+' · '+desc):x;
+   return '<option value="'+esc(x)+'"'+(x===val?' selected':'')+'>'+esc(name)+'</option>';
+  }).join('');
+  return '<label class="filter '+(val?'active':'')+'">'+label+'<span class="sel"><select data-filter="'+k+'" title="'+esc(val||placeholder)+'"><option value="">'+placeholder+'</option>'+optionsHtml+'</select>'+icon('down')+'</span></label>';
+ }).join('');
+}
+function matches(r){
+ if(mode==='ai'&&!r.ai)return false;
+ if(mode==='classic'&&(r.ai||r.org))return false;
+ for(const [k,v] of Object.entries(filters)){
+  if(!v)continue;
+  if(k==='status'){if(!String(r.status).includes(v))return false}
+  else if(k==='features'){if(!r[v])return false}
+  else if(k==='marks'){
+   if(v==='read'?!seen(r.id):v==='unread'?seen(r.id):!marks(r.id)[v])return false;
+  }else if(String(r[k])!==v)return false;
+ }
+ return true;
+}
+function setViewBtns(){
+ for(const [name,val] of [['view',view],['mode',mode]])for(const b of $(name).children){const on=b.dataset[name]===val;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))}
+}
+const inlineLink=(k,v)=>'<button type="button" data-remove="'+k+'" aria-label="Снять фильтр '+esc(v)+'">'+esc(v)+icon('x')+'</button>';
+function chips(){
+ let s=options.filter(([k])=>filters[k]).map(([k,l,_,choices])=>inlineLink(k,l+' · '+(choices?.[filters[k]]||filters[k]))).join('');
+ if(mode!=='all')s+=inlineLink('mode',mode==='ai'?'С ИИ':'Без ИИ');
+ $('chips').innerHTML=s;
+}
+function apply(id='',resetScroll=true){
+ const q=norm($('search').value).split(' ').filter(Boolean);
+ items=rows.filter(r=>matches(r)&&q.every(term=>searchText.get(r.id).includes(term)));
+ if(sort)items.sort((a,b)=>(reverse?-1:1)*String(a[sort]).localeCompare(String(b[sort]),'ru',{numeric:true}));
+ idx=Math.max(0,items.findIndex(r=>r.id===id));
+ fillFilters();chips();render(resetScroll);
+}
+function reset(id=''){
+ $('search').value='';mode='all';filters={};sort='';reverse=false;apply(id);
+}
+function setPage(n){
+ if(!items.length)return;
+ idx=Math.min(items.length-1,Math.max(0,Math.trunc(Number(n)||0)));render(true);
+}
+function report(d){
+ const pairs=Object.entries(d||{}).filter(([k,v])=>String(v??'').trim());
+ if(!pairs.length)return '<p class="tiny">Дополнительных данных нет.</p>';
+ return '<dl>'+pairs.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(stringify(v))+'</dd>').join('')+'</dl>';
+}
+const more=(title,body)=>'<details><summary><span>'+esc(title)+'</span>'+icon('down')+'</summary>'+body+'</details>';
+function evidence(arr){
+ if(!Array.isArray(arr)||!arr.length)return '<p class="tiny sub">Отдельные ссылки отсутствуют.</p>';
+ return '<ul class="sourceList">'+arr.map(a=>'<li><span class="sid">'+esc(a.id)+'</span>'+(/^https?:\/\//i.test(a.url)?'<a href="'+esc(a.url)+'" target="_blank" rel="noreferrer noopener">'+esc(a.title||a.url)+icon('ext')+'</a>':'<span>'+esc(a.title)+'</span>')+'</li>').join('')+'</ul>';
+}
+const techTag=r=>r.org?'Организационные меры':r.agent?'ИИ-агент':r.ai?'С ИИ':'Без ИИ';
+const part=(key,heading,body,cls='')=>'<section class="part '+cls+'"><h2>'+icon(key)+heading+'</h2><div class="body">'+esc(body)+'</div></section>';
+const describe=(x,map)=>esc(x)+(map[x]?' · '+esc(map[x]):'');
+const nav=()=>'<div class="line bottom"><button class="btn" data-step="-1">'+icon('left')+'Предыдущая</button><span class="tiny">'+(idx+1)+' из '+items.length+'</span><button class="btn primary" data-step="1">Следующая '+icon('right')+'</button></div>';
+function detailBlocks(r){
+ const a=Object.entries(r.details||{});
+ if(!a.length)return '';
+ if(a.length<45)return more('Подробности и технические сведения',report(r.details));
+ const groups=[['Исходные данные и последствия',0,12],['Варианты и обоснование выбора',12,24],['Процесс до и после изменений',24,38],['Технологии и данные',38,52],['Результаты и показатели',52,63],['Условия и ограничения',63,73],['Реализуемость и проверка',73,a.length]];
+ return groups.filter(([,lo])=>lo<a.length).map(([label,lo,hi])=>more(label,report(Object.fromEntries(a.slice(lo,hi))))).join('');
+}
+function card(r){
+ const a=marks(r.id),variants=group.get(r.mid).filter(x=>items.includes(x)),all=group.get(r.mid);
+ let switcher=all.length>1?'<div class="variant"><div class="flex wrap">'+variants.map((x,i)=>'<button data-target="'+esc(x.id)+'" class="'+(x===r?'on':'')+'" aria-pressed="'+(x===r)+'" title="'+esc(x.name)+'">'+esc(x.variant)+(variants.filter(y=>y.variant===x.variant).length>1?' '+(i+1):'')+'</button>').join('')+(variants.length<all.length?'<button data-related="'+esc(r.mid)+'">Все варианты · '+all.length+'</button>':'')+'</div></div>':'';
+ return '<div class="reading"><div><article class="panel story"><div class="where"><span>'+esc(r.industry)+'</span><span class="dot">·</span><span class="country">'+esc(r.country)+'</span></div><p class="type">'+esc(r.type)+'</p><p class="dept">'+esc(r.dept)+' · '+esc(r.mid)+'</p>'+
+ '<section class="problem"><div class="caps">Проблема</div><h1>'+esc(r.title)+'</h1><p>'+esc(r.problem)+'</p></section>'+switcher+
+ '<section class="part"><h2>'+icon('solve')+'Как можно решить</h2><h3>'+esc(r.name)+'</h3><div class="body">'+esc(r.help)+'</div></section>'+
+ part('steps','Как это будет работать',r.steps)+part('result','Что получит предприниматель',r.result,'result')+part('limits','Что останется нерешённым',r.limits)+
+ '<div class="measure"><b>Как измерить эффект</b>'+esc(r.metric)+'</div><div class="demo"><h2>Пример результата</h2><div class="body">'+esc(r.example)+'</div></div>'+
+ more('Источники исследования · '+(r.sources||[]).length,evidence(r.sources))+more('Технические источники · '+(r.refs||[]).length,evidence(r.refs))+detailBlocks(r)+'</article>'+nav()+'</div>'+
+ '<div class="rail sticky"><section class="panel savebox"><h2>Мои отметки</h2>'+Object.entries(labels).map(([k,label])=>'<button class="btn '+(a[k]?'on':'')+'" data-flag="'+k+'" aria-pressed="'+!!a[k]+'">'+icon(k)+(k==='fav'&&a[k]?'В избранном':label)+'</button>').join('')+
+ '<label class="commentarea">Комментарий<textarea id="note" rows="4" placeholder="Что проверить или обсудить">'+esc(a.note||'')+'</textarea></label><span class="saveinfo" id="saveTip">'+(canSave?'Сохраняется в этом браузере':'Только до закрытия страницы')+'</span>'+
+ '<label class="flex checkline"><input type="checkbox" data-pick="'+esc(r.id)+'" '+(a.pick?'checked':'')+'>Для экспорта</label></section>'+
+ '<section class="panel status"><h2>О решении</h2><div class="groupnames" style="margin-bottom:14px"><span class="tag">'+esc(techTag(r))+'</span><span class="tag plain">'+esc(r.variant)+'</span></div><dl>'+
+ '<dt>Степень решения</dt><dd>'+esc(r.degree||r.status)+'</dd><dt>Технология</dt><dd>'+esc(r.tech)+'</dd><dt>Сложность</dt><dd>'+describe(r.difficulty,diff)+'</dd><dt>Достоверность проблемы здесь</dt><dd>'+describe(r.local,conf)+'</dd><dt>Базовая проблема</dt><dd>'+describe(r.globalGrade,conf)+'</dd><dt>Подтверждение решения</dt><dd>'+describe(r.grade,grades)+'</dd></dl>'+
+ '<p class="key">Проблема '+esc(r.pid)+'<br>Решение '+esc(r.id)+'</p></section></div></div>';
+}
+
+function table(){
+ const cols=[['country','Страна'],['industry','Отрасль и бизнес'],['title','Проблема'],['name','Решение'],['difficulty','Сложность'],['grade','Проверка'],['id','Отметки']];
+ const th=cols.map(([k,l])=>'<th scope="col"'+(sort===k?' aria-sort="'+(reverse?'descending':'ascending')+'"':'')+'><button data-sort="'+k+'">'+l+(sort===k?(reverse?' ↓':' ↑'):'')+'</button></th>').join('');
+ const body=items.map((r,i)=>{
+  const a=marks(r.id);
+  return '<tr data-row="'+i+'" class="'+(seen(r.id)?'current':'')+'"><td><input aria-label="Выбрать '+esc(r.id)+' для экспорта" type="checkbox" data-pick="'+esc(r.id)+'" '+(a.pick?'checked':'')+'></td><td>'+esc(r.country)+'<small>'+esc(r.mid)+'</small></td><td>'+esc(r.industry)+'<small>'+esc(r.type)+'</small></td><td><button type="button" class="openrow" data-target="'+esc(r.id)+'">'+esc(r.title)+'</button><small>'+esc(r.dept)+'</small></td><td>'+esc(r.name)+'<small>'+esc(r.variant)+' · '+esc(techTag(r))+'</small></td><td>'+esc(r.difficulty)+'<small>'+esc(r.tech)+'</small></td><td><span class="tag plain" title="Достоверность проблемы в этом эпизоде">Проблема '+esc(r.local)+'</span><br><span class="tag" title="Подтверждение решения">Решение '+esc(r.grade)+'</span></td><td>'+Object.entries(flags).filter(([k])=>a[k]).map(([k,l])=>'<small>'+l+'</small>').join('')+(a.note?'<small>Есть заметка</small>':'')+(seen(r.id)?'<small>Просмотрено</small>':'')+'<small>'+esc(r.id)+'</small></td></tr>';
+ }).join('');
+ return '<section class="panel"><div class="tablehead line wrap"><label class="flex"><input id="pickAll" type="checkbox">Выделить найденные</label><strong id="picked"></strong><button id="unpick">Снять все выделения</button></div><div class="tablepane"><table aria-label="Список решений"><thead><tr><th scope="col" aria-label="Для экспорта"></th>'+th+'</tr></thead><tbody>'+body+'</tbody></table></div></section><p class="tiny actions">Откройте строку, чтобы прочитать карточку. Нажатие на заголовок сортирует таблицу. Просмотренные решения отмечены светлым фоном.</p>';
+}
+function syncSelection(){
+ const a=rows.filter(x=>marks(x.id).pick),n=items.filter(x=>marks(x.id).pick).length;
+ if($('pickAll')){
+  $('pickAll').checked=!!n&&n===items.length;
+  $('pickAll').indeterminate=n>0&&n<items.length;
+  $('picked').textContent='Выбрано для экспорта · '+a.length;
+ }
+ $('selectionInfo').textContent=a.length?'Будут выгружены все выбранные решения, включая скрытые фильтрами. Выбрано '+a.length+'.':'Отметьте «Для экспорта» в карточке или выделите строки таблицы.';
+ $('exportSelection').disabled=$('exportJSON').disabled=!a.length;
+}
+function render(scrollTop=true){
+ const r=current();
+ setViewBtns();
+ $('found').textContent='Найдено · '+items.length;
+ $('jump').hidden=view==='table'||!items.length;
+ if(r){
+  $('index').max=items.length;$('index').value=idx+1;$('total').textContent='из '+items.length;
+  if(view==='card'){state.seen[r.id]=true;state.last=r.id;save()}
+  $('desk').innerHTML=view==='table'?table():card(r);
+ }else $('desk').innerHTML='<section class="panel empty"><h2>Совпадений нет</h2><p>Измените запрос или снимите часть фильтров.</p><button class="btn primary" id="resetEmpty">Сбросить всё</button></section>';
+ document.querySelectorAll('[data-step]').forEach(b=>b.disabled=Number(b.dataset.step)<0?idx===0:idx>=items.length-1);
+ progress();syncSelection();
+ if(scrollTop)window.scrollTo(0,0);
+}
+function openCard(id){
+ const n=items.findIndex(x=>x.id===id);
+ if(n<0)return;
+ view='card';setPage(n);
+}
+function drawer(on){
+ document.body.classList.toggle('drawer',on);$('curtain').hidden=!on;
+ document.body.style.overflow=on?'hidden':'';
+ if(on)$('closeFilters').focus();
+}
+$('openFilters').onclick=()=>drawer(true);
+$('closeFilters').onclick=$('curtain').onclick=()=>drawer(false);
+matchMedia('(max-width:1060px)').addEventListener?.('change',()=>drawer(false));
+$('resume').onclick=()=>{
+ const pos=rows.findIndex(r=>r.id===state.last),next=rows.slice(pos+1).concat(rows.slice(0,pos+1)).find(r=>!seen(r.id));
+ if(next){view='card';drawer(false);reset(next.id)}
+};
+$('clear').onclick=()=>reset();
+$('filterFields').onchange=e=>{
+ const k=e.target.dataset.filter;if(!k)return;
+ if(e.target.value)filters[k]=e.target.value;else delete filters[k];
+ if(k==='industry')delete filters.type;
+ const y=$('filters').scrollTop;apply();$('filters').scrollTop=y;
+ document.querySelector('[data-filter="'+k+'"]')?.focus({preventScroll:true});
+};
+$('search').oninput=()=>apply();
+$('index').onchange=e=>setPage(Number(e.target.value)-1);
+$('index').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.target.blur()}};
+$('desk').oninput=e=>{
+ if(e.target.id==='note'&&current())mark(current().id,'note',e.target.value);
+};
+document.addEventListener('change',e=>{
+ const el=e.target;
+ if(el.dataset.pick){mark(el.dataset.pick,'pick',el.checked);syncSelection()}
+ if(el.id==='pickAll')bulk(items,el.checked);
+});
+function bulk(list,on){
+ for(const r of list){
+  const m=marks(r.id);
+  if(on)m.pick=true;else delete m.pick;
+  if(Object.keys(m).length)state.marks[r.id]=m;else delete state.marks[r.id];
+ }
+ save();
+ document.querySelectorAll('[data-pick]').forEach(x=>x.checked=!!marks(x.dataset.pick).pick);syncSelection();
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(b){
+  const d=b.dataset;
+  if(d.mode){mode=d.mode;apply();return}
+  if(d.view){
+   if(view===d.view)return;
+   view=d.view;render();
+   if(view==='table'&&items.length){
+    const p=document.querySelector('.tablepane'),tr=document.querySelector('[data-row="'+idx+'"]');
+    if(p&&tr)p.scrollTop=tr.offsetTop-p.offsetTop-55;
+   }
+   return;
+  }
+  if(d.step){setPage(idx+Number(d.step));return}
+  if(d.target){openCard(d.target);return}
+  if(d.related){const id=current().id;filters={};mode='all';$('search').value=d.related;apply(id);return}
+  if(d.remove){if(d.remove==='mode')mode='all';else delete filters[d.remove];apply();return}
+  if(d.sort){reverse=sort===d.sort?!reverse:false;sort=d.sort;apply(current()?.id);return}
+  if(d.flag){
+   const id=current().id,k=d.flag;
+   mark(id,k,!marks(id)[k]);
+   document.querySelectorAll('[data-flag]').forEach(el=>{
+    const flag=el.dataset.flag,on=!!marks(id)[flag];el.classList.toggle('on',on);el.setAttribute('aria-pressed',String(on));
+    if(flag==='fav')el.innerHTML=icon(flag)+(on?'В избранном':'В избранное');
+   });return;
+  }
+  if(b.id==='resetEmpty'){reset();return}
+  if(b.id==='unpick'){bulk(rows,false);return}
+ }
+ const row=e.target.closest('[data-row]');
+ if(row&&!e.target.closest('button,input,a,label')&&!window.getSelection().toString())openCard(items[Number(row.dataset.row)].id);
+});
+document.addEventListener('keydown',e=>{
+ if($('dialog').open)return;
+ if(e.key==='Escape'&&document.body.classList.contains('drawer')){drawer(false);$('openFilters').focus();return}
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('textarea,input,select,[contenteditable]'))return;
+ if(e.key==='/'){e.preventDefault();$('search').focus();return}
+ if(view==='card'&&items.length&&!document.body.classList.contains('drawer')&&['ArrowLeft','ArrowRight'].includes(e.key)){
+  e.preventDefault();const n=idx+(e.key==='ArrowLeft'?-1:1);if(n>=0&&n<items.length)setPage(n);
+ }
+});
+const exportFields={id:'ID решения',mid:'ID проявления',pid:'ID проблемы',country:'Страна',industry:'Отрасль',type:'Тип бизнеса',dept:'Подразделение',title:'Исходная проблема',problem:'Описание',variant:'Вариант',name:'Название решения',help:'Предложение',steps:'Порядок работы',result:'Результат',limits:'Ограничения',metric:'Измерение',example:'Пример',tech:'Технология',difficulty:'Сложность',degree:'Степень решения',local:'Достоверность проявления',globalGrade:'Достоверность проблемы',grade:'Подтверждение решения',ai:'С ИИ',agent:'ИИ-агент',org:'Организационное',main:'Основное',hidden:'Скрытая потребность'};
+function cell(v){
+ let s=typeof v==='boolean'?(v?'Да':'Нет'):String(v??'');
+ if(/^[\s\u0000-\u001f]*[=+@-]/.test(s))s="'"+s;
+ return '"'+s.replaceAll('"','""')+'"';
+}
+function download(name,body,mime){
+ const el=document.createElement('a'),url=URL.createObjectURL(new Blob([body],{type:mime}));
+ el.href=url;el.download=name;document.body.appendChild(el);el.click();el.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+const selected=()=>rows.filter(r=>marks(r.id).pick);
+$('exportSelection').onclick=()=>{
+ const lines=[[...Object.values(exportFields),'Источники','Технические источники','Отметки','Комментарий']];
+ for(const r of selected())lines.push([...Object.keys(exportFields).map(k=>r[k]),...[r.sources,r.refs].map(a=>(a||[]).map(x=>x.url).join(' ')),Object.entries(flags).filter(([k])=>marks(r.id)[k]).map(([,v])=>v).join(', '),marks(r.id).note||'']);
+ download('Выбранные_решения.csv','\ufeff'+lines.map(l=>l.map(cell).join(';')).join('\r\n'),'text/csv;charset=utf-8');
+};
+$('exportJSON').onclick=()=>download('Выбранные_решения.json',JSON.stringify(selected().map(r=>({...r,user:marks(r.id)})),null,2),'application/json;charset=utf-8');
+$('backup').onclick=()=>download('Отметки_каталога.json',JSON.stringify({format:prefs,saved:new Date().toISOString(),...state},null,2),'application/json;charset=utf-8');
+$('tools').onclick=()=>{syncSelection();pending=null;$('confirmImport').hidden=true;$('importInfo').textContent='';$('dialog').showModal()};
+$('closeDialog').onclick=()=>$('dialog').close();
+$('restore').onclick=()=>{$('file').value='';$('file').click()};
+$('file').onchange=async()=>{
+ const f=$('file').files[0];if(!f)return;
+ pending=null;$('confirmImport').hidden=true;
+ try{
+  if(f.size>25000000)throw Error('Размер файла превышает 25 МБ.');
+  const obj=JSON.parse((await f.text()).replace(/^\uFEFF/,''));
+  if(!obj||obj.format!==prefs)throw Error('Выберите копию отметок каталога в формате JSON.');
+  pending=clean(obj);
+  const n=Object.keys(pending.marks).length,existing=Object.keys(pending.marks).filter(id=>state.marks[id]).length;
+  if(!n&&!Object.keys(pending.seen).length)throw Error('В копии нет записей из этого каталога.');
+  $('importInfo').textContent='Найдено записей с отметками или комментариями — '+n+'. Для '+existing+' из них текущие отметки и комментарии будут заменены. Остальные записи сохранятся. История просмотров объединится.';
+  $('confirmImport').hidden=false;
+ }catch(e){$('importInfo').textContent=e instanceof SyntaxError?'Файл не является корректным JSON.':e.message;pending=null}
+};
+$('confirmImport').onclick=()=>{
+ if(!pending)return;
+ const id=current()?.id;
+ Object.assign(state.marks,pending.marks);Object.assign(state.seen,pending.seen);pending=null;save();
+ $('dialog').close();apply(id,false);notify('Отметки и история просмотров импортированы');
+};
+apply(state.last,false);
+</script>
+</body>
+</html>

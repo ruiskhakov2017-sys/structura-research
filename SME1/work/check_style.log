@@ -1,0 +1,345 @@
+{
+  "workbook": "02_Business_Problems.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 25,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 25,
+    "cells": 46461
+  },
+  "titleRanges": {
+    "01 \u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044f!B2:D2": {
+      "expectedColumns": 3,
+      "missing": [],
+      "extendsTo": []
+    },
+    "02 \u0421\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u043a\u0430!B2:L2": {
+      "expectedColumns": 11,
+      "missing": [],
+      "extendsTo": []
+    },
+    "03 \u041e\u0442\u0440\u0430\u0441\u043b\u0438!B2:G2": {
+      "expectedColumns": 6,
+      "missing": [],
+      "extendsTo": []
+    },
+    "04 \u041f\u043e\u0434\u043e\u0442\u0440\u0430\u0441\u043b\u0438!B2:D2": {
+      "expectedColumns": 3,
+      "missing": [],
+      "extendsTo": []
+    },
+    "05 \u0422\u0438\u043f\u044b \u0431\u0438\u0437\u043d\u0435\u0441\u0430!B2:I2": {
+      "expectedColumns": 8,
+      "missing": [],
+      "extendsTo": []
+    },
+    "06 \u041f\u0440\u043e\u0444\u0438\u043b\u0438 \u043a\u043e\u043c\u043f\u0430\u043d\u0438\u0439!B2:Q2": {
+      "expectedColumns": 16,
+      "missing": [],
+      "extendsTo": []
+    },
+    "07 \u0423\u043d\u0438\u043a\u0430\u043b\u044c\u043d\u044b\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b!B2:P2": {
+      "expectedColumns": 15,
+      "missing": [],
+      "extendsTo": []
+    },
+    "08 \u041e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u044b\u0435 \u043f\u0440\u043e\u044f\u0432\u043b\u0435\u043d\u0438\u044f!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "09 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u0420\u043e\u0441\u0441\u0438\u0438!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "10 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u041a\u0430\u0437\u0430\u0445\u0441\u0442\u0430\u043d\u0430!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "11 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u0411\u0435\u043b\u0430\u0440\u0443\u0441\u0438!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "12 \u0424\u0438\u043d\u0430\u043d\u0441\u043e\u0432\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438!B2:N2": {
+      "expectedColumns": 13,
+      "missing": [],
+      "extendsTo": []
+    },
+    "13 \u041f\u043e\u0442\u0435\u0440\u0438 \u0440\u0430\u0431\u043e\u0447\u0435\u0433\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0438!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "14 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u0438\u043a\u043e\u0432!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "15 \u0421\u043a\u0440\u044b\u0442\u044b\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "16 \u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043d\u043d\u044b\u0439 \u0441\u043f\u0440\u043e\u0441!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "17 \u041f\u0440\u0438\u0437\u043d\u0430\u043a\u0438 \u043f\u043b\u0430\u0442\u0451\u0436\u0435\u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "18 \u041c\u0435\u0436\u043e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u044b\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b!B2:P2": {
+      "expectedColumns": 15,
+      "missing": [],
+      "extendsTo": []
+    },
+    "19 \u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u043f\u0440\u043e\u0431\u043b\u0435\u043c!B2:S2": {
+      "expectedColumns": 18,
+      "missing": [],
+      "extendsTo": []
+    },
+    "20 \u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438!B2:P2": {
+      "expectedColumns": 15,
+      "missing": [],
+      "extendsTo": []
+    },
+    "21 \u041d\u0435\u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0435 \u0433\u0438\u043f\u043e\u0442\u0435\u0437\u044b!B2:F2": {
+      "expectedColumns": 5,
+      "missing": [],
+      "extendsTo": []
+    },
+    "22 \u041f\u0440\u043e\u0431\u0435\u043b\u044b \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f!B2:L2": {
+      "expectedColumns": 11,
+      "missing": [],
+      "extendsTo": []
+    },
+    "23 \u041c\u0435\u0442\u043e\u0434\u0438\u043a\u0430 \u043e\u0446\u0435\u043d\u043a\u0438!B2:G2": {
+      "expectedColumns": 6,
+      "missing": [],
+      "extendsTo": []
+    },
+    "24 \u0421\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a \u043f\u043e\u043b\u0435\u0439!B2:E2": {
+      "expectedColumns": 4,
+      "missing": [],
+      "extendsTo": []
+    },
+    "25 \u0421\u0442\u0430\u0442\u0443\u0441 \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f!B2:L2": {
+      "expectedColumns": 11,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "01 \u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044f": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "02 \u0421\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u043a\u0430": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "03 \u041e\u0442\u0440\u0430\u0441\u043b\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "04 \u041f\u043e\u0434\u043e\u0442\u0440\u0430\u0441\u043b\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "05 \u0422\u0438\u043f\u044b \u0431\u0438\u0437\u043d\u0435\u0441\u0430": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "06 \u041f\u0440\u043e\u0444\u0438\u043b\u0438 \u043a\u043e\u043c\u043f\u0430\u043d\u0438\u0439": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "07 \u0423\u043d\u0438\u043a\u0430\u043b\u044c\u043d\u044b\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "08 \u041e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u044b\u0435 \u043f\u0440\u043e\u044f\u0432\u043b\u0435\u043d\u0438\u044f": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "09 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u0420\u043e\u0441\u0441\u0438\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "10 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u041a\u0430\u0437\u0430\u0445\u0441\u0442\u0430\u043d\u0430": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "11 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u0411\u0435\u043b\u0430\u0440\u0443\u0441\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "12 \u0424\u0438\u043d\u0430\u043d\u0441\u043e\u0432\u044b\u0435 \u043f\u043e\u0442\u0435\u0440\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "13 \u041f\u043e\u0442\u0435\u0440\u0438 \u0440\u0430\u0431\u043e\u0447\u0435\u0433\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "14 \u041f\u0440\u043e\u0431\u043b\u0435\u043c\u044b \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u0438\u043a\u043e\u0432": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "15 \u0421\u043a\u0440\u044b\u0442\u044b\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "16 \u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043d\u043d\u044b\u0439 \u0441\u043f\u0440\u043e\u0441": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "17 \u041f\u0440\u0438\u0437\u043d\u0430\u043a\u0438 \u043f\u043b\u0430\u0442\u0451\u0436\u0435\u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "18 \u041c\u0435\u0436\u043e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u044b\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "19 \u0420\u0435\u0439\u0442\u0438\u043d\u0433 \u043f\u0440\u043e\u0431\u043b\u0435\u043c": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "20 \u0418\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "21 \u041d\u0435\u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0435 \u0433\u0438\u043f\u043e\u0442\u0435\u0437\u044b": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "22 \u041f\u0440\u043e\u0431\u0435\u043b\u044b \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "23 \u041c\u0435\u0442\u043e\u0434\u0438\u043a\u0430 \u043e\u0446\u0435\u043d\u043a\u0438": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "24 \u0421\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a \u043f\u043e\u043b\u0435\u0439": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    },
+    "25 \u0421\u0442\u0430\u0442\u0443\u0441 \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": 2.0,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "01 \u0418\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044f": {
+      "bodySizePt": 10,
+      "checkedCells": 0
+    },
+    "02 \u0421\u0432\u043e\u0434\u043d\u0430\u044f \u0441\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u043a\u0430": {
+      "bodySizePt": 10,
+      "checkedCells": 44
+    },
+    "24 \u0421\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0438\u043a \u043f\u043e\u043b\u0435\u0439": {
+      "bodySizePt": 10,
+      "checkedCells": 195
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}
