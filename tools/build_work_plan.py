@@ -10,10 +10,11 @@ ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / 'work'
 CUSTOM = WORK / 'Индивидуальные_проекты'
 SOURCE = ROOT / 'IMPLEMENTATION_PLAN.md'
+PRODUCTS = WORK / 'Продукты_95.md'
 DEST = WORK / 'План_работ.html'
 PAGES = {SOURCE: 'plan', CUSTOM / 'README.md': 'custom',
          CUSTOM / 'Агентства.md': 'research', WORK / 'Открытые_вопросы.md': 'open',
-         WORK / 'Реестр_работы_166.csv': 'services'}
+         WORK / 'Реестр_работы_166.csv': 'services', PRODUCTS: 'products'}
 esc = html.escape
 
 
@@ -83,8 +84,8 @@ def md(path, source):
 
 def plan():
     head, *steps = re.split(r'^## ', read(SOURCE), flags=re.M)
-    intro, _, footer = head.strip().partition('\n\n[Открыть решения')
-    out = [md(SOURCE, intro), '<div class="shortcut"><a href="#services">Проверить услуги →</a><a href="#custom">Если задача своя →</a><a href="#research">Как делают агентства →</a></div>']
+    intro, _, footer = head.strip().partition('\n\n[Открыть продукты')
+    out = [md(SOURCE, intro), '<div class="shortcut"><a href="#products">Открыть 95 продуктов →</a><a href="#services">Проверить задачу →</a><a href="#custom">Если задача своя →</a></div>']
     if len(steps) != 9:
         raise ValueError('Check the number of stages in the plan')
     for num, block in enumerate(steps, 1):
@@ -97,7 +98,7 @@ def plan():
         badge = '<small>Сейчас</small>' if num == 1 else ''
         out.append(f'<details class="stage"{active}><summary><span class="no">{num:02d}</span><b>{esc(heading)}</b>{badge}</summary><div>{md(SOURCE,body)}</div></details>')
     if footer:
-        out.append('<p class="note">'+inline(SOURCE,'[Открыть решения'+footer)+'</p>')
+        out.append('<p class="note">'+inline(SOURCE,'[Открыть продукты'+footer)+'</p>')
     return ''.join(out)
 
 
@@ -121,6 +122,90 @@ def agency_report():
     return ''.join(content)
 
 
+def csv_rows(file):
+    with file.open(encoding='utf-8-sig', newline='') as stream:
+        return list(csv.DictReader(stream, delimiter=';'))
+
+
+def products():
+    original = ROOT / 'sources/antigravity/01_ОТОБРАННЫЕ_УСЛУГИ_СТРУКТУРА_ПОЛНЫЙ_ЧИСТОВОЙ_КАТАЛОГ.md'
+    raw = read(original).split('# ЧАСТЬ Б.')[0].splitlines()
+    source = {}
+    for line_no, line in enumerate(raw, 1):
+        header = re.match(r'^## (\d+)\. ', line)
+        if header:
+            section = int(header[1])
+        item = re.match(r'^(\d+)\. ', line)
+        if item:
+            key = f'А{section:02}.{int(item[1]):02}'
+            if key in source:
+                raise ValueError(f'Duplicate product {key}')
+            source[key] = (line_no, line.strip())
+    refs = {r['Часть А']: r for r in csv_rows(ROOT/'STRUCTURA_Проверка/05_Сопоставление_95.csv')}
+    tasks = {r['Код']: r for r in csv_rows(WORK/'Реестр_работы_166.csv')}
+    suppliers = csv_rows(ROOT/'STRUCTURA_Решение/08_Источники_РФ_из_проверки.csv')
+    candidates = csv_rows(ROOT/'STRUCTURA_Решение/06_Альтернативы_перепроверка.csv')
+    catalog = read(PRODUCTS)
+    chapter = re.findall(r'^## (А\d\d)\n\n\*\*(.+?)\*\*$', catalog, re.M)
+    rows = re.findall(r'^### (А\d\d\.\d\d) · (.+)\n\n(.+)\n\n\*\*Как проверить весь продукт\.\*\* (.+)\n\n(.+)$', catalog, re.M)
+    if (len(source) != 95 or list(source) != [r[0] for r in rows] or set(source) != set(refs)
+            or [c[0] for c in chapter] != [f'А{k:02}' for k in range(1, 13)]):
+        raise ValueError('Check the original catalog, the 95 product entries and the 12 sections')
+    counts = Counter(k[:3] for k in source)
+    options = ''.join(f'<option value="{code}">{code} · {esc(name)} ({counts[code]})</option>' for code, name in chapter)
+    parts = ['''<h1>95 продуктов «Структуры»</h1>
+    <p>Откройте продукт, чтобы прочитать, что получит клиент и как проверить всю работу в его программах. Внутри есть исходная формулировка и ссылки на каждую задачу.</p>
+    <p class="note">12 разделов · 166 задач · 187 связей. Один код S может входить в несколько продуктов. Предлагаемые проверки ещё не проводились. Цены и сроки из исходника не утверждены.</p>
+    <div id="pfilters"><label>Раздел<select id="chapter"><option value="">Все 12 разделов</option>''' + options + '''</select></label>
+    <label>Что проверить<select id="focus"><option value="">Все продукты</option><option value="1">Есть препятствие в задаче</option>
+    <option value="2">Нужна проверка на данных</option><option value="mix">Препятствие касается части задач</option></select></label>
+    <label>Название, описание или код<input id="pquery" type="search" placeholder="Например, А03.04 или S027"></label>
+    <button id="clearprod" type="button">Сбросить</button><output id="nprod" aria-live="polite"></output></div>''']
+    codes, stats = [], Counter()
+    for product, title, story, check, links in rows:
+        number, wording = source[product]
+        ref = refs[product]
+        sk = sorted(re.findall(r'S\d{3}', ref['Сценарии']))
+        if (wording != ref['Оригинал'].strip() or str(number) != ref['Строка 01']
+                or f'#L{number})' not in links or sk != re.findall(r'\[(S\d{3})\]', links)
+                or sk != sorted(k for k, t in tasks.items() if product in t['Исходные позиции'])
+                or any(f"[{k}]({tasks[k]['Файл разбора']})" not in links for k in sk)):
+            raise ValueError(f'Source or task mismatch at {product}')
+        codes.extend(sk)
+        flags = sorted({tasks[k]['Очередь проверки'] for k in sk})
+        if '1' in flags and len(flags)>1:
+            flags.append('mix')
+        stats.update(flags)
+        tasks_html = ''.join(f"""<li><a href="Решения_по_166_услугам.html#{k}">{k} · {esc(tasks[k]['Услуга'])}</a>
+             <span class="note"> · {esc(tasks[k]['Предварительный формат'])}</span></li>""" for k in sk)
+        sources = {}
+        for a in candidates:
+            inter = sorted(set(sk) & set(re.findall(r'S\d{3}', a['Сценарии'])))
+            if inter and a['Ссылка'].startswith('https://') and 'FL' not in a['Поставщик']:
+                sources[a['Ссылка']] = a['Поставщик'] + ' · ' + ', '.join(inter)
+        for a in suppliers:
+            inter = sorted(set(sk) & set(re.findall(r'S\d{3}', a['Связанные коды'])))
+            if inter and a['Тип источника']=='Поставщик или документация' and a['Прямая ссылка'].startswith('https://'):
+                sources.setdefault(a['Прямая ссылка'], a['ID'] + ' · ' + a['Страница'] + ' · ' + ', '.join(inter))
+        lookup = ''.join('<li>'+link(PRODUCTS, url, label)+'</li>' for url, label in sources.items())
+        compare = ('<details><summary><b>С чем сравнить · источники прежнего разбора</b></summary><div>'
+                   '<p class="note">Эти ссылки относятся к отдельным операциям. Наличие функции не доказывает, что программа заменяет весь продукт или подходит по цене.</p>'
+                   '<ul>'+lookup+'</ul></div></details>') if lookup else '<p class="note">Для полного сравнения нужно подобрать вариант и проверить его условия. См. материалы по задачам выше.</p>'
+        aid = product.replace('А','A').replace('.', '-')
+        original_text = esc(re.sub(r'^\d+\. ', '', wording).replace('**','').replace(chr(96), ''))
+        parts.append(f'''<details class="product" id="{aid}" data-section="{product[:3]}" data-tasks="{' '.join(sk)}" data-flags="{' '.join(flags)}">
+        <summary><span class="no">{product}</span><b>{esc(title)}</b></summary>
+        <div><p>{esc(story)}</p><p><b>Как проверить весь продукт</b></p><p>{esc(check)}</p>
+        <p><b>Из каких задач состоит</b></p><ul>{tasks_html}</ul>{compare}
+        <details><summary><b>Как записано в каталоге · строка {number}</b></summary>
+        <div><p class="note">Исследовательская формулировка. Числа и обещания требуют независимой проверки.</p>
+        <p>{original_text}</p></div></details><p class="note"><a href="#{aid}">Ссылка на продукт</a> · {link(PRODUCTS, '../'+original.relative_to(ROOT).as_posix(), 'Файл 01')}</p></div></details>''')
+    if len(codes)!=187 or set(codes)!=set(tasks) or (stats['1'],stats['2'],stats['mix'])!=(15,32,9):
+        raise ValueError('Check product coverage and update counts in the plan')
+    parts.append('<p><a href="Продукты_95.md">Текст для работы в репозитории</a> · <a href="#services">Перейти ко всем задачам</a></p>')
+    return ''.join(parts)
+
+
 def services():
     path = WORK / 'Реестр_работы_166.csv'
     with path.open(encoding='utf-8-sig', newline='') as source:
@@ -128,10 +213,10 @@ def services():
     if len(entries) != 166 or {t['Код'] for t in entries} != {f'S{k:03}' for k in range(1,167)}:
         raise ValueError('Missing or duplicated service code')
     counts = Counter(t['Очередь проверки'] for t in entries)
-    out = ['''<h1>Проверка услуг</h1>
-    <p>Все 166 услуг остаются в работе. Сначала показаны 14, где нужно разобраться с препятствием. Чтобы увидеть весь список, нажмите «Сбросить». Поиск по коду или названию сразу проверяет все 166 услуг.</p>
+    out = ['''<h1>166 задач в составе продуктов</h1>
+    <p>Полное предложение смотрите в разделе <a href="#products">95 продуктов</a>. Здесь сначала видны 14 задач с препятствием. Чтобы увидеть весь список, нажмите «Сбросить». Поиск по коду или названию сразу проверяет все 166 задач.</p>
     <p class="note">Здесь можно читать и искать. Файлы для работы — <a href="Реестр_работы_166.csv">реестр по кодам</a> и <a href="Решения_по_166_услугам.html">разбор с источниками</a>.</p>
-    <div id="filters"><label>Очередь<select id="batch"><option value="">Все 166 услуг</option>''']
+    <div id="filters"><label>Очередь<select id="batch"><option value="">Все 166 задач</option>''']
     names = ['Есть препятствие', 'Проверить на данных', 'Внедрение', 'Работа специалиста']
     for k, name in enumerate(names, 1):
         out.append(f'<option value="{k}"'+(' selected' if k==1 else '')+f'>{k}. {name} · {counts[str(k)]}</option>')
@@ -144,16 +229,19 @@ def services():
     for row in entries:
         k = row['Код']
         group = row['Группа для проверки']
+        parents = ' · '.join('<a href="#'+v.replace('А','A').replace('.', '-')+'">'+v+'</a>'
+                             for v in re.findall(r'А\d\d\.\d\d', row['Исходные позиции']))
         fields = [('Открытый вопрос','Вопрос'),('Что проверить','Проверка'),
                   ('Предварительный шаг','Ближайшее действие'),('Почему и что предложить','Предложение'),
                   ('Решение владельца','Решение владельца'),('Кто выполнит','Исполнитель'),
                   ('Условия и основание решения','Основание'),('Связанные коды или общее предложение','Связи'),
-                  ('Дата решения','Дата решения'),('Исходные позиции','Исходные позиции')]
+                  ('Дата решения','Дата решения')]
         pairs = ''.join(f'<dt>{caption}</dt><dd>{esc(row[key] or "Пока нет решения")}</dd>'
                         for key,caption in fields if row[key] or key=='Решение владельца')
         out.append(f'''<details class="service" data-batch="{esc(row['Очередь проверки'])}" data-group="{esc(group)}">
         <summary><span class="no">{k}</span><b>{esc(row['Услуга'])}</b></summary>
         <div><p class="note">{esc(group)} · {esc(row['Предварительный формат'])} · {esc(row['Статус'])}</p>
+        <p>Входит в продукты · {parents}</p>
         <dl>{pairs}</dl><p><a href="Решения_по_166_услугам.html#{k}">Открыть проверку {k} и её источники →</a></p></div></details>''')
     return ''.join(out)
 
@@ -178,8 +266,8 @@ details{margin:10px 0;background:white;border-radius:12px;border:1px solid var(-
 summary{display:flex;align-items:center;gap:14px;padding:16px 21px;cursor:pointer;line-height:1.3}
 summary b{font-size:18px;font-weight:630;flex:1}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:23px;color:var(--acc)}details[open] summary:after{content:"−"}
-details[open] summary{border-bottom:1px solid #e6ece9}
+summary:after{content:"+";font-size:23px;color:var(--acc)}details[open]>summary:after{content:"−"}
+details[open]>summary{border-bottom:1px solid #e6ece9}
 details[open]{border-color:#90b3a5}
 .no{font-weight:650;font-variant-numeric:tabular-nums;color:var(--acc)}
 details>div{padding:9px 23px 15px}
@@ -190,7 +278,8 @@ td,th{text-align:left;vertical-align:top;padding:13px 15px;min-width:132px;borde
 th{background:#e5efe9}td:first-child{font-weight:600;width:25%}tr:last-child td{border-bottom:none}
 blockquote{background:#fff;padding:6px 21px;margin:15px 0;border-left:4px solid var(--acc)}
 dt{margin:14px 0 2px;color:var(--muted);font-weight:650;font-size:14px}dd{margin:1px 0 10px}
-#filters{display:flex;flex-wrap:wrap;gap:9px;align-items:flex-end;margin:19px 0}
+#filters,#pfilters{display:flex;flex-wrap:wrap;gap:9px;align-items:flex-end;margin:19px 0}
+.product>div details summary b{font-size:15px}.product>div details summary{padding:10px 12px}.product>div details{background:#f8faf8}.product .no{white-space:nowrap}#products ul{padding-left:22px}
 label{flex:1 1 190px;font-size:13px;min-width:0;font-weight:600;color:var(--muted)}
 input,select,button{display:block;width:100%;min-width:0;margin-top:3px;padding:11px 9px;border:1px solid #bbcaca;background:white;border-radius:7px;color:var(--ink);font-size:15px;height:46px}
 button{background:var(--ink);color:white;cursor:pointer;width:auto;padding:8px 14px}
@@ -200,15 +289,30 @@ footer{padding-top:27px;font-size:14px}
 @media(max-width:700px){body{font-size:16px}main{width:calc(100% - 26px);margin-top:16px}
 nav a{font-size:14px;min-width:40%;padding:10px 4px}summary{gap:9px;padding:14px 13px}summary b{font-size:16px}details>div{padding:6px 14px 13px}header{font-size:11px;letter-spacing:0}header span:first-child{font-size:14px}ol,ul{padding-left:22px}
 table,tbody,td,tr{display:block}tr{padding:6px 0;border-bottom:2px solid var(--line)}tr:first-child{display:none}td,td:first-child{width:100%;border:0;padding:6px 13px}td:before{content:attr(data-caption);display:block;font-size:12px;font-weight:600;color:var(--acc)}.shortcut a{min-width:96%}small{padding:4px}}
-@media print{body{background:white;color:black;font-size:11pt}nav,.shortcut,footer,#filters{display:none}main{width:100%}details{break-inside:avoid}summary:after{content:""}}
+@media print{body{background:white;color:black;font-size:11pt}nav,.shortcut,footer,#filters,#pfilters{display:none}main{width:100%}details{break-inside:avoid}summary:after{content:""}}
 """
 JS = """
 const all=s=>[...document.querySelectorAll(s)], id=s=>document.getElementById(s);
+const products=all('.product'),pq=id('pquery'),chapter=id('chapter'),focusFilter=id('focus');
+const clean=v=>v.toLowerCase().replaceAll('ё','е').replace(/(^|\\s)a(?=\\d)/g,'$1а').trim();
+const index=products.map(item=>[item,clean(item.textContent)]);
+function pfilter(){
+ const words=clean(pq.value).split(/\\s+/);let count=0;
+ for(const [item,content] of index){
+  const show=(!chapter.value||chapter.value===item.dataset.section)&&(!focusFilter.value||item.dataset.flags.split(' ').includes(focusFilter.value))&&words.every(w=>content.includes(w));
+  item.hidden=!show;if(show)count++;
+ }
+ id('nprod').textContent=count?'Показано '+count+' из 95':'Нет совпадений. Попробуйте снять фильтры.';
+}
+function resetprod(){pq.value=chapter.value=focusFilter.value='';pfilter()}
+pq.oninput=pfilter;chapter.onchange=focusFilter.onchange=pfilter;id('clearprod').onclick=resetprod;
+pfilter();
 function nav(){
- const key=location.hash.slice(1),page=all('article').some(t=>t.id===key)?key:'plan';
+ const key=location.hash.slice(1),product=id(key)?.matches('details.product')?id(key):null;
+ const page=product?'products':all('article').some(t=>t.id===key)?key:'plan';
  all('article').forEach(t=>t.hidden=t.id!==page);
  all('nav a').forEach(a=>{if(a.hash==='#'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- window.scrollTo(0,0);
+ if(product){resetprod();product.open=true;product.scrollIntoView()}else window.scrollTo(0,0);
 }
 const rows=all('.service'),q=id('search'),batch=id('batch'),group=id('group');
 const norm=v=>v.trim().toLowerCase().replaceAll('ё','е');
@@ -238,7 +342,8 @@ window.addEventListener('hashchange',nav);nav();filter();
 
 def main():
     blocks = [('plan', 'План работ',plan()),
-              ('services','166 услуг',services()),
+              ('products','95 продуктов',products()),
+              ('services','166 задач',services()),
               ('custom','Своя задача',md(CUSTOM/'README.md',read(CUSTOM/'README.md'))),
               ('research','30 агентств',agency_report()),
               ('open','Что решить',md(WORK/'Открытые_вопросы.md',read(WORK/'Открытые_вопросы.md')))]
