@@ -1,0 +1,18 @@
+# Local copies of full source bundles are restored from GitHub Releases.
+/local-archives/
+/.transfer/
+/_structura_review/
+*.pyc
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+~$*
