@@ -1,0 +1,39 @@
+{
+  "status": "частичный срез",
+  "main_pages": 20823,
+  "appendix_pages": 127,
+  "total_pages": 20950,
+  "main_screens": 9497,
+  "appendix_screens": 336,
+  "total_screens": 9833,
+  "review": {
+    "Прочитано": 127,
+    "Отложено": 156,
+    "Ошибка": 7,
+    "Повтор": 1
+  },
+  "quality": {
+    "doc": [
+      [
+        94,
+        9,
+        52,
+        82
+      ],
+      [
+        131,
+        19,
+        49,
+        62
+      ]
+    ],
+    "tabs": 79,
+    "links": 67805,
+    "hash": 9427,
+    "tables": 28,
+    "rated": 336,
+    "rankings": 803,
+    "duplicate": 70,
+    "queue": 811
+  }
+}

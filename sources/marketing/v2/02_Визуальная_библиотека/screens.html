@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Все снимки STRUCTURA</title><link rel="stylesheet" href="assets/library.css"><style>
+main{padding:32px 0}.controls{display:flex;flex-wrap:wrap;gap:12px;padding:20px 0}main select,main input{background:white;border:1px solid #d5dadb;border-radius:10px;padding:12px;max-width:100%;font-size:15px}.images{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:18px}.images article{border:1px solid #e4e6ea;background:#fff;overflow:hidden;border-radius:16px}.images img{width:100%;aspect-ratio:1.6;object-fit:contain;background:#f2f4f6;display:block}.images section{padding:14px;line-height:1.6}.images h3{margin:0 0 4px;font-size:16px}.images p{font-size:13px;margin:6px 0}.images a,.back{color:#2958aa;text-decoration:underline;font-size:14px}#more{margin:24px auto}h1{margin-top:20px}#info{font-size:14px;color:#51616a}</style></head>
+<body><main class="wrap"><a class="back" href="index.html">← К отобранным находкам</a><h1>Все снимки</h1><p id="info"></p><div class="controls"><input type="search" placeholder="Поиск по блокам" id="q"><select id="agency" aria-label="Агентство"></select><select id="kind" aria-label="Тип страницы"></select><select id="category" aria-label="Блок"></select></div><div class="images" id="tiles"></div><button id="more" class="btn dark">Показать ещё</button></main><script src="data/screens.js"></script><script>
+const byId=id=>document.getElementById(id);
+const tile=byId('tiles');
+const filters=[['agency','Все агентства'],['kind','Все страницы'],['category','Все блоки']];
+let rows=[],n=0;
+function part(parent,tag,txt){let el=document.createElement(tag);el.textContent=txt;parent.append(el);return el}
+function link(p,t,url){let a=part(p,'a',t);a.href=url;a.target='_blank';a.rel='noopener';return a}
+function show(){
+for (const x of rows.slice(n,n+48)){
+ let card=part(tile,'article',''),src='../'+x.file;
+ let a=link(card,'',src),im=part(a,'img','');im.loading='lazy';im.alt=x.caption;im.src=src;
+ let box=part(card,'section','');part(box,'h3',x.agency);part(box,'p',x.kind+' / '+x.category);part(box,'p',x.caption);
+ link(box,'Источник',x.url);
+ for(const id of x.findings.split(' ').filter(Boolean)){box.append('　');link(box,'Разбор '+id,'index.html#finding='+id)}
+}
+n+=48;byId('more').hidden=n>=rows.length;
+}
+function update(){const q=byId('q').value.trim().toLowerCase();rows=window.SCREENS.filter(x=>filters.every(([k])=>!byId(k).value||x[k]===byId(k).value)&&[x.caption,x.agency,x.url,x.aid,x.pid,x.findings].join(' ').toLowerCase().includes(q));tile.replaceChildren();n=0;byId('info').textContent=rows.length+' из '+window.SCREENS.length+' снимков. Нажмите на изображение, чтобы открыть его в полном размере. Тип страницы определён автоматически.';show()}
+for(const [k,title] of filters){let select=byId(k);select.add(new Option(title,''));for(const v of [...new Set(window.SCREENS.map(x=>x[k]))].sort((a,b)=>a.localeCompare(b,'ru')))select.add(new Option(v,v));select.onchange=update}
+byId('more').onclick=show;byId('q').oninput=update;update();
+</script></body></html>

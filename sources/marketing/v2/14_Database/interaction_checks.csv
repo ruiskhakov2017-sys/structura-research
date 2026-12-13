@@ -1,0 +1,9 @@
+﻿id,pid,agency,url,old,new,was,became,file
+PROBE-W1-21,W1-21-00,Ovidius AI,https://www.ovidius.ai/,700,725,"$700 / At $700 an article / $28,000 / $330,187","$725 / At $725 an article / $29,000 / $342,187",W1-21-probe.jpg
+PROBE-W2-04-03,W2-04-03-00,Forgent Systems,https://www.forgentsystems.com/,5,6,"217 / 108 / $4,330 / 0.7 roles / 5 people × 10 hrs × 4.33 wks = 217 hrs / 217 hrs × 50% = 108 hrs","260 / 130 / $5,196 / 0.8 roles / 6 people × 10 hrs × 4.33 wks = 260 hrs / 260 hrs × 50% = 130 hrs",W2-04-03-probe.jpg
+PROBE-W2-04-29,W2-04-29-00,OperatorZero,https://operatorzero.ai/,0,1,26 hrs,25.5 hrs / 0.1h,W2-04-29-probe.jpg
+PROBE-W2-11-05,W2-11-05-00,Sevenai,https://www.sevenai.nl/,25,26,"25x / 3,3 uur / 153 uur / ± 26 weken / € 6.900","26x / 3,5 uur / 159 uur / ± 25 weken / € 7.176",W2-11-05-probe.jpg
+PROBE-W2-14-09,W2-14-09-00,Walma AI,https://walma.ai/,40,45,,,W2-14-09-probe.jpg
+PROBE-W2-15-02,W2-15-02-00,Implement AI,https://www.implement-ai.dk/,100000,110000,Rådgiverudgift: 100.000 kr. / 50.000 kr. / 50.000 kr.,Rådgiverudgift: 110.000 kr. / 55.000 kr. / 55.000 kr.,W2-15-02-probe.jpg
+PROBE-W2-15-05,W2-15-05-00,NoWorkr,https://www.noworkr.com/,10000,12500,10.000 kr. / 413% / 0.7 / 485.000 kr.,12.500 kr. / 388% / 0.9 / 482.500 kr.,W2-15-05-probe.jpg
+PROBE-W2-19-02,W2-19-02-00,Liquid Agency,https://liquidagency.eu/,2,3,16.560 € all'anno / 2 persone × 6 h × 46 settimane × 30 € / 552 h / 9.936 € / 331 h,24.840 € all'anno / 3 persone × 6 h × 46 settimane × 30 € / 828 h / 14.904 € / 497 h,W2-19-02-probe.jpg

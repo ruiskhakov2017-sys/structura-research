@@ -1,0 +1,351 @@
+﻿path,size,sha256,head,urls
+00_EXCLUDED_47_AGENCIES.md,4251,a26553420b28b0bff0f425727378ac8f0b8a9f3e509a1942fec84c7134423dc0,# Стоп-список: Все 47 агентств из 1-й волны (НЕ ДУБЛИРОВАТЬ),48
+00_MASTER_TRACKER.md,15562,766ef436ff2193c9a7464149d24e3129f2cd127843f5a0a92dca3219f6d0f2d1,# Главная карта исследования ИИ-агентств по странам (Волна 2),0
+01_russia\00_agencies_list.md,19795,7de56920393aea6ab9aa83efd9a577e36493a72de6962c23538fd49f0b60d461,# Россия — Этап 1: Список профильных ИИ-агентств (`30` новых студий),31
+01_russia\01_extracted_services.md,84525,9c8d7e50bbf5b8133503e4b9df2bfb642971c623c175cc9176ebd28859189eb0,# Россия — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `30` новых агентств РФ),0
+01_russia\02_adapted_services.md,594,05b1b0ce4a8bbf83e01c55613b7ba676bc81301f66d2f108e7edb9f0b5b21fba,# Россия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+02_kazakhstan\00_agencies_list.md,10550,6f1eae2a5ca9e581fa4aa2b35e6d28d6a3e098c8e8be1ca748066ed3d1c65c88,# Казахстан — Этап 1: Список профильных ИИ-агентств (`15` новых студий),15
+02_kazakhstan\01_extracted_services.md,47096,10a9197b3bfd75416fd50d0694b4f9068323946cc451f13a066c427b35f6a29e,# Казахстан — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `15` новых агентств РК),0
+02_kazakhstan\02_adapted_services.md,600,b9bce40a2958b59371891cec84b20cbeb1894311bf783f09bdc5c173e1f54edc,# Казахстан — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+03_belarus\00_agencies_list.md,9575,c1b7cf28ee4bb08fc4a8ef3c34a098bf183bd7ff52db3b38b5db05cea181e33f,# Беларусь — Этап 1: Список профильных ИИ-агентств (`12` новых студий),12
+03_belarus\01_extracted_services.md,38838,ba9958a0e326f2fc95ec6bac43bb56bd33441d1849b9bc05a8a4ad6a1d9f4f1a,# Беларусь — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `12` агентств РБ),0
+03_belarus\02_adapted_services.md,598,8e58867be2162284d54d4520d6c9e69c18ea3dd2c131feb026b2ac80bf089640,# Беларусь — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+04_usa\00_agencies_list.md,18440,781443f18aae04de465e7fae48a855aefce537b65ace5106a912d34ae1f0d6b8,# США — Этап 1: Список профильных ИИ-агентств (`30` новых студий),30
+04_usa\01_extracted_services.md,94160,fa60e6061d0015cec1e907e6d216acfed28ec3c6a02e6bb4e0f631cdd56ade4c,# США — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `30` агентств США),0
+04_usa\02_adapted_services.md,588,2482b4ab84a7991cb13b75dbf148c419200269f7439a6014c7cd6ddb3541f4ee,# США — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+05_uk\00_agencies_list.md,12780,3b026b63afa8d9c89898d39ed7d5daa895f4ead2d491adf42e2f9a3eecf60351,# Великобритания — Этап 1: Список профильных ИИ-агентств (`21` новая студия),21
+05_uk\01_extracted_services.md,57368,1e3c914235762d35ad351ababfdbd044ea45180c496730d9a69f30dab451c6fa,# Великобритания — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `21` агентства UK),0
+05_uk\02_adapted_services.md,610,0a546929c91299cee843812cd9bf30ee6e3c307371447ffdc29d8f344adb6f2c,# Великобритания — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+06_canada\00_agencies_list.md,11069,cb2cbac577f5761ed2211c9e9118f063cffcd0c1fa852a40731d465487ef9459,# Канада — Этап 1: Список профильных ИИ-агентств (`19` новых студий),19
+06_canada\01_extracted_services.md,50242,af582e8cbf573361c7abd9b75451cdc36e5827124f80cd5dfdf8472b1ba3ebe8,# Канада — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `19` агентств Канады),0
+06_canada\02_adapted_services.md,594,3aa12553ca587dac83d6e8f4506a8b272f2477fb9038beb1ab2574a0eb3d1469,# Канада — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+07_australia\00_agencies_list.md,11527,98915e94c2baf76eb09e67a0c7fe8caddc048d08c49fe9e5285570c8b91d2824,# Австралия — Этап 1: Список профильных ИИ-агентств (`19` новых студий),19
+07_australia\01_extracted_services.md,47694,40a5e071755114f89d2a10a5dbdaaaffe14a02762301d5322f6b073cd72202c0,# Австралия — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `19` агентств Австралии),0
+07_australia\02_adapted_services.md,600,aa745af81ccf783e18359e082de679cbab48ebed38e9dd94560f34103227df07,# Австралия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+08_germany\00_agencies_list.md,11046,60b18e63dbae0f1bb05e4faaf1d446019d1359a68160a7c9bf24be473695244e,# Германия — Этап 1: Список профильных ИИ-агентств (`20` новых студий),20
+08_germany\01_extracted_services.md,46331,2ced5cd669cacc388239f67a33147831fa98c34df33a4c3a01effbb3b87421ce,# Германия — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `20` агентств ФРГ),0
+08_germany\02_adapted_services.md,598,9f44ffe6cfb85c9a0af3655bc373d35947ac03799d68518caf68e4a341c09491,# Германия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+09_switzerland\00_agencies_list.md,10186,c24720a6e4a4278c33cab3d8a35aaaecc2636c91d4eeb024dc1a1884bd71b8c1,# Швейцария — Этап 1: Список профильных ИИ-агентств (`15` новых студий),15
+09_switzerland\01_extracted_services.md,36181,35fd0e60a71bea4aa4f12de5fbc9d2a6889ad71d65f67f94c9996828b43a447d,# Швейцария — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `15` агентств Швейцарии),0
+09_switzerland\02_adapted_services.md,600,75bb1364b32f1a0e0065f8ca06e185149103330573082a8b71a4c58d362d7166,# Швейцария — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+10_austria\00_agencies_list.md,11235,290fb152d90785100e74438a81feccffbea3b18f7c7655aeafd525ae6ea0eed4,# Австрия — Этап 1: Список профильных ИИ-агентств (`18` новых студий),18
+10_austria\01_extracted_services.md,43849,eea55e3fbb140d70ad691fc617e419f194ab45c27566ac461d71f1f967d11510,# Австрия — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `18` агентств Австрии),0
+10_austria\02_adapted_services.md,596,d283577d007107ca1f45a0589f4415a0035469709949d1a19a16982b97fca2b9,# Австрия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+11_netherlands\00_agencies_list.md,10633,3bd3541df690fe31506969953fe1e3926a382be684ac3569fa52f80c0b8ed1a0,# Нидерланды — Этап 1: Список профильных ИИ-агентств (`18` новых студий),18
+11_netherlands\01_extracted_services.md,49866,aead8157d12365a520db5e979f3476c5ca3bb38070424b4c0102d35b19795aa3,# Нидерланды — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `18` агентств Нидерландов),0
+11_netherlands\02_adapted_services.md,602,2957d60c895ba295f8244e0d53031e1187ac6260c32aeb91acdb5f2cec0cff35,# Нидерланды — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+12_belgium\00_agencies_list.md,9959,28c5df7b680ddc854ebdf0e6ab7bf2f07c9af30c853090da644b6dd644ed4b54,# Бельгия — Этап 1: Список профильных ИИ-агентств (`16` новых студий),16
+12_belgium\01_extracted_services.md,43334,97df5ebe4b6d64920826cd6c0e4806f60ba97486c3614cbba141a01e4082c882,# Бельгия — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `16` агентств Бельгии),0
+12_belgium\02_adapted_services.md,596,6e8fb4cac89af73ed78052f3d7f438e08d1aa3c2bf88ddb3c82df5de89fcac96,# Бельгия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+13_france\00_agencies_list.md,10176,77067d7248bcae10053007aa7b9109e5cb356d82ee81b3780090e74697b5edd0,# Франция — Этап 1: Список профильных ИИ-агентств (`18` новых студий),18
+13_france\01_extracted_services.md,45361,7bffa3804bf60022abd6564d57801b4b313408ab4b9297340c61d26bdf1ab6bd,# Франция — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `18` агентств Франции),0
+13_france\02_adapted_services.md,596,40dda34d9c452bad13442905913c7495bc4886f912873f1a177bc20dbf180093,# Франция — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+14_sweden\00_agencies_list.md,9510,c004c52b5909dee66eb18c0d29f21bc17747d70c5084cbaff41d5deb3d838185,# Швеция — Этап 1: Список профильных ИИ-агентств (`15` новых студий),15
+14_sweden\01_extracted_services.md,39422,4a862b2e42c9cdf38040e5a950efa13dd84c0dd186315c6d9c69b61b82417dd7,# Швеция — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `15` агентств Швеции),0
+14_sweden\02_adapted_services.md,594,725258c9eeb97010fb5a28e2258e08b9b3c935e548e28ce862f90d9efeb59be0,# Швеция — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+15_denmark\00_agencies_list.md,9766,b4bf7c15137bf7c206f57443aca8977fc85b99be6d788c3722a54fa3e9c3d7b7,# Дания — Этап 1: Список профильных ИИ-агентств (`16` новых студий),16
+15_denmark\01_extracted_services.md,41252,92deaad62c169809a8fb6c7a5d113fbc60c81b8c32a72dccc255d0fdd0ef4d5f,# Дания — Каталог конкретных прикладных ИИ-услуг и отраслевых решений (из `16` агентств Дании),0
+15_denmark\02_adapted_services.md,592,4532dd3c6e85b015b3b8728ad040331d3eb31afceb5b69c81656d9b4f9891732,# Дания — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+16_norway\00_agencies_list.md,9391,cedd1be47bfbf5739063f0991eef489f8c60de9784a519d4f3d97c6d79d9ca72,# Норвегия — Этап 1: Список профильных ИИ-агентств (`15` новых студий),15
+16_norway\01_extracted_services.md,555,8ec7a45c5c8539366fae3a8e27d0a8c4fad8e3ef86467983998aaf09fd9babbc,"# Норвегия — Этап 2: Все услуги, вытащенные из агентств страны",0
+16_norway\02_adapted_services.md,598,5e322c00272c0d0d691af2afc22e59834b5f90de726a97a6ed73521784671fdc,# Норвегия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+17_finland\00_agencies_list.md,9493,2edd5675011b47ecd46d3749ef4874ef80bdda48a83f01fee50c232eb93296e8,# Финляндия — Этап 1: Список профильных ИИ-агентств (`17` новых студий),17
+17_finland\01_extracted_services.md,557,5004fcfe1e0f2365d6612635301b537d68bbe5a6625fee2d294ea77433817412,"# Финляндия — Этап 2: Все услуги, вытащенные из агентств страны",0
+17_finland\02_adapted_services.md,600,faa68da36382f0326d5059a5d384c97309ce079a116af75440f41c5968fc983e,# Финляндия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+18_spain\00_agencies_list.md,9524,1e654712b2ab1b26acfdfa88612220efd33d2291808f77b7d45a63733021be56,# Испания — Этап 1: Список профильных ИИ-агентств (`16` новых студий),16
+18_spain\01_extracted_services.md,553,d2ba0b16a53e86ed68351a73bcf5e8b4a8c4f717ff069e57bf016b64d40e1b2e,"# Испания — Этап 2: Все услуги, вытащенные из агентств страны",0
+18_spain\02_adapted_services.md,596,ffcc9e9a1dc0e68cb253016695f58c32862f012d9357065e06ace94dabf4c4c4,# Испания — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+19_italy\00_agencies_list.md,9914,22cd714996e7d94015eaa317c289ac66ea80f5964ba8dbc495b6fb82f7fff74f,# Италия — Этап 1: Список профильных ИИ-агентств (`16` новых студий),16
+19_italy\01_extracted_services.md,551,8bb01db48250b90c2d2eff63722b5b2938f9d69f27600b2771fbdb69820b96e5,"# Италия — Этап 2: Все услуги, вытащенные из агентств страны",0
+19_italy\02_adapted_services.md,594,82407f468dbc7aceddd4aaa33c4ad1aeac0c50135202b2fe2d7e82f740159aff,# Италия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+20_poland\00_agencies_list.md,9592,ba3a7fc27e6c27c04e15566a8dcec191e5c3d8abb9b055a9edf5c116a60b8783,# Польша — Этап 1: Список профильных ИИ-агентств (`17` новых студий),17
+20_poland\01_extracted_services.md,551,c9da85a13a8e7348c9fc55150664cc8c0a22ecadc368235135a12db88df15193,"# Польша — Этап 2: Все услуги, вытащенные из агентств страны",0
+20_poland\02_adapted_services.md,594,fed83eb2585ee687508ef8dfd4e5bc350c1e264b4f938465d6441b7b98da4750,# Польша — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+21_czechia\00_agencies_list.md,8997,98ee4651aefdb34827c1260b38610c6c122fba165ba3e7c7eed2556c0f2cd6b7,# Чехия — Этап 1: Список профильных ИИ-агентств (`15` новых студий),15
+21_czechia\01_extracted_services.md,549,d00b65333f61dcba92b725c2da79eefe2f497455cbb7ebf21d7444e51b51947a,"# Чехия — Этап 2: Все услуги, вытащенные из агентств страны",0
+21_czechia\02_adapted_services.md,592,cd18d621144dfce4c55e70934f47647561c2c60be0d79ad00c3dc47ee792de3d,# Чехия — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+22_uae\00_agencies_list.md,9733,9671a6f43422907972f199b83c72196b202fcab2f689b8d0fda0ed478a5e755f,# ОАЭ (Дубай и Абу-Даби) — Этап 1: Список профильных ИИ-агентств (`15` новых студий),15
+22_uae\01_extracted_services.md,558,0f4e21b935bb581e29f9f575f11e85d226fedadb0a35e4b9ca661cb066675f80,"# ОАЭ (Дубай) — Этап 2: Все услуги, вытащенные из агентств страны",0
+22_uae\02_adapted_services.md,601,a1861ca4d46f002cd42a2ee96eac5d2a96ea3cf177d6b297c890d907578084c9,# ОАЭ (Дубай) — Этап 3: Отбор и адаптация услуг под наше агентство («Структура»),0
+01_russia\agencies\01_ailean.md,15232,12864ac0d5ae0b4f4b6daebd9c87277615363aa606467d2423f6a7d5294a3229,# №01. Ailean (`https://ailean.ru/`),1
+01_russia\agencies\02_dev_bot.md,17741,dd3351200f9bf76881e2cf040a4a908e40479b4c437090d11fcdb44e7d532cb0,# №02. Dev-Bot / «Дев-бот» (`https://dev-bot.su/`),1
+01_russia\agencies\03_aisistema.md,13718,7794fe4e6c61719ea4e972cf347ecff9aae86b25a1d73d80b0e12f3b60574385,# №03. AI Система / `AI Sistema` (`https://aisistema.ru/`),1
+01_russia\agencies\04_noltis.md,12214,0dbc74b9201f59204562387a198b17d14daa2d33fb5440a192fdebe069fbe3b7,# №04. Noltis (`https://noltis.ru/`),1
+01_russia\agencies\05_neuralops.md,14543,70852b9671dfc003683cd1b6d3ff028c44504dd639af40d7e8ffccab71c81900,# №05. NeuralOps (`https://neuralops.ru/`),1
+01_russia\agencies\06_neyroalliance.md,13534,90f4027ed15c20b037dd68fb6db9759e5615553c45dc44b9dca023872de7c802,# №06. Нейро Альянс / `Neyro Alliance` (`https://neyroalliance.ru/`),1
+01_russia\agencies\07_dodigital.md,12284,fbf87a651afdb27dafcbbfacb3e12dd78f18646e1a23136bc8a931f101817632,# №07. Do Digital (`https://dodigital.ru/`),1
+01_russia\agencies\08_code9.md,13330,d4298d897212a74ca5ebf2077584383d8196a222357d1e01f520182017a35984,# №08. КОД9 / `Code9` (`https://code9.studio/`),1
+01_russia\agencies\09_firstdev.md,12778,092022b1c9c0bb23b7cd404959f8674e1cc5ef9058b79de349c8cf1ea1ac46e7,# №09. FirstDev Studio (`https://firstdevstudio.com/` / `https://firstdevstudio.ru/`),2
+01_russia\agencies\10_avat.md,13913,88671e5cd9e3bd29ddd1272caa6cb62fd2435469d8a5d2bb4606f7267e343b95,# №10. AVAT / «Студия Ават» (`https://avat.studio/`),1
+01_russia\agencies\11_webseed_ai_agentstvo.md,15649,31f53f8b27a15165d59faaf7ea3b12f2b66ec9cf6bfb328d8a3df4867d614c69,"# №11. WebSeed / AI Агентство (`https://webseed.ru/`, `https://ai-agentstvo.ru/`)",2
+01_russia\agencies\12_airassvet.md,14749,4078fdcfe4379934d5ba735354162ee7cf0b173326c06c12e1748a9392c0358d,# №12. Airassvet — AI студия Владимира Ломтева (`https://airassvet.ru/`),1
+01_russia\agencies\13_nwire.md,16163,9a6e2c45dc6c901aedce441400babbfa84aed73c981b0760144779594017116d,# №13. NWIRE («Энвайр Профешнл») (`https://nwire.ru/`),1
+01_russia\agencies\14_3owls.md,13407,0db812551fe438584dec3b659ceef696d3e1c43de88705745cf3255ec55d7087,# №14. 3owls («Три Совы») (`https://3owls.ru/`),1
+01_russia\agencies\15_insightai.md,12404,8459f3392a03b334376963a45c136ea3d7eed100049c22ac4cabf775422d6ef4,# №15. Insight AI (`https://insightai.ru/`),1
+01_russia\agencies\16_epsilonmetrics.md,13855,343b84e59411374bf81c9f13eef3e369edd352319155c21eaff5be367896d1e1,# №16. Epsilon Metrics (`https://epsilonmetrics.ru/`),1
+01_russia\agencies\17_osmi_it.md,13521,08fe900bc8d8750f66bfe3dd1a3bad7f1054589046ff8f1b5fe38c1fe0ffafa6,"# №17. OSMI IT / платформа OSMI AI (`https://osmi-it.ru/`, `https://osmi-ai.ru/`)",2
+01_russia\agencies\18_lia_ai.md,14692,28c5612b4c1e9c72263564082b33b2845711292b22251d1bc254cbebd48cea08,"# №18. Lia AI — платформа «Лия» (`https://lia.chat/`, `https://lialive.ai/`)",2
+01_russia\agencies\19_aidatech.md,12677,7fca3de0bb1d99539b7567cfdeb2730365b8c8a86c75e60cd8e5c78c46547dd7,# №19. AIDA Tech (`https://aidatech.pro/`),1
+01_russia\agencies\20_salyev_group.md,14782,5843992e7f6bac336be5a02915cdaf86f544e1ab7bfce050d516fdbf9da5dfb4,# №20. Salyev IT Group (`https://salyev-group.ru/`),1
+01_russia\agencies\21_secret_agents.md,14829,0a0d40aec6ef368f3f8a8feb4993ba72a1600dc15cfd6a3648ab0a09b42fa9e2,# №21. Secret Agents (`https://secret-agents.ru/`),1
+01_russia\agencies\22_kt_team.md,14452,4671699c952595c479ea73ea300b433547d93a4c467a7dfb398f389a48681d70,# №22. KT.Team (`https://kt-team.ru/`),1
+01_russia\agencies\23_kts.md,13904,d4631b6aa68f8c7b2fe3fcb24ae03f7682dae9b8475c422432bba9a41e4c4f04,# №23. KTS (`https://kts.tech/`),1
+01_russia\agencies\24_atwinta.md,12742,85ee09ef8152298eada764a680fbe144e1cf8bde9eda43658f4d35647e58222f,# №24. Атвинта (`Atwinta`) (`https://atwinta.ru/`),1
+01_russia\agencies\25_aspirity.md,13607,038a8455bf5ecc54c8813e80a52f3565a3c4f99b23941ec808f63a1cf8553cc6,# №25. Аспирити (`Aspirity`) (`https://aspirity.ru/`),1
+01_russia\agencies\26_eora.md,12418,52c495b6801056e1cc168b65d2da6ffa5e52f8647d88af1feb94c8f0c0d740d7,# №26. EORA (`https://eora.ru/`),1
+01_russia\agencies\27_cleverbots.md,12942,1da91948d44b05993e5883b713eb63d6e32aba9282033e602857afefaa918d7d,# №27. Cleverbots (`https://cleverbots.ru/`),1
+01_russia\agencies\28_vverh_digital.md,13319,a2a3932d2bd353bbda96c45a9a140c4665d2f7abf3f0173655da8af248cf5ae9,# №28. VVERH.DIGITAL (`https://vverh.digital/`),1
+01_russia\agencies\29_oxem.md,11650,b58541ebdc84d81acc2eeb1054e4c7f3781359f678867ff6f529f7b8498157df,# №29. Oxem (`https://oxem.ru/`),1
+01_russia\agencies\30_unistory.md,13576,b8fc60e2552517271f1d116a819588f2c7374d5438a8c9b3ad58ebcd6c823b35,# №30. Unistory (`https://unistory.app/`),1
+02_kazakhstan\agencies\01_aisol.md,8678,255d04b3828bd462ba5bd8288f3c19714d92ef92d966824f368531a601e4a5a2,# №01. AiSol (`https://aisol.kz/`),1
+02_kazakhstan\agencies\02_azamat_ai.md,7192,eefb311340c25544963f4e58cbb68317317ad4cc14276f92efd4dd244f45924e,# №02. Azamat.ai (`https://azamat.ai/`),1
+02_kazakhstan\agencies\03_ii_kz.md,6408,7896a65dddd521e469d4543fac74b98130addd2da5af2474515a59eb1bab3603,# №03. ИИ.KZ (`https://ии.kz/` / `https://xn--h1aa.kz/`),2
+02_kazakhstan\agencies\04_buzinov_tech.md,9869,0fe04633c01d58a5e6e562783f6880805d1a56702fc90d226064a0cc213bc803,# №04. Buzinov.tech (`https://buzinov.tech/` / `https://buzinov.kz/`),2
+02_kazakhstan\agencies\05_sav_ai.md,6334,85fbae96fa4494fa001550af97440a339c2265449b7b4a4cfb5d1e968697bcb9,# №05. SAV AI (`https://savai.kz/`),1
+02_kazakhstan\agencies\06_koktem_ai.md,7397,2bcf0371f13a2e0adbac7dccf96c00835c37dffe2b39fc25a39fd1761ef818d3,# №06. Koktem-AI (`https://koktem-ai.kz/`),1
+02_kazakhstan\agencies\07_technokod.md,6250,cee4e0fdf01378fc285f413c3a2fabff50928aa40a60aedd4345cbde12a80aa8,# №07. Technokod (`https://technokod.kz/`),1
+02_kazakhstan\agencies\08_neurox_ai.md,8064,55c1dc494c3308f58c40719884a0b2e1ccce20c6617476c715e86045e99c716a,# №08. NeuroX AI (`https://neurox.asia/` / `https://neuroxai.com/`),2
+02_kazakhstan\agencies\09_inin.md,5893,433bf3ad3409c62a7f75c390835a3754e374edd054db128341614213f8c6ba07,# №09. ININ / `Intellect Innovations` (`https://inin.kz/` и `https://kp.inin.kz/`),2
+02_kazakhstan\agencies\10_aspan_digital.md,7203,e04c9711bf0df4b60cb13a80d7c62a408c34f711a4ab9c02ae6e9f46f3a5a82b,# №10. Aspan Digital (`https://aspandigital.kz/`),1
+02_kazakhstan\agencies\11_aspex.md,6463,ecb35c838bbd8edb123f757d2a0d8c4a415b8ae306bd7d50a128ce4fb0ac2c34,# №11. Aspex / `Aspex AI` (`https://aspex.kz/` и `https://aspex.cloud/`),2
+02_kazakhstan\agencies\12_opensky.md,6476,169ef5756852de901586f7ff9db33b6d3928230ec0467d87b6fd44da49e03e0d,# №12. OpenSky / `OSN.KZ` (`https://osn.kz/` и `https://wazzapo.kz/`),2
+02_kazakhstan\agencies\13_serp_kz.md,5279,1546bf11471764bee0fdaceb4b5f47b58b2037ca9ab535d4d7e17c55359eabe8,# №13. Serp.kz (`https://serp.kz/`),1
+02_kazakhstan\agencies\14_appify_kz.md,6311,fec3e70360e6a7dc64cbc98473700c90adc4eac757c64fa0d97d43f2cab96899,# №14. Appify KZ (`https://appify.kz/`),1
+02_kazakhstan\agencies\15_plavno.md,5669,b21b3fc58895188003dea0c93ea0450e7e9f8b22435846e2e19df2c71230739d,# №15. PLAVNO (`https://plavno.io/`),1
+03_belarus\agencies\01_js_global.md,7462,c9cc25d5fa08d90fb1b0bd8eb98426cbb264e18ad89ffef5efb04d847404b9cd,# №01. JS Global (`https://jsglobal.by/`),1
+03_belarus\agencies\02_martin_lab.md,8648,0050fb385841cc47452c8342571029bf8e34c2cda240048262408a91f9bd7e61,# №02. Martin LAB (`https://martinlab.by/`),1
+03_belarus\agencies\03_atsyhan.md,7040,2a6cbeea75d66118f6a09365e24618ed22bfa08cdc0a3d173ff7b7738368a3e5,# №03. Проект Андрея Цыгана (`https://atsyhan.by/`),1
+03_belarus\agencies\04_ai24.md,5116,02ddbee44c09c8167469795502f666419b0911506773752f04fb8279b10b079e,# №04. AI 24 (`https://ai24.by/`),1
+03_belarus\agencies\05_kuki_agency.md,4854,55492a830929ac5baebbbb9aa42f01edfa75abc2e68f9d97790b35411afc4e8e,# №05. KUKI Agency (`https://kuki.agency/` / `https://kukiagency.com/`),2
+03_belarus\agencies\06_glanit.md,6152,a47bd4cf5a39163b3c3edb1c1522f37e69d59acc525c8013dfa64359e2a0ddc4,# №06. Glanit (`https://glanit.by/` / `https://glanit.com/`),2
+03_belarus\agencies\07_berezovski.md,4654,47dec820b3520f89fbd061bf5ae3ee0d3ab06b2117509759df3487cf4e9b21f0,# №07. Berezovski.by (`https://berezovski.by/`),1
+03_belarus\agencies\08_pras.md,4700,bd1386d21433cd7ce375f11850f9772ea4431e099ae5e146b9f0f84185c2c3e1,# №08. PRAS (`https://pras.by/`),1
+03_belarus\agencies\09_webviki.md,5251,69340bc053199ae3c5d6da90d564b403a2b508e97df38df8cc40ca840c22cad8,# №09. Веб ВИКИ / `Webviki` (`https://webviki.by/` и `https://vikijet.by/`),2
+03_belarus\agencies\10_akveo.md,4934,f6867793b54a8990765cd813f0620e7a09f0570a3a69f36d725b3262c30ce7a1,# №10. Akveo (`https://www.akveo.com/` и `https://akveo-ai.com/`),2
+03_belarus\agencies\11_xb_software.md,4734,6613e06fc024c2c1392f447149f5791a671d0293d38a3fe8a64b54074bdf3511,# №11. XB Software (`https://xbsoftware.com/`),1
+03_belarus\agencies\12_belitsoft.md,4602,307079933e3e7ef88882b09ccb8c6a1cafc53c446862487e3594bb0bac586395,# №12. Belitsoft (`https://belitsoft.com/`),1
+04_usa\agencies\01_2v_automation.md,6627,0db74fb8ce5754e1c11a3dbe8f67155242642dbdd900aef68d8fe3ed5390e22b,# №01. 2V Automation (`https://www.2vautomation.ai/`),1
+04_usa\agencies\02_streamline_agency.md,5722,24364e19794f94e78899d3f3715e0ea998489ba89b0ee53dd8c1a71d3d77c7c7,# №02. Streamline Agency (`https://streamlineagency.ai/`),1
+04_usa\agencies\03_forgent_systems.md,6259,6f59f7816b39560087c1048e1bca59fa1e801e46c747f605543ab180f54c85e5,# №03. Forgent Systems (`https://www.forgentsystems.com/`),1
+04_usa\agencies\04_workiflow.md,5085,191928a28396bf06117f83e5902e9297cf05f7461eaed90ba099775e6bbf8607,# №04. Workiflow (`https://www.workiflow.com/`),1
+04_usa\agencies\05_connex_digital.md,4527,893b9fa24b006e01c9196ebdf9740cc0791a5e0891865be96b370fa785054c0b,# №05. Connex Digital (`https://connex.digital/`),1
+04_usa\agencies\06_flow_digital.md,4636,8870c194872ba6538ac6accf45fce5b937ae741a58e16493063a1efe0fb4a73c,# №06. Flow Digital (`https://flow.digital/` / `https://flowdigitalagency.co/`),2
+04_usa\agencies\07_ace_workflow.md,4630,b4bf919c3e330db1cec5c3b0068136cf9fb56b625842e9043a0b4c9c9351da2c,# №07. Ace Workflow (`https://aceworkflow.io/`),1
+04_usa\agencies\08_optimize_is.md,4598,5e267fe9c042f98f7e5647c7edf87ffb4b0e851b2956118fb6fc8a0c40aab049,# №08. Optimize IS (`https://optimizeis.com/`),1
+04_usa\agencies\09_paramint.md,4968,8ff02bad2d97ec39ef9dcfb89e8b86da2a09bfee229bf26c14ca674fa75bd2ba,# №09. Paramint (`https://paramint.ai/`),1
+04_usa\agencies\10_stradia_partners.md,4291,7086e092e62ca191dfe64c61314463b22e4d6002bd5787731435847f40db5728,# №10. Stradia Partners (`https://stradiapartners.com/`),1
+04_usa\agencies\11_buildberg.md,7998,b8b49a0cec401407be140e58d91a301df89fc77c02650151e3c5916de9bd6d73,# №11. Buildberg (`https://buildberg.co/`),1
+04_usa\agencies\12_brainbox_automations.md,7215,2a7c3accfa856f18b6676d1d9d5533400bd58cc689c0743693cb0a7f57735a90,# №12. BrainBox Automations (`https://www.brainboxautomations.com/`),1
+04_usa\agencies\13_esipick.md,8639,e7b9f47cfd7970e279586a3b5ce0081d348638ef7d1e77bc1ce5f7d9f146e494,# №13. Esipick (`https://esipick.tech/`),1
+04_usa\agencies\14_agent_architects.md,7322,5f2cd48ae3acf7a3ccd0bcf8a836af13ce00c8bec77cc80374647ca47166cc13,# №14. Agent Architects (`https://agentarchitects.io/`),1
+04_usa\agencies\15_autodrive_systems.md,7068,0df00fad013db08d660bbee5d7a28dd430ecece90f5f0d9a451ee639dff37130,# №15. AutoDrive Systems (`https://autodrivesystems.com/`),1
+04_usa\agencies\16_swiftbiz.md,7030,befbe1819a788515a43450c16209f6f24d852d664de7b4b17cae3fef37e69b7a,# №16. SwiftBiz (`https://www.swiftbiz.ai/`),1
+04_usa\agencies\17_amplence.md,7262,47ff592c15db41b0a5e6c0d190b7e1d25b2b20e1560b0a6eac3124e2ad7365ad,# №17. Amplence (`https://amplence.com/`),1
+04_usa\agencies\18_metacto.md,7214,cceed442b82b4d7ccd6c7fdd8f9f9e15de7e1134e68a0c6aeb0afd53f9bafdda,# №18. Metacto (`https://metacto.com/`),1
+04_usa\agencies\19_edgefirm.md,7622,bc77af6c69bd101d03942779ea1b54882c3105cbd3011b88e881fb6b31a5bdb2,# №19. EdgeFirm (`https://www.edgefirm.io/`),1
+04_usa\agencies\20_rts_labs.md,6284,4f1e1c3630f74d98d7d8298517a04565e3609fd2e9a08a5010a1829b3b28fbad,# №20. RTS Labs (`https://rtslabs.com/`),1
+04_usa\agencies\21_authority_ai.md,6554,4743adf764f417f57d51cb18036e4bfb3561eade92b6aca8668d55135edbb2c6,# №21. Authority AI (`https://authorityai.ai/`),1
+04_usa\agencies\22_uniamos.md,5264,22a315dabfb0cb12cdc3bed9087dafcb66fdeedbbb38433e43d97890319d2f8c,# №22. Uniamos (`https://uniamos.com/`),1
+04_usa\agencies\23_clear_pilot_consulting.md,5499,6681bf5745425343da56ebc0b5c3eef9d69fb42d0c51339e725cac13744b4f78,# №23. Clear Pilot Consulting (`https://clearpilotconsulting.com/`),1
+04_usa\agencies\24_ninetwothree_ai_studio.md,7270,053d448074424189733659b1811f93162e6b8c11ee8a79540750cb99d4591511,# №24. NineTwoThree AI Studio (`https://ninetwothree.co/`),1
+04_usa\agencies\25_fullfunnel.md,6162,ba15d7b98328920182da3ea59d58d84f2869fc7803591cd2476efbda0333cf60,# №25. FullFunnel (`https://fullfunnel.co/`),1
+04_usa\agencies\26_revops_hq.md,5334,e5719abe9b920b38f71387bf03969484bdea852512751f1b2ae25508561deed1,# №26. RevOps HQ (`https://revopshq.com/`),1
+04_usa\agencies\27_go_nimbly.md,5590,4dd50984f64216196ada4a5d9c091e5a43a730fd1125bc2268f3349799ff8aa8,# №27. Go Nimbly (`https://gonimbly.com/`),1
+04_usa\agencies\28_softsnow.md,6424,f66650e1430fc628bd507e0c17008dd6c90f58549fb370d7ac6eea7b14599771,# №28. SoftSnow (`https://softsnow.ai/`),1
+04_usa\agencies\29_operatorzero.md,7156,b06bb3b0dcdb71898581f25f1ea7578f6cfbf72b5ed580359f1bc52c9cafe155,# №29. OperatorZero (`https://operatorzero.ai/`),1
+04_usa\agencies\30_hatchworks_ai.md,6895,b8a85fdb9d237f33405f7148d6a0878c086b535fe99b808add86a39a0efb8a36,# №30. HatchWorks AI (`https://hatchworks.com/`),1
+05_uk\agencies\01_flowio.md,2460,c20d7a35f35e3c4479505c1fc55653eb9d95130d1088e91a6489ebd879303179,# 01. Flowio (`flowio Ltd`),1
+05_uk\agencies\02_solvaa.md,2394,83a1dec3c57844e111b92f781353f08c908c8b2b5f440c91b194799cabae1a18,# 02. Solvaa (`Solvaa Automation & AI Academy`),1
+05_uk\agencies\03_flowmondo.md,1564,0805cfe2a3e90ee579414f355cfe10b94957f13540d209e23b715bca3bfee0ab,# 03. Flowmondo,1
+05_uk\agencies\04_aimpress.md,2424,ea79665c7bd07f842d472b0b4889f26394c6846bb92383532233c4a771bb799e,# 04. AImpress,1
+05_uk\agencies\05_aristral.md,1690,67a98425a6f09ce4b7fc60851ef5e4950094c2846419fc4256791c0735692607,# 05. Aristral,1
+05_uk\agencies\06_ampliflow.md,1564,d79bb517a3a1a524b2b6600e59260fd05c3233dea78bfc1fa8c1f501d36e43a1,# 06. Ampliflow,1
+05_uk\agencies\07_flowgenix_automations.md,3214,891cc4eba32951dfb09795b2b20244aa2a0582b4f8a27b3cf32d023fa913df5d,# 07. FlowGenix Automations (`FLOWGENIX AI AUTOMATION LTD`),1
+05_uk\agencies\08_luhhu.md,1829,6b704eac53eeec3d5756dcdafe01e01a73893c0349181ee603486ceb3f2ee24d,# 08. Luhhu,1
+05_uk\agencies\09_the_ai_consultancy.md,2615,0c5437104e944848422209a1d6eb0af8f33c736c99eaf32a3c20aa0dd16571fb,# 09. The AI Consultancy (`The AI Consultancy (London) Ltd`),1
+05_uk\agencies\10_automaly.md,2025,0d78ed48dad4cefa0180b21a5c50b590a04073435c42d12bbb8038e04ec77fee,# 10. Automaly,1
+05_uk\agencies\11_codeleap.md,2088,a003250d5f48e5c9e1656a4a24fc3c36c8ff8d13738f7c35a93ec26e9b461118,# 11. CodeLeap (`CodeLeap Ltd`),1
+05_uk\agencies\12_ronins.md,2624,2fc919d14725547f546b7adfcdebd5e6f5ebf53f09d0051f781439941b610434,# 12. Ronins (`Ronins Group Ltd`),1
+05_uk\agencies\13_steer73.md,1485,32440d8b30962568de2f469935026c2263e9205bcb79a45afc469345628a4926,# 13. Steer73,1
+05_uk\agencies\14_andabove.md,2183,ab7b45af6e8911cc09c095b010de984808fce61602810b3f60f429ce61a99f00,# 14. &above,1
+05_uk\agencies\15_digital_souls_studios.md,1484,683eb3518b72343c17bed14913a21c8b89dd6e7a8488a837ef590c41ea310ce1,# 15. Digital Souls Studios (`Digital Souls Studios LTD`),1
+05_uk\agencies\16_deeper_insights.md,1200,ba5f3c197351ab4291c802c15c71816c4c52787a940bb4b52c7b40fa8578ac1b,# 16. Deeper Insights,1
+05_uk\agencies\17_fuzzy_labs.md,2362,db597ad472d9c29c49aebaae89ef14e93b3b7c1b3a32ae4d47244029a7a93289,# 17. Fuzzy Labs,1
+05_uk\agencies\18_magora.md,2371,3edcbdfcfe0eda8df9e02a42aa4e531414864512b6f2e814691194abdaeca405,# 18. Magora (`Thinking Fish Ltd`),1
+05_uk\agencies\19_advanced_client.md,1587,63f7243066c027c8cb60b6c3a4a537266f9c28c976d7700d90c98639c10692e6,# 19. Advanced Client (`Advanced Client Ltd`),1
+05_uk\agencies\20_six_and_flow.md,1164,23c1c07a21b2d007eb7ec7af170fae2bf1898145d0f9d56f93be313928b5fc0e,# 20. Six & Flow,1
+05_uk\agencies\21_digital_litmus.md,1162,cff1fe8dd5507deef598dbc5c367d30841ae21bb8452854edb113885a1d75ba6,# 21. Digital Litmus,1
+06_canada\agencies\01_symplytics.md,1607,834ab35d7797c1afd9a38d818e8e25ba6ee734db8c27dad9d38cf0ccfd1eca3a,# 01. Symplytics,1
+06_canada\agencies\02_the_automators.md,1255,c843a2b11f67c0310c98891b4fbda2ec20c216c99e894be6a3b014cc105ac578,# 02. The Automators,1
+06_canada\agencies\03_makeitflow.md,1367,65359c0ace8fc9f9f869b5d2c4eacf1709a2014182c658293e1dcc9de6d7fab8,# 03. MAKEITFLOW,1
+06_canada\agencies\04_the_penguin_group.md,1553,ef5e54eca5b49cd9f8845cf6f53de7d3434342ca0e4c7902f6f48682e406f973,# 04. The Penguin Group,1
+06_canada\agencies\05_sodelia.md,1548,5e564c05b3156a60c3f75b12ac4a10d6534d54555006c8bd41b299d928ffe719,# 05. Sodelia,1
+06_canada\agencies\06_the_automation_company.md,1456,c2ccc6252bd3b1e9b664167fb7c480f651e4724b1babaf266cdb4c3143e53ce2,# 06. The Automation Company,1
+06_canada\agencies\07_hypestudio.md,1220,59b6748e5ca547052d8a96b846794c8506aca84f84247b552f42a2975bbad74e,# 07. HYPESTUDIO,1
+06_canada\agencies\08_salient_ai.md,1466,e0243b5591eaabb5d5270b6da031ae23f38d73626cab4aeca2bfd109257a007f,# 08. Salient AI,1
+06_canada\agencies\09_novaio.md,1986,fddaf41d7b4986170563a73802240b8e8474e700ec561c221a970438d3d591d7,# 09. NOVAIO,1
+06_canada\agencies\10_mihron_ai.md,1182,5e7f2cd89dea3e6837d56663b49412c508839cae7ac29d1b63c68fef5364137a,# 10. Mihron AI,1
+06_canada\agencies\11_applure.md,2166,c8a5a6475172ab0588861d58bddb33b636e2388ea467a35b968c771b3102f6f5,# 11. Applure,1
+06_canada\agencies\12_pacificai_systems.md,2299,a21c920862b7c5f32578c3d5b244e3d651521254826e33079d8306ed95a1500b,# 12. PacificAI Systems,1
+06_canada\agencies\13_compass_ai_group.md,1308,15be1f88f8bf745e7d7c8915aaa368796bbadd6d000274e879dee49bef09b264,# 13. Compass AI Group,1
+06_canada\agencies\14_vanwebdev.md,2597,531b537042a0f7ca122197a98469c4886af770033a1351ef520c7d84da8c2ba6,# 14. Vanwebdev LTD,1
+06_canada\agencies\15_itwill_solutions.md,1800,06d1269fe3629e2a77a7627ee65874abbffb899b6b50566a2bc192b1d6b93b0e,# 15. ITwill Solutions,1
+06_canada\agencies\16_iistec.md,1437,bcc5f5de7ac3b84bf97043d51f90decc80f7c265a1e554bae1983cd06b60c37f,# 16. IISTEC Inc.,1
+06_canada\agencies\17_ezat_technology.md,2446,3afd8585b0c903d4dbe97e0c5c4116ba1b97a32a2da88c290fdf80f43a9bf6b7,# 17. EZAT Technology,1
+06_canada\agencies\18_proxen.md,1118,62d7c0880668e72b3c73e2d2371ffe5f0ae68eefe8d0d8713841b4915301c58e,# 18. Proxen,1
+06_canada\agencies\19_digibenders.md,1037,583547c772839280bf2f766be5116f093cde840af2051c3516cd63ab4c0bd566,# 19. DigiBenders,1
+07_australia\agencies\01_flowtivity.md,2387,c365837d003a2bb3167dca47e037551a65eddbcfae9d3699e5e26e0797e6d196,# 01. Flowtivity,1
+07_australia\agencies\02_fruition.md,1099,ad10cd18a96b367da549a04ea4193304c08d92a1f682f4087d794a889f4b3237,# 02. Fruition (`Fruition Services`),1
+07_australia\agencies\03_osher_digital.md,2330,9e4e82e7cc626464fea2c7a50d2a3d476b83be3de498fcda4bc79bfbb3a69673,# 03. Osher Digital,1
+07_australia\agencies\04_nexflow.md,1442,f20bd4db434597668e674ac06d01bcf242865ad777347428e20634c435902232,# 04. NexFlow,1
+07_australia\agencies\05_agility_hq.md,1125,f6eac6ad51d2a4ca47ab4c2a2c8db6a16431073cf7857b396327ac8dd473b5d8,# 05. Agility HQ,1
+07_australia\agencies\06_fuzn.md,1525,461aa8034781f0f5af25dcc4642e5489ce6a7ae5cb77c2a6c6c9f478f4b9105e,# 06. FUZN,1
+07_australia\agencies\07_ai_lab_australia.md,1646,0924dcaa9af112b7a0e9e55c449b02663e99848f8f028f241b11fba24823db36,# 07. AI Lab Australia (`AI Lab Australia Pty Ltd`),1
+07_australia\agencies\08_aiaa.md,1692,dcb65908e1acfe1d1647c8792f32b6bc8aee80f0480e7c77b2855900a8483d91,# 08. AI Automation Agency (`AIAA`),1
+07_australia\agencies\09_digitalon_ai.md,1209,049f65756e7c13840dbca1ae1a9ee80aa6e59f3445818cafc467987651daa23b,# 09. Digitalon AI,1
+07_australia\agencies\10_get_in_the_cloud.md,1527,26353d20b9daf7e6d4622dfa5fa49fd5d03acaa51adf8b6d122f86cb8db071b9,# 10. Get In The Cloud,1
+07_australia\agencies\11_yes_ai.md,1706,ef18b90b873a8a23f827eba5b6c77b46625d4088ffabc2c4bfe68d66ef8c5259,# 11. Yes AI (`YesAI Automation`),1
+07_australia\agencies\12_aivy_automations.md,1576,ef76221112784197a60868940657c61bf7dc9f9629d4f26700018bdb6df07086,# 12. Aivy Automations,1
+07_australia\agencies\13_lightning_ventures.md,1710,8de07e4c2ebc4981e0f7d71b534e3d7807e810453dca91c3901a45cb9b8b756b,# 13. Lightning Ventures,1
+07_australia\agencies\14_ai4tradies.md,1627,69ebe6ea8c51d4dd82c961e5a12a19fd8e6f4a0a05ccc122309b3fd23c027fcd,# 14. AI4Tradies,1
+07_australia\agencies\15_advancer.md,1506,aee7ac0be7d102fe4bff315b1b8d3bc27515a7adfafa1b4b1bf11cfa30199837,# 15. Advancer (`The AI Agency`),1
+07_australia\agencies\16_team_400.md,1143,0414a9bd96db955dc5d5855c1717484838c6891231e37eef95e1bee9f8381a85,# 16. Team 400,1
+07_australia\agencies\17_bamlabs.md,1353,757a74eb561a56007685b477860ef95ca53a86554a9163a8179aea9b4f4a4184,# 17. BamLabs,1
+07_australia\agencies\18_neighbourhood.md,995,ccb564a034456432cb7f2686946d540bdfbf1225d3ee1c0c2bff7ee8c1e863de,# 18. Neighbourhood,1
+07_australia\agencies\19_quantana.md,1091,a1ab460973ee60c5b9cc472eccebadeec037ebfe5e75ebc43259d0ad97248c2b,# 19. Quantana,1
+08_germany\agencies\01_prozessgesteuert.md,1832,6e306d8c13785997b2a8d80047f03ced1492e07cba1380ef1a8dd84a35953cad,# 01. Prozessgesteuert,1
+08_germany\agencies\02_context_studios.md,1169,0079e6847b119e814cb5c0f9d313a4fe9b95f2da2da14dfe5e88dd178ff82341,# 02. Context Studios (`Context Studios UG`),1
+08_germany\agencies\03_nordflux.md,1247,53bee182130be74eb79c7dc907bc4be3faf3a5aeeebff75fb649d066c23049f2,# 03. NordFlux (`NordFlux UG`),1
+08_germany\agencies\04_xmethod.md,1011,52ffb3bbac44be4d7412de1b910aa58c731053455121091b4342cdaf46e8112c,"# 04. Xmethod (`MVKANEPE GmbH`, `HRB 243954 B`)",1
+08_germany\agencies\05_8awake.md,1133,e7b5b7fa513a62f3eed34fa10670b2a0d686935a8e7de03637962a17a7f59051,# 05. 8awake GmbH (`HRB 222983`),1
+08_germany\agencies\06_tk_agency.md,989,726638f1695a7c2f517ec11561699b736dfd99cfc6c87d0b1940696a0cd2d16d,# 06. TK-Agency.dev,1
+08_germany\agencies\07_ki_agentur_sequator.md,850,0a0670a94d8bbc70317fc9a05d857d3a4b56a70681853a392ae8c5ac84994dcf,# 07. KI Agentur (`Sequator GmbH`),1
+08_germany\agencies\08_go9x.md,1855,b7f93342b6486921b11d5ed9c84cf530331e83695f5a723bc98ceacfeb436f86,# 08. 9x (`nx UG`),1
+08_germany\agencies\09_sailrs.md,1834,1a253a8a4799d67ad14951e694c0d7ae21a3eb2f87e9a503d33aaf309ab248b0,# 09. Sailrs GmbH,1
+08_germany\agencies\10_digirift.md,1322,8572775c37497fa3d086ae729951ff2213c10dbf254759ed240ae558685c904d,# 10. DigiRift GmbH,1
+08_germany\agencies\11_blaid.md,1630,5520320482975eb958d051f7032a6c06bea41df83d91ffcbd5818141fa55918d,# 11. BLAID GmbH (`HRB 41809`),1
+08_germany\agencies\12_hainer.md,2063,695bb199b7fe44c72c21d04489966477f3a7557513a610e7dfc13fadeca1c0a4,# 12. hAiner GmbH,1
+08_germany\agencies\13_innoge.md,1951,c86f4a9ad441ebf0305706312f0f30b468d1b877480816d870c9e66dfd0d6c10,# 13. InnoGE GmbH (`HRB 8448`),2
+08_germany\agencies\14_dida.md,2031,7376c320e930c684b7ee9d12e9bad07d8c55c1e39fb87680e591d8ac4ef67d0d,# 14. dida (`dida Datenschmiede GmbH`),2
+08_germany\agencies\15_ki_helden.md,1230,2d70ed26ba7331b81837ec159b427e1742565d33ae373445b9f61b2dfb6aeadb,"# 15. KI-Helden (`Suchhelden GmbH`, `HRB 208418`)",1
+08_germany\agencies\16_future_ai_solutions.md,965,de69a6bf4a7b78fd114e26245051cdd345ba9bf903602c509325e9787deb2fd6,# 16. Future AI Solutions GmbH,1
+08_germany\agencies\17_voisento.md,2006,87a960aa19e7ed8134b982991c237010ab55062b0789f87854a315ec1b43038e,# 17. Voisento,1
+08_germany\agencies\18_mandanten_ki.md,2455,18fa58e8f5216a229267b5822994ecd8415d49309ae2bf885a66b7dfd4ab9237,# 18. Mandanten.KI (`Mandanten KI Labs`),1
+08_germany\agencies\19_simon_and_co.md,984,0f83bfcd341405e27373155745506696ec15a1bc16ce69b50ec034d977357a1e,# 19. simon&co,1
+08_germany\agencies\20_automatedemand.md,1519,a0bb0360eb14df7146b7e6045892643362419593d6a184052440b64dca93f510,# 20. AutomateDemand,1
+09_switzerland\agencies\01_alpeniq.md,924,337d696c7ad03bfad184f88707564bf79703fcc93c29e63795e9f7be46bda2c1,# 01. ALPENIQ,1
+09_switzerland\agencies\02_vant.md,1506,922e79535f95505b753130a6fd7104373a8fe7be087eb4631777b7eaad5b5f06,# 02. vant.ch,1
+09_switzerland\agencies\03_weissmann_ai.md,1067,91c937cff9222cad8e5b161b405b7efbf322daf662c7f9f40b7f09eee6e1d71a,# 03. Weissmann AI,1
+09_switzerland\agencies\04_inflect.md,1001,59887152d9b95df71fd2f8c9e6e0231492762d3dcaa314c291dbc32e7df3d360,# 04. INFLECT,1
+09_switzerland\agencies\05_nexalab.md,1380,8737b02375fe01aac008a7b8f46d1e5287f701208c469235c7735ee2e06e1ac9,# 05. NexaLab,1
+09_switzerland\agencies\06_finalyn.md,2150,a8ae72d22c4daa034f169abbd37af1be63ba9d37f546330d3189715d870062c9,# 06. Finalyn (и отраслевой продукт *Diagly*),2
+09_switzerland\agencies\07_olai_interactive.md,1021,eb289ac255d10e7fecf0ca279d8d46c740252d34974b83719f27b5f09f7d6e14,# 07. Olai Interactive (`Olai Interactive GmbH`),1
+09_switzerland\agencies\08_vidaro.md,897,535b3557bb78f32a1f6d1a58f113c03d06049a7f56abe755fa2470e2765cffd7,# 08. VIDARO,1
+09_switzerland\agencies\09_evoya_ai.md,1794,b053492e70e6ecd6e0bdd69698db2d21eb953123db7dcac332b593ea681189be,"# 09. Evoya AI (`Evoya AI GmbH`, `CHE-236.338.302`)",1
+09_switzerland\agencies\10_alpineai.md,1882,aa514baa6eecc12dd954a951af812d6b9de4937b2f66ca3b630ac08111da5e55,"# 10. AlpineAI (`AlpineAI AG`, `CHE-455.068.989` — создатели *SwissGPT*)",1
+09_switzerland\agencies\11_swiss_digital_science.md,1304,6d35ecad8d01bb3499fe74aa44bf70ee6ad00eca18018043aa2e5115dadefec0,# 11. Swiss Digital Science,1
+09_switzerland\agencies\12_aether_digital.md,1344,063134be399ad1ddc0ffcbd82f0820fa8f9edffbfbbbd523b4ac124ec95b2237,# 12. AETHER Digital,1
+09_switzerland\agencies\13_smartive.md,2391,46a6c68068b4a7e574f237e9130d14eccc4f853378dd230e6879b845da7b1129,# 13. smartive AG,1
+09_switzerland\agencies\14_realization_zone.md,1095,2a6ee7f2e6805f99525e904439e59218d0a7217c475592f7a079c5da83f5e573,# 14. Realization Zone (`RealizationZone GmbH`),1
+09_switzerland\agencies\15_nordfabrik.md,1090,0cbefdd6613f62f9b8e9ddc702866cbde6674b3f4aea73c5953930747db5d0b4,# 15. NORDFABRIK AG (`CHE-115.990.465`),1
+10_austria\agencies\01_modernagents.md,2691,8c735b4b89d89ae77b1f7437ad72b0b3c1c43c541f34af9b8e5dd93963800501,# 01. modernagents (RovAI GmbH),1
+10_austria\agencies\02_provem_ai.md,1491,e3dc8d68deae7699d030226b4121f607de7e3daf293dec4ec33d6a65be03220f,# 02. Provem AI (Provem Digital GmbH),1
+10_austria\agencies\03_automatisierung_at.md,1239,9d63edb7a9247464987b0de91b5edf4cba3b60286c15a423a6cd2cb160e2539b,# 03. automatisierung.at (DIMAS Technologies GmbH),1
+10_austria\agencies\04_zagnex.md,1597,57a923fe08ff15f45e61d45169447743297c8a28388a36e9ff97fcd9bd0f3f0a,# 04. Zagnex,1
+10_austria\agencies\05_agency28.md,1227,e413ffce25ea753c340da05757040467cf2650438f16179c532423288a8cd003,# 05. Agency28,1
+10_austria\agencies\06_ai_direkt.md,1563,fa158bb654cfbfa72b89bce5da95ce9eaff8ea81fea78b96b97ffa7a328fec5f,# 06. AI Direkt,1
+10_austria\agencies\07_ai_innovation.md,1066,9255cf0bd4ae0cdad34fb73ea9382f36fc24737d9e0dad4db09ef52168018db3,# 07. AI Innovation,1
+10_austria\agencies\08_wilhelm_media.md,1909,478e27514d3a8d46f37911e312e871468cbcd676d2740a224566bb501418a8c5,# 08. WILHELM MEDIA,1
+10_austria\agencies\09_xolvix.md,1183,c3a9a258d4e8af76f76cc6aca1b6a9dcf1e8350221c67440a9e0fd4f4a1ca25f,# 09. Xolvix,1
+10_austria\agencies\10_dotbite.md,1071,d5c927c297ff8524987b5d19b6c5dcd9615b08094b72c25ac88a743cb9f80526,# 10. Dotbite,1
+10_austria\agencies\11_waterglass.md,1755,951f87f868d3a72ddec58b74b61676aebb37c1b59ee707c9bffab38c093ddbfd,# 11. Waterglass,1
+10_austria\agencies\12_soverius_ai.md,1125,18116ce26593c7348b55fb60e7b329e1fefc488096ee9cd16514a26b455b3db8,# 12. Soverius AI,1
+10_austria\agencies\13_psquared.md,1799,1651b9c5b741432643a50cfe0ade60830e2ea95409d2f8e803b67685a10d6c58,# 13. psquared (и продукты *InboxMate* / *AgentHub*),2
+10_austria\agencies\14_ahoi_kapptn.md,2714,7a0ec019fef7dee717f3f4c357fb19faddce882e8bd7b6b1fba255a4d6eabb73,# 14. Ahoi Kapptn!,1
+10_austria\agencies\15_wavect.md,1893,2cd8ca1cf3b3a7e2ac6741796658b3fcc56d87096205fb227bc3603b8de43c58,# 15. Wavect,1
+10_austria\agencies\16_holzweg.md,1933,77aad801ec48cc6a1edca7dbfe122070f5e4bbdcc61425adcce14cef15e52010,# 16. holzweg,1
+10_austria\agencies\17_clickservice.md,2152,89d98b6cda74119ddd93201132e2f43e4eeae5b3e0f3c4e34710e1364f3e14ba,# 17. Clickservice,1
+10_austria\agencies\18_vivid_planet.md,2725,0cd75770ecf1be55bffa187ba5448629beb57be988d90a6f43334fe1a5984acb,# 18. Vivid Planet (и платформы *feld.ai* / *Dextinity AI Hub*),2
+11_netherlands\agencies\01_n8n_solutions.md,2375,b4e53e9f46ee909bcb22d252f4face987cca0279250c2fa44bc7cdd354d80e25,# 01. n8n Solutions (Ideale Diensten V.O.F.),1
+11_netherlands\agencies\02_nina_ai.md,1880,ed114d8835d065b2ee718603baf8dc9021e0374923fa90a8b7674b88eaa5604a,# 02. NinA AI,1
+11_netherlands\agencies\03_nextriq.md,2643,f996f4f19ced93508ed9231c298a4900a6d62e22d33af1f96ca6355a9438b3d8,# 03. NEXTRIQ,1
+11_netherlands\agencies\04_montari.md,1702,184795ef6bd4c210457ddd2ee565be66c6109ff4cb863ca5e372fca36baa07c8,# 04. Montari,1
+11_netherlands\agencies\05_sevenai.md,2701,b1ea96a113212183335197ca12a4cb193cf314a4eed3c2b68202b43577dda70b,# 05. Sevenai (Seven Digital B.V.),1
+11_netherlands\agencies\06_tamboer_ai.md,1815,287c772344f7185893331e99f237b4f1b32b16bc403f23fbfcd037918d929896,# 06. Tamboer AI,1
+11_netherlands\agencies\07_synai.md,1641,84eb852023853a5b8449c9453a8bc9ccce91e95198189ee21df26fc7987463d7,# 07. SynAI,1
+11_netherlands\agencies\08_ireclam.md,1893,0057f41db0414363eaeda84f09747cd320979edc5626e06f2e3467425fcc2e27,# 08. iReclam,1
+11_netherlands\agencies\09_aifais.md,2271,1889e8587be28a613cd1a1e5ae291cf6d34c3c30fb6820869f8afcef17251c12,# 09. AIFAIS,1
+11_netherlands\agencies\10_productized.md,2430,3e8311b833b8c0727266bfb260602f8abf2aae6e62dac3dee47ec0086d2cd6b3,# 10. Productized,1
+11_netherlands\agencies\11_cruxdigits.md,2269,f54b62dd926339ebaa76dd5df1a993cf3c27b85775954383022758aa7a5c12b6,# 11. Crux Digits,1
+11_netherlands\agencies\12_codelevate.md,2206,581044e18ce5c9b5dd396e30c8e30c619c4ded8c4455d6f57ff49322a3ca05fa,# 12. Codelevate (Born Studio B.V.),1
+11_netherlands\agencies\13_whats_next.md,2560,93a4695bf6e6022ca5ccb66d4fc5a48a296fb68af9c3745c770f49449217dfd4,# 13. What's Next,1
+11_netherlands\agencies\14_ai_wolf.md,1056,e366a88d721fbf98bddb0d436f84b6c648e44e53cf7d89c96b1b246bb5924e1c,# 14. AI Wolf (Wolf Group B.V.),1
+11_netherlands\agencies\15_neddev.md,1885,2e0edb64b1c37a7ad70184631aba4cc4498f181449432e9db7946f0ea2e120d7,# 15. NedDev,1
+11_netherlands\agencies\16_green_creatives.md,1557,77bd9c09ed163ff5ca5e4cb5a77f63a549f0cc35e5c165d6546aeff0bcb95cf1,# 16. Green Creatives,1
+11_netherlands\agencies\17_flux_revenue.md,1498,9cc6526c3b93ff762b4373864763bafb65ba3aa91552deb30b407b9da3817b63,# 17. Flux Revenue,1
+11_netherlands\agencies\18_closedin.md,1867,db967d394b274679d056615d179e30f78a57e9d82f1f781b5bca116512283774,# 18. closed:in,1
+12_belgium\agencies\01_flowful_ai.md,2154,4562ed4d04bbd73d4ab2877b71fb8ee1a1c9553d5b79489784391d7198563260,# 01. Flowful AI,1
+12_belgium\agencies\02_vnck.md,1966,ae8495ef411bf18923be4ffa46c815709e2e3b9ead8269891736bfc62c8b349b,# 02. VNCK,1
+12_belgium\agencies\03_scaleops.md,2266,90da6edbfcea6c67dffdb6c26f7d5c6b4a0ee1798eb0a8ce56ad1dfb1c12ccb2,# 03. ScaleOps,1
+12_belgium\agencies\04_autonoom.md,1963,1dd3798322bd1d5b3eb3b4b46724886c847b9a9cb5b037d236509c43704268d5,# 04. Autonoom (Infinite Ventures BV / Stuw Agency),1
+12_belgium\agencies\05_caikmo.md,1647,af334c9c20696f67a2f3bdcebd5300202f8c99f489f42b8a91c3f38995d6096d,# 05. CAIKMO,1
+12_belgium\agencies\06_clickforest.md,2092,246277e10d4b38c13d23a4e5729936e052e6d770886124b6fe772531cc7fba68,# 06. ClickForest (MANON BV),1
+12_belgium\agencies\07_hugarro.md,1742,c46dd34c84431c8cfeffeded44d36e79c410c156cc813f3d4b9c7a8eaf549248,# 07. Hugarro (WiVen Web Solutions),1
+12_belgium\agencies\08_aives_consulting.md,1259,1358b4e050655fce7a63c7ec5579c49cd5af9642a6c58ad47003deb47df730c5,# 08. Aïves Consulting,1
+12_belgium\agencies\09_faktion.md,1842,cdfbeaa93a8c2d2b0856f884e86c37859881b5cd91becac28ce5721874cfb652,# 09. Faktion,1
+12_belgium\agencies\10_sagacify.md,2425,0d345d266ce501bbbce95ff51a2d126d67e5a2fe635af3661e665242147eccd7,# 10. Sagacify,2
+12_belgium\agencies\11_brainjar.md,2295,fb972a9fd14351a3664aa6b0c07551f9bd244d4a6067fca3a008045b55a41e22,# 11. Brainjar,1
+12_belgium\agencies\12_b12_consulting.md,2251,105247b269449855128d9376c6910624f4d5dfd12ed7c1cb1a919f9bff94366d,# 12. B12 Consulting,1
+12_belgium\agencies\13_superlinear.md,1577,f2aa7fddc2829424a22463163e27b009701714649c79d95de551c7caf853dbf5,# 13. Superlinear,1
+12_belgium\agencies\14_iterates.md,1248,1f47962965e40f13f8c855b6976aacb8172a1d41eb646ffd14505eef58949238,# 14. iterates,1
+12_belgium\agencies\15_kern_it.md,2499,c75aa2502e4b5327644c169aab429c1a345a9b3ed09481247c2f56a436bb1ee8,# 15. KERN-IT,1
+12_belgium\agencies\16_zenjoy.md,2595,a4523af34d4c83153d29257611c075531af7259b65229ebeb94d4811a360ca11,# 16. Zenjoy,1
+13_france\agencies\01_agence_scroll.md,2393,8d9cd1994ba5585c1cec38f211620b537371ce692443b9aadb831f451e97b1b0,# 01. Agence Scroll,1
+13_france\agencies\02_hyperstack.md,1846,13a28b699d168556d270faeae9de8b835eaeb09806a3ca95a95ece7eff5544c6,# 02. Hyperstack,1
+13_france\agencies\03_tandem.md,2052,919b3138c99ba47788f0c0ea3338086a0330829bd2a856697f9100eb5ee19182,# 03. Tandem (TANDEM ALTO),1
+13_france\agencies\04_waimia.md,1647,feba6ccda36e2d159ef0ec1957a21f17adbdb030b113744629817ac6ec7d0b01,# 04. Waimia,1
+13_france\agencies\05_noxcod.md,1833,391e60500214162ea3ce9b40fc90bd270965314b6f320eb25041381d5fd8affd,# 05. NoxCod,1
+13_france\agencies\06_naotech.md,1503,39e192f878037781960e5dc1f85fa3bec976d99de6d1811ca7d30c640cee26d8,# 06. Naotech,1
+13_france\agencies\07_contournement.md,1719,a23bd7c287bd9433877b7a9fd7c8b5bf5933327fb3cde272098dbcd660ca5e24,# 07. Contournement (и инженерное крыло *Airmakers*),2
+13_france\agencies\08_turnk.md,1587,eb2ea405d2680ebe495f06a13d2aa1203467cac60a41b65c4166101da864447b,# 08. turnK (и ИИ-лаборатория *StackEasy*),1
+13_france\agencies\09_hackceleration.md,1633,311aa7a79a9a6767a040e45809ce761813cb3c9719b76e50dad0a9a72d40635a,# 09. Hack'celeration,1
+13_france\agencies\10_nocode_factory.md,1508,20e6f7e94d7d46ebfcfbe80525f7c9ce3b8e4536d0dcc2e072bddfc42465424e,# 10. Nocode Factory (BALEINE VERTE),1
+13_france\agencies\11_alegria_tech.md,1710,8ca61fb631abad9ade0981b160080ca1076cc1e9a5fcbd7d3ea1f10603c12194,# 11. Alegria.tech (Alegria.group),1
+13_france\agencies\12_gensai.md,1667,cef8d4e587de4414f3221b4d01cab36eac7aa671111670907c86e57dba4172e7,# 12. Gensai,1
+13_france\agencies\13_illuin_technology.md,2269,4662d62b485bed64ddb81bacb72986241f6854558c53e4b8a9ae006e8ae2b5fe,# 13. ILLUIN Technology,1
+13_france\agencies\14_novasion.md,1367,802d5b584d324dea1a311cc473de9f82fd929e5ef9cf8ede5c7a68f8a35a1349,# 14. Novasion,1
+13_france\agencies\15_aetheria.md,2407,6db52661d196838e7c4035d04a2c103b6671f3f2729495bf9196eb989a2d983c,# 15. AetherIA,1
+13_france\agencies\16_mtech_paris.md,1241,e6e4afc152a811ba62340fbe7f261966eef2037fd4da7cd59fdb1c50a2f56831,# 16. MTECH Paris,1
+13_france\agencies\17_selego.md,2037,dd102a4bdf38a12086234e71eaa443a8b0fe1db4e1880d6f281e5effbe62ebd6,# 17. Selego (и корпоративная агентная ОС *Jeeve*),1
+13_france\agencies\18_izzy_agency.md,2086,e194dda1a985c27face8b2cc6715f6b0d2a3067850416de68cf21817ccf056e4,# 18. IZZY Agency,1
+14_sweden\agencies\01_zimply.md,2729,18867acb79520c4c0b9f767296566d99dae034d0cbaa9034934af9a7017b60f9,# 01. Zimply (Zimply Innovation Nordic AB),1
+14_sweden\agencies\02_ai_hackers.md,2202,b7d55c511c67bb4add24f74fde94a0e8e4cf29957e2a1beddbc5d0241e9d31db,# 02. AI Hackers (Volym Digitalbyrå AB),1
+14_sweden\agencies\03_snm_integrations.md,1773,5406dc77013921f6bccbeba7de43254b3ace7b41232506ec664650ac6b78b510,# 03. SNM Integrations (и голосовой продукт *FINN AI*),2
+14_sweden\agencies\04_astrevi.md,1515,f9d554198e1bb4a72193a4a734ff7aa6c09304ae6ffdbd0ad95245f2b7aebe4c,# 04. Astrevi,1
+14_sweden\agencies\05_nimo_ai.md,1273,80f98f96dc6057d9c2a0e48351d9e2a08634ccb60b296964682b70ac2512c359,# 05. Nimo AI (NG Artificial Intelligence Solutions AB),1
+14_sweden\agencies\06_automationshuset.md,2590,cab244115d317a39d0ddce63764c769961d1f30e6e851837158b031374747e8f,# 06. Automationshuset (Leobrandt Group AB),1
+14_sweden\agencies\07_level_up_studio.md,2516,fd6f2b75cdd31de53fdacc1846057931e4a3f8c85cdb456e5eef4cb3ac182945,# 07. Level Up Studio,1
+14_sweden\agencies\08_nat5.md,1485,42aaf610f7aaf52671b258c25f783d8c7315fef039ebc3e9ade4c8093a9c569e,# 08. NAT5,1
+14_sweden\agencies\09_walma_ai.md,1713,1262adbe535f06fcab6cee4e0a29edf637ccbca7c87f8cdda4502b504796055d,# 09. Walma AI (Walma Digital AB),1
+14_sweden\agencies\10_violet_ai.md,1409,745ee36333758844a363fbc74e38ced1eb07315b492baeb5abd8498e2d46ae9b,# 10. Violet AI,1
+14_sweden\agencies\11_alicelabs.md,1755,856de6976dc74945faa27465e26743ea93f9894564d8da73307648b217601b33,# 11. Alice Labs,1
+14_sweden\agencies\12_fiive.md,1894,1dc4338a90ca1e0b9e4777f400d0041664c3a6878d5a0fce60da23da6081178d,# 12. Fiive,1
+14_sweden\agencies\13_modulai.md,1935,cfb7b74802b05d3e53637a16f11a590d80df303992e2a9c09857e17a534af98c,# 13. Modulai,1
+14_sweden\agencies\14_tenfifty.md,1896,7e45d42858c698c59d6fc9550de63f4f4788dbfe98b60aa049a16b27390f9dd3,# 14. Tenfifty,1
+14_sweden\agencies\15_nordaxon.md,1356,ddbd1111c65eb2615576e7a1cded0c74c9bacea200e7997919036fd8a4b8e9e3,# 15. NordAxon,1
+15_denmark\agencies\01_lynbro.md,2590,76b0fed728d6fc554c05c8bb7042ef7115d58a2574c3b6094ac8cd667944cb8e,# 01. LynBro,1
+15_denmark\agencies\02_implement_ai.md,2426,138f7675deeeb87fec8c9f5afeb5d307820d814a478163447f3fa4eb6de83b35,# 02. Implement AI,1
+15_denmark\agencies\03_mugisha_ai.md,1452,8f9090710f71bca2934d743a5a32c53bb460ff55ca33fd1d2ce62e48161e61d2,# 03. Mugisha AI (Mugisha Marketing),1
+15_denmark\agencies\04_ai_ag.md,2306,763a43467c23d9b6d7877df9a5e35a03cd7de854759b7e65c971e802736e4830,# 04. AI-AG,1
+15_denmark\agencies\05_noworkr.md,2358,b76779c36ce4ec40c9a57c03d9804068c36ec8fbafd7b2fe70ee5d43e207f260,# 05. NoWorkr,1
+15_denmark\agencies\06_automate_systems.md,1614,7d37911a4635b0429151d3e55e1a3367beca9e44bc7233077a8d5230be568432,# 06. Automate Systems,1
+15_denmark\agencies\07_repeatflow.md,2142,ab7847e3b15c2083421da3d44fb3c2aaf5ea59efa3c80e52781f226849dfb033,# 07. RepeatFlow,1
+15_denmark\agencies\08_lai_solutions.md,1677,d310395ae27f0424b1784c4fbf0dcbdb4aeecf7646b3c320e3b391f642eb91de,# 08. Lai Solutions,1
+15_denmark\agencies\09_twincurrent.md,2363,b4839ba914c016a8b5fed39477fff7df20fb8a88c7a66c812d1ac80304026b29,# 09. TwinCurrent,2
+15_denmark\agencies\10_dreamitai.md,2156,38fc1c63c94f9a240de0203bbb04278ebe61e9f3223792045a094c8644e57bef,# 10. DreamItAI,1
+15_denmark\agencies\11_unravel_ai.md,1700,9a5ece38dd7a0a89edd02686c5f44d38e106895645bf56fba4df56d7ea839ba9,# 11. Unravel AI,1
+15_denmark\agencies\12_cph_agentic.md,1693,d706e515e24cd96c0ea76a69148deb89bd2d604e46001f8c57b36cf97d36e6b4,# 12. CPH Agentic,1
+15_denmark\agencies\13_nornilo.md,1522,328963526bb0461d9f9e19f520e9d9d7030e9fcbef4e4a31c2236e041964b4af,# 13. Nornilo,1
+15_denmark\agencies\14_heyra.md,2154,234a8c95dc2ebbc377c56fa076e2465c48fc53cff59d3ea7cb89375b22e9a277,# 14. Heyra,1
+15_denmark\agencies\15_neurospace.md,1927,c905c3f0218874df81dd4624b25823a4c86f33589b233ab625a37e88db997c7a,# 15. Neurospace,1
+15_denmark\agencies\16_abtion.md,1507,358837bcd07cd83c569fa1640cabccd97043f0abdf4064e8d3d1932842856631,# 16. Abtion,1

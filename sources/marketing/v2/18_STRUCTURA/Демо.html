@@ -1,0 +1,73 @@
+<!doctype html><html lang="ru"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Три задачи с документами · STRUCTURA</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:0 36px 36px;font:17px/1.53 'Segoe UI',sans-serif;color:#142f37;background:#f7f6f0}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:26px 0;border-bottom:1px solid #c8d1c9}strong.logo{letter-spacing:.18em}strong.logo:before{content:"";display:inline-block;background:linear-gradient(90deg,#097768 25%,transparent 25%,transparent 36%,#097768 36%,#097768 61%,transparent 61%,transparent 72%,#097768 72%);height:18px;width:26px;margin-right:11px;vertical-align:-2px}h1{font-size:clamp(34px,4.3vw,54px);max-width:860px;letter-spacing:-.04em;line-height:1.04;margin:18px 0}h2{font-size:1.65rem;letter-spacing:-.03em;line-height:1.2;margin:14px 0}h3{margin:0 0 15px}p{margin:.65em 0}small,.hint{color:#506a6a;font-size:.92em}a{color:#006e63;text-underline-offset:3px}nav{justify-content:flex-start;padding:24px 0 8px}button,input,select{font:inherit;border:1px solid #b5c8c3;background:white;color:inherit;padding:10px 15px;border-radius:8px;max-width:100%}button{cursor:pointer;font-weight:600}button:hover:not(:disabled){box-shadow:0 0 0 2px #239480}button:disabled{opacity:.5;cursor:default}nav button[aria-pressed=true],.solid{background:#09695e;color:white;border-color:#09695e}section{margin-top:24px}.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:18px}.box{background:#fff;border:1px solid #d5dcd5;border-radius:16px;padding:24px;min-width:0}.cap{display:block;color:#12695f;font:700 13px/1.5 'Segoe UI',sans-serif;letter-spacing:.09em;text-transform:uppercase;margin-bottom:8px}.paper{font-family:Georgia,serif;font-size:1.15em;border-left:3px solid #64ab97;margin:20px 0;padding:0 16px}.box .flag{background:#fff0cd;padding:13px;border-radius:8px;color:#764200}.ok{background:#e2f4e9;color:#0b6143;padding:13px;border-radius:8px}.box .row{margin-top:14px}label{display:block;font-weight:600;font-size:.93em}label input,label select{display:block;width:100%;margin:5px 0 11px;font-weight:400}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px}#summary{border-radius:16px;padding:24px;color:white;background:#12343b}#summary .cap{color:#9edecd}#summary b{font-size:2rem;font-weight:600;line-height:1.2}details{margin-top:18px}summary{cursor:pointer}hr{border:none;border-top:1px solid #ddd;margin:23px 0}footer{margin-top:32px}.over{overflow:auto}table{border-collapse:collapse;font-size:.92em;width:100%}td,th{padding:8px;text-align:left;border-bottom:1px solid #e3e7e5}th{color:#526962}#trace{font-size:.92em;margin:8px 0;color:#516661}#cards{margin-bottom:20px}#guide{max-width:880px}.small{padding:6px 12px;font-weight:500;font-size:.91em}:focus-visible{outline:3px solid #b3651f;outline-offset:3px}
+@media(max-width:780px){body{padding:0 14px 24px;font-size:16px}.grid,.fields{grid-template-columns:1fr}.box,#summary{padding:16px}nav{gap:6px}nav button{font-size:14px;padding:8px 10px}h1{font-size:34px}}
+</style>
+<header><strong class="logo">STRUCTURA</strong><small>Учебная модель · без подключения к рабочим системам</small><a href="Практика.html">К исследованию</a></header>
+<nav aria-label="Выбор задачи"><button data-i="0">01　Заказ из письма</button><button data-i="1">02　Прайсы поставщиков</button><button data-i="2">03　Предложение клиенту</button></nav>
+<main><h1 id="title"></h1><p id="guide"></p>
+<section class="grid" id="cards"><div class="box"><span class="cap" id="origin"></span><div id="source"></div></div><div class="box"><div class="row" style="margin-top:0"><span class="cap">Контроль сотрудника</span><button class="small" id="restart">Сначала ↺</button></div><div id="output"></div><div id="status" aria-live="polite"></div><div class="row"><button id="approve" class="solid">Подтвердить</button><button id="save" disabled>Скачать CSV</button></div></div></section><div id="trace"></div>
+<hr><span class="cap">Расчёт на ваших цифрах</span><h2>Сколько времени действительно вернётся?</h2>
+<p class="hint">Поля заполнены условными значениями. Меняйте их, чтобы проверить чувствительность результата. Переход между задачами возвращает исходный пример.</p>
+<section class="grid"><div class="box"><div class="fields" id="inputs"></div><button class="small" id="reset">Вернуть пример</button></div><div id="summary" aria-live="polite"></div></section>
+<details open><summary>Как устроен расчёт</summary><p>Часы за месяц равны объёму операций, умноженному на разницу времени до и после в минутах и делённому на 60. Трудовой эквивалент равен часам, умноженным на стоимость часа. Из него вычитаются регулярные расходы. Условный срок возврата — разовые затраты, делённые на положительный остаток. Нулевая или отрицательная разница не даёт срока возврата.</p><p>Денежный эффект появится, если компания сможет сократить оплачиваемые часы, избежать найма или направить время на дополнительную работу с измеримой маржой. Вводите среднее время с учётом всех исправлений. В разовые затраты включайте настройку и время своей команды.</p></details>
+<footer><button id="brief" class="solid">Сохранить задачу и расчёт</button><p class="hint">Все данные вымышлены. Модель работает в этом окне, по заданным правилам. Файлы сохраняются локально. Сайт не читает вашу почту, не подключается к 1С и ничего не отправляет.</p></footer></main>
+<script>
+const $=s=>document.getElementById(s),fmt=(x,n=1)=>x.toLocaleString('ru-RU',{maximumFractionDigits:n}),money=x=>fmt(x,2)+' ₽';
+const tasks=[
+['Заказ пришёл на почту. Кто ещё раз набирает его в 1С?','Проверьте, как из письма получается черновик. У второй строки есть два подходящих артикула. Выберите вариант после учебного уточнения.','Письмо № 014 · отдел продаж','<h3>Заявка на поставку</h3><div class="paper">Добрый день! Нужны 12 папок П-11 и 8 коробок М. Просьба подготовить к пятнице.</div><p><b>Справочник</b></p><p>П-11　Папка А4<br>М-10　Коробка без крышки<br>М-12　Коробка с крышкой</p><p class="hint">После уточнения покупатель подтвердил, что крышка нужна.</p>',[400,6,2,900,6000,160000]],
+['Какой прайс выгоднее с учётом доставки?','В одном предложении цена за упаковку, в другом за штуку. Уточните фасовку и посмотрите, как меняется выбор.','Два прайса · закупка 100 штук','<h3>Одинаковый товар, две единицы</h3><div class="paper">А • 480 ₽ за упаковку, доставка 600 ₽.<br><br>Б • 54 ₽ за штуку, доставка 200 ₽.</div><p>У поставщика А есть фасовки по 8 и 10 штук. Можно купить только целые упаковки. В этом примере товар и условия по налогам одинаковы.</p><p class="hint">Попробуйте оба варианта, чтобы увидеть смену поставщика.</p>',[90,22,6,950,5000,160000]],
+['Скидка изменила маржу. Можно ли выдавать КП?','Проверьте условие внутреннего согласования. Перед выдачей скидки нужна маржа не ниже 20%.','Черновик КП № 031 · продажи','<h3>Запрос на 10 комплектов</h3><div class="paper">У клиента просьба о скидке 15%. Стоимость по прайсу — 10 000 ₽ за комплект.</div><p>Себестоимость комплекта 7 200 ₽. Маржа считается как доля разницы в цене продажи. Все суммы приведены на одинаковой основе.</p><p class="hint">Задайте скидку 10% или меньше для обычного маршрута. При более глубокой скидке потребуется пересмотр. В клиентский CSV себестоимость не попадёт.</p>',[200,13,5,1000,7000,200000]]
+];
+let i=0,accepted=false,rows=[],trace='',valid=false;
+const table=arr=>'<div class="over"><table>'+arr.map((r,j)=>'<tr>'+r.map(v=>j?'<td>'+v+'</td>':'<th>'+v+'</th>').join('')+'</tr>').join('')+'</table></div>';
+function task(x){
+ i=x;accepted=false;const t=tasks[i];$('title').textContent=t[0];$('guide').textContent=t[1];$('origin').textContent=t[2];$('source').innerHTML=t[3];
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ $('output').innerHTML=['<h3>Черновик заказа</h3><p>12 × П-11　✓ По коду</p><label>8 × Коробка М<select id="decision"><option value="">Уточните вариант</option><option>М-10</option><option>М-12</option></select></label>','<h3>Цена всей партии</h3><label>Штук в упаковке А<select id="decision"><option value="">Не указано</option><option>8</option><option>10</option></select></label>','<h3>Проверка цены</h3><label>Скидка, %<input type="number" id="decision" min="0" max="50" value="15" step="1"></label>'][i];
+ $('decision').oninput=()=>{accepted=false;review()};review();reset()
+}
+function review(){
+ const v=$('decision').value;valid=false;let info='',message='';rows=[];
+ if(i===0){
+  valid=v==='М-12';message=valid?'Крышка подтверждена. Все позиции определены.':v?'В выбранной коробке нет крышки. Проверьте уточнение.':'Пропуск второй строки остановит создание черновика.';
+  rows=[['Код','Товар','Количество'],['П-11','Папка А4',12],[v,'Коробка с крышкой',8]];if(valid)info=table(rows)
+ }else if(i===1){
+  valid=!!v;if(valid){const count=Math.ceil(100/Number(v)),total=count*480+600;
+   rows=[['Прайс','Штук','Доставка, ₽','Итого, ₽'],['А',count*v,600,total],['Б',100,200,5600]];info=table(rows);
+   message='Выгоднее '+(total<5600?'А':'Б')+' на '+money(Math.abs(5600-total))+'. А отгрузит '+count+' уп. Остаток сверх заявки — '+(count*v-100)+' шт.'}
+  else message='Без фасовки сравнение единицы и упаковки даст ложного победителя.'
+ }else{
+  const discount=Number(v),price=10000-discount*100,margin=(price-7200)/price*100;
+  if(v===''||!$('decision').checkValidity())message='Введите целое число от 0 до 50.'
+  else{info='<p>За комплект <b>'+money(price)+'</b> · сумма <b>'+money(price*10)+'</b><br>Маржа по сделке <b>'+fmt(margin,2)+'%</b></p>';valid=price>=9000;
+   message=valid?'Порог соблюдён. Можно подготовить КП.':'Ниже 20%. Согласуйте с руководителем или уменьшите скидку.';
+   rows=[['Товар','Количество','Цена, ₽','Итого, ₽'],['Комплект',10,price,price*10]]}
+ }
+ $('status').innerHTML=info+'<p class="'+(valid?'ok':'flag')+'">'+message+'</p>';
+ $('approve').disabled=!valid||accepted;$('save').disabled=!accepted;
+ $('approve').textContent=accepted?'Подтверждено ✓':['Создать черновик','Утвердить сравнение','Подготовить КП'][i];
+ trace='Учебный пример → '+(v?['артикул '+v,'в упаковке '+v+' шт.','скидка '+v+'%'][i]:'данных недостаточно')+' → '+(accepted?'сотрудник согласовал, файл готов':valid?'ждём подтверждения':'остановка для проверки');
+ $('trace').textContent=trace
+}
+function download(file,str){
+ let link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff',str],{type:file.endsWith('csv')?'text/csv;charset=utf-8':'text/plain;charset=utf-8'}));link.download=file;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),800)
+}
+$('save').onclick=()=>{if(valid&&accepted)download('STRUCTURA-'+(i+1)+'.csv',rows.map(x=>x.join(';')).join('\r\n'))};
+$('approve').onclick=()=>{if(valid){accepted=true;review()}};
+$('restart').onclick=()=>task(i);
+const names=['Операций в месяц','Минут на одну сейчас','Минут с проверкой','Стоимость часа, ₽','Расходы в месяц, ₽','Запуск, ₽'];
+$('inputs').innerHTML=names.map((l,j)=>'<label>'+l+'<input id="p'+j+'" min="0" max="1000000000" type="number" step="'+(j?'any':'1')+'"></label>').join('');
+const fields=names.map((l,j)=>$('p'+j));
+function reset(){fields.forEach((f,j)=>f.value=tasks[i][4][j]);calc()}
+function calc(){
+ let error=fields.some(f=>!f.value.trim()||!f.checkValidity());$('brief').disabled=error;
+ if(error){$('summary').textContent='Заполните все поля неотрицательными числами. Число операций должно быть целым.';return}
+ const [qty,was,after,rate,cost,fee]=fields.map(f=>Number(f.value));
+ const hours=qty*(was-after)/60,saved=hours*rate,net=saved-cost,unit=(was-after)*rate/60,eps=1e-7;
+ $('summary').innerHTML='<span class="cap">Трудовой эквивалент за месяц</span><b>'+money(Math.abs(net)<eps?0:net)+'</b><p>Разница во времени — '+fmt(hours)+' ч. В пересчёте на труд это '+money(saved)+'. Регулярные расходы — '+money(cost)+'.</p><hr><span class="cap">Условный срок возврата</span><b>'+(fee===0?'Нет затрат на запуск':net>eps?fmt(fee/net,1)+' мес.':'Нет окупаемости')+'</b><p>'+(unit>eps?'Положительный эффект после текущих расходов начинается с '+fmt(Math.floor(cost/unit+1e-9)+1)+' операций в месяц.':'При таких вводных рост объёма не создаёт положительного эффекта.')+'</p><p>За 12 месяцев за вычетом запуска — '+money(net*12-fee)+'.</p>'
+}
+$('brief').onclick=()=>download('STRUCTURA-zadacha.txt',['Учебная модель STRUCTURA',tasks[i][0],trace,$('status').innerText,...fields.map((f,j)=>names[j]+' — '+f.value),$('summary').innerText,'Оценка стоимости времени. Денежная экономия требует отдельной проверки.','Дополните перед обсуждением. Какая система используется? Кто утверждает результат? Какие исключения нельзя пропускать?'].join('\r\n'));
+$('reset').onclick=reset;$('inputs').oninput=calc;
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>task(Number(b.dataset.i)));task(['#order','#prices','#offer'].indexOf(location.hash)>0?['#order','#prices','#offer'].indexOf(location.hash):0)
+</script></html>

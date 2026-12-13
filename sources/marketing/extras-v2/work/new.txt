@@ -1,0 +1,18 @@
+K2|22|Каталог|Отдельный счётчик решений с ИИ|Search 279 use cases
+K6|23|Каталог|Конечная точка в привычной системе|Подготовить банковскую выписку к разнесению в 1С
+K9|14|Лид-магнит|Шаблон процесса для самостоятельного запуска|65 ready-to-use automations
+K10|23|Каталог|Мини-диалог вместо общей характеристики|Can I book you a viewing
+K11|23|Каталог|Три вопроса к каждой автоматизации|See the steps, the checks and what is worth measuring
+K12|17|Лид-магнит|Список требований до скачивания шаблона|Are credentials or API keys included
+K19|2|Каталог|Выбор от обратного|Was möchten Sie nicht mehr manuell machen
+K25|22|Каталог|Операция в паре с должностью|Non-conformance draft from shop-floor notes
+K32|22|Каталог|Поиск по выполняемой работе и программам|Abandoned cart recovery
+K48|22|Каталог|Готовность библиотеки по отраслям|ROSTER LIVE
+Q3|2|Квиз|Помощник спрашивает, что взять на себя|Was soll ich dir abnehmen
+Q18|3|Квиз|Одно дело на внутреннем языке компании|One piece of work, not a department
+Q23|3|Квиз|Право пропустить вопрос с неизвестными цифрами|Skipping is always allowed
+Q27|3|Квиз|Карта мест хранения документов первым вопросом|Where do the documents your teams work from live
+D2|15|Демонстрация|Проверить порог согласования расхода|Stellen Sie den Kostenbetrag ein
+D3|15|Демонстрация|Дать клиенту самому перехватить разговор|step in when a customer is upset
+D12|6|Демонстрация|Редактирование плана до исполнения|Aanpassen, inperken, afkeuren
+D25|2|Интерактив|Распределение задач по виртуальным столам|Vier AI-agents met elk een eigen bureau

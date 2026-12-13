@@ -1,0 +1,14 @@
+﻿sid,url,date,before,status,error,size
+W1-19,https://brainpool.ai/,2026-12-12,HTTP Error 403: Forbidden · HTTP 403,403,HTTP Error 403: Forbidden,0
+W2-03-12,https://belitsoft.com/,2026-12-12,HTTP Error 403: Forbidden · HTTP 403,403,HTTP Error 403: Forbidden,0
+W2-05-03,https://www.flowmondo.com/,2026-12-12,HTTP Error 403: Forbidden · HTTP 403,403,HTTP Error 403: Forbidden,0
+W2-07-14,https://ai4tradies.au/,2026-12-12,<urlopen error [Errno 11001] getaddrinfo failed> · page.goto: net::ERR_NAME_NOT_RESOLVED at https://ai4tradies.au/,,<urlopen error [Errno 11001] getaddrinfo failed>,0
+W2-08-05,https://www.8awake.com/,2026-12-12,HTTP Error 403: Forbidden · HTTP 403,403,HTTP Error 403: Forbidden,0
+W2-12-01,https://flowful.ai/,2026-12-12,HTTP Error 403: Forbidden · HTTP 403,403,HTTP Error 403: Forbidden,0
+W2-13-15,https://agenceaetheria.com/,2026-12-12,"Мало текста, нужен JS · page.waitForSelector: Timeout 3500ms exceeded.",200,"Мало текста, нужен JS",0
+W2-14-01,https://zimply.ai/,2026-12-12,HTTP Error 403: Forbidden · HTTP 403,403,HTTP Error 403: Forbidden,0
+W2-16-07,https://avalia.no/,2026-12-12,<urlopen error timed out> · page.goto: Timeout 14500ms exceeded.,,<urlopen error timed out>,0
+W2-19-05,https://www.aiautomationitalia.com/,2026-12-12,<urlopen error _ssl.c:993: The handshake operation timed out> · page.goto: Timeout 14500ms exceeded.,,<urlopen error _ssl.c:993: The handshake operation timed out>,0
+W2-19-13,https://www.kode-solutions.it/,2026-12-12,<urlopen error [Errno 11001] getaddrinfo failed> · page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kode-solutions.it/,,<urlopen error [Errno 11001] getaddrinfo failed>,0
+W2-21-13,https://cgpsystems.cz/,2026-12-12,"<urlopen error [WinError 10061] Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение> · page.goto: net::ERR_CONNECTION_REFUSED at https://cgpsystems.cz/",,<urlopen error timed out>,0
+W2-22-14,https://soluvide.com/,2026-12-12,HTTP Error 402: Payment Required · HTTP 402,200,,17946

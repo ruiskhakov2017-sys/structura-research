@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Визуальная библиотека · STRUCTURA</title>
+  <link rel="stylesheet" href="assets/library.css">
+  <script defer src="data/findings.js"></script>
+  <script defer src="assets/library.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#library"><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span>STRUCTURA</a>
+      <nav aria-label="Страницы">
+        <a href="#library" data-page="library"><i data-icon="grid"></i>Библиотека</a>
+        <a href="screens.html">Все снимки</a>
+        <a href="#favorites" data-page="favorites"><i data-icon="star"></i>Избранное <b id="favCount"></b></a>
+        <a href="#site" data-page="site"><i data-icon="layers"></i>Мой будущий сайт <b id="siteCount"></b></a>
+      </nav>
+      <div class="transfer">
+        <button id="load" class="btn" title="Импорт отметок" aria-label="Импорт отметок"><i data-icon="upload"></i><span>Импорт</span></button>
+        <input type="file" id="file" accept=".json,.csv" hidden>
+        <button id="save" class="btn dark" title="Экспорт находок" aria-label="Экспорт находок"><i data-icon="download"></i><span>Экспорт</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="storageAlert" role="alert" hidden>Сохранение в этом браузере отключено. Перед закрытием выгрузите отметки в JSON.</p>
+    <div class="intro">
+      <div><h1 id="pageTitle">Визуальная библиотека</h1><p id="summary" aria-live="polite"></p></div>
+      <div class="search">
+        <i data-icon="search"></i>
+        <input type="search" id="search" placeholder="Поиск по находкам и агентствам" aria-label="Поиск по находкам и агентствам">
+        <kbd>/</kbd>
+      </div>
+    </div>
+    <div class="workspace">
+      <aside id="filters">
+        <div class="filterTop">
+          <h2><i data-icon="filter"></i>Фильтры</h2>
+          <button class="text-btn" id="reset">Сбросить</button>
+          <button class="icon closeFilters" id="closeFilters" aria-label="Закрыть фильтры"><i data-icon="x"></i></button>
+        </div>
+        <div id="selects"></div>
+        <div class="toggles">
+          <label><input id="now" type="checkbox">Можно внедрить сейчас</label>
+          <label><input id="noCases" type="checkbox">Без коммерческих кейсов</label>
+          <label><input id="rare" type="checkbox">Редкие механики</label>
+          <label><input id="shots" type="checkbox">Только со скриншотом</label>
+          <label><input id="commented" type="checkbox">С моими комментариями</label>
+        </div>
+        <button class="btn primary closeFilters" id="apply">Показать</button>
+      </aside>
+      <section class="results" aria-label="Находки">
+        <div class="tools">
+          <button id="openFilters" class="btn" aria-expanded="false" aria-controls="filters"><i data-icon="filter"></i>Фильтры <b id="filterCount"></b></button>
+          <div class="switch" role="group" aria-label="Вид списка">
+            <button data-view="grid" aria-label="Галерея" title="Галерея"><i data-icon="grid"></i><span>Галерея</span></button>
+            <button data-view="table" aria-label="Таблица" title="Таблица"><i data-icon="table"></i><span>Таблица</span></button>
+          </div>
+          <label class="sort"><i data-icon="sort"></i>
+            <select id="sort" aria-label="Сортировка">
+              <option value="featured">Сначала со скриншотом</option>
+              <option value="score">По применимости</option>
+              <option value="difficulty">От простого к сложному</option>
+              <option value="agency">По агентству</option>
+              <option value="rare">Сначала редкие</option>
+              <option value="changed">Сначала отмеченные</option>
+              <option value="id">По ID</option>
+            </select>
+          </label>
+        </div>
+        <div id="activeFilters"></div>
+        <div id="groupLinks" hidden></div>
+        <div id="cards"></div>
+        <div id="morePanel" hidden><button class="btn" id="more">Показать ещё</button></div>
+        <div id="empty" hidden><i data-icon="layers"></i><h2></h2><p></p><button class="btn" id="emptyAction"></button></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="detail" aria-labelledby="detailTitle">
+    <div class="modalBar">
+      <button class="icon" id="prev" title="Предыдущая карточка (←)" aria-label="Предыдущая карточка"><i data-icon="left"></i></button>
+      <span id="counter"></span>
+      <button class="icon" id="next" title="Следующая карточка (→)" aria-label="Следующая карточка"><i data-icon="right"></i></button>
+      <span id="identifier"></span>
+      <button class="icon" data-close aria-label="Закрыть карточку"><i data-icon="x"></i></button>
+    </div>
+    <div class="detailBody">
+      <div class="panel visual">
+        <div id="preview"></div>
+        <div id="credit"></div>
+        <div class="personal">
+          <h3>Мой отбор</h3>
+          <div id="actions"></div>
+          <div id="editor" hidden>
+            <label for="comment">Мой комментарий</label>
+            <textarea id="comment" rows="3" placeholder="Как использовать этот блок на сайте?"></textarea>
+            <div class="muted" id="savedNote" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+      <article id="details" class="panel"></article>
+    </div>
+  </dialog>
+  <dialog id="zoom" aria-label="Увеличенный скриншот">
+    <div class="modalBar">
+      <button class="icon" id="out" aria-label="Уменьшить"><i data-icon="minus"></i></button>
+      <button class="text-btn" id="fit" title="Вписать изображение"></button>
+      <button class="icon" id="in" aria-label="Увеличить"><i data-icon="plus"></i></button>
+      <button class="btn" id="original">100%</button>
+      <button class="icon" data-close aria-label="Закрыть изображение"><i data-icon="x"></i></button>
+    </div>
+    <div id="viewport"><img id="large" alt="Скриншот блока" draggable="false"></div>
+  </dialog>
+  <dialog id="transferDialog" aria-labelledby="transferTitle">
+    <div class="modalBar"><h2 id="transferTitle"></h2><button class="icon" data-close aria-label="Закрыть"><i data-icon="x"></i></button></div>
+    <div id="transferBody"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Для работы библиотеки включите JavaScript в браузере.</noscript>
+</body>
+</html>

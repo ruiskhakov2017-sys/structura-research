@@ -1,0 +1,441 @@
+﻿aid,originalID,agency,country,urls,domains,pages,screens,findings,state,source,line,original
+W1-01,1,LeftClick AI,США/Канада,https://leftclick.ai/,1,18,12,1,Частично,00_EXCLUDED_47_AGENCIES.md,9,`https://leftclick.ai/` (США/Канада)
+W1-02,2,Axe Automation,США,https://www.axeautomation.co/,1,8,12,2,Частично,00_EXCLUDED_47_AGENCIES.md,10,`https://www.axeautomation.co/` (США)
+W1-03,3,XRay.Tech,США,https://www.xray.tech/,1,18,14,1,Частично,00_EXCLUDED_47_AGENCIES.md,11,`https://www.xray.tech/` (США)
+W1-04,4,LowCode Agency,США/ЛатАм,https://www.lowcode.agency/,1,26,13,1,Частично,00_EXCLUDED_47_AGENCIES.md,12,`https://www.lowcode.agency/` (США/ЛатАм)
+W1-05,5,Markovate,США/Канада/Индия,https://markovate.com/,1,45,24,0,Частично,00_EXCLUDED_47_AGENCIES.md,13,`https://markovate.com/` (США/Канада/Индия)
+W1-06,6,Goji Labs,США,https://gojilabs.com/,1,37,21,0,Частично,00_EXCLUDED_47_AGENCIES.md,14,`https://gojilabs.com/` (США)
+W1-07,7,LuMay AI,США/Великобритания,https://lumay.ai/,1,34,24,1,Частично,00_EXCLUDED_47_AGENCIES.md,15,`https://lumay.ai/` (США/Великобритания)
+W1-08,8,CloudMotiv,США,https://cloudmotiv.ai/,1,34,35,0,Частично,00_EXCLUDED_47_AGENCIES.md,16,`https://cloudmotiv.ai/` (США)
+W1-09,9,SuperDupr,США,https://superdupr.com/,1,29,22,1,Частично,00_EXCLUDED_47_AGENCIES.md,17,`https://superdupr.com/` (США)
+W1-10,10,Zyene,США,https://zyene.com/,1,17,26,0,Частично,00_EXCLUDED_47_AGENCIES.md,18,`https://zyene.com/` (США)
+W1-11,11,Autoesta,США,https://www.autoesta.com/,1,46,40,0,Частично,00_EXCLUDED_47_AGENCIES.md,19,`https://www.autoesta.com/` (США)
+W1-12,12,CustomAI Studio,США,https://customaistudio.io/,1,27,20,0,Частично,00_EXCLUDED_47_AGENCIES.md,20,`https://customaistudio.io/` (США)
+W1-13,13,RevPartners,США,https://revpartners.io/,1,22,16,0,Частично,00_EXCLUDED_47_AGENCIES.md,21,`https://revpartners.io/` (США)
+W1-14,14,The Kiln,США,https://www.thekiln.com/,1,8,10,0,Частично,00_EXCLUDED_47_AGENCIES.md,22,`https://www.thekiln.com/` (США)
+W1-15,15,Understory Agency,США,https://www.understoryagency.com/,1,11,21,0,Частично,00_EXCLUDED_47_AGENCIES.md,23,`https://www.understoryagency.com/` (США)
+W1-16,16,ColdIQ / Frontal,США/Европа,https://www.coldiq.com/,1,19,19,0,Частично,00_EXCLUDED_47_AGENCIES.md,24,`https://www.coldiq.com/` (США/Европа)
+W1-17,17,Makeitfuture,Румыния/ЕС/Британия,https://www.makeitfuture.com/,1,40,38,1,Частично,00_EXCLUDED_47_AGENCIES.md,29,`https://www.makeitfuture.com/` (Румыния/ЕС/Британия)
+W1-18,18,Margins,Европа/Великобритания,https://margins.agency/,1,28,31,0,Частично,00_EXCLUDED_47_AGENCIES.md,30,`https://margins.agency/` (Европа/Великобритания)
+W1-19,19,Brainpool AI,Великобритания,https://brainpool.ai/,1,0,0,0,Недоступно,00_EXCLUDED_47_AGENCIES.md,31,`https://brainpool.ai/` (Великобритания)
+W1-20,20,Goodspeed Studio,Великобритания,https://www.goodspeed.studio/,1,41,23,0,Частично,00_EXCLUDED_47_AGENCIES.md,32,`https://www.goodspeed.studio/` (Великобритания)
+W1-21,21,Ovidius AI,Нидерланды/ЕС/США,https://ovidius.ai/,1,39,32,1,Частично,00_EXCLUDED_47_AGENCIES.md,33,`https://ovidius.ai/` (Нидерланды/ЕС/США)
+W1-22,22,ennoia GmbH,Германия,https://ennoia.ai/,1,7,6,0,Частично,00_EXCLUDED_47_AGENCIES.md,34,`https://ennoia.ai/` (Германия)
+W1-23,23,Flowlyn,ЕС/Германия,https://flowlyn.com/,1,23,21,0,Частично,00_EXCLUDED_47_AGENCIES.md,35,`https://flowlyn.com/` (ЕС/Германия)
+W1-24,24,elasticbrains (n8n-agentur.de),Германия,https://www.elasticbrains.de/,1,44,27,2,Частично,00_EXCLUDED_47_AGENCIES.md,36,`https://www.elasticbrains.de/` (Германия)
+W1-25,25,Unlocking Tech,Португалия/Европа,https://www.unlockingtech.com/,1,33,30,0,Частично,00_EXCLUDED_47_AGENCIES.md,37,`https://www.unlockingtech.com/` (Португалия/Европа)
+W1-26,26,&act (andact.io),Германия/Австрия,https://andact.io/,1,23,18,0,Частично,00_EXCLUDED_47_AGENCIES.md,38,`https://andact.io/` (Германия/Австрия)
+W1-27,27,AI Heroes,Нидерланды,https://aiheroes.io/,1,25,22,0,Частично,00_EXCLUDED_47_AGENCIES.md,39,`https://aiheroes.io/` (Нидерланды)
+W1-28,28,Nebor,Нидерланды,https://www.nebor.ai/,1,22,18,0,Частично,00_EXCLUDED_47_AGENCIES.md,40,`https://www.nebor.ai/` (Нидерланды)
+W1-29,29,LeadGem,Нидерланды,https://leadgem.nl/,1,9,14,0,Частично,00_EXCLUDED_47_AGENCIES.md,41,`https://leadgem.nl/` (Нидерланды)
+W1-30,30,Addepto,Польша,https://addepto.com/,1,25,19,0,Частично,00_EXCLUDED_47_AGENCIES.md,42,`https://addepto.com/` (Польша)
+W1-31,31,PinscherCRM,"Россия, Нижний Новгород",https://pinschercrm.ru/,1,22,28,3,Частично,00_EXCLUDED_47_AGENCIES.md,47,"`https://pinschercrm.ru/` (Россия, Нижний Новгород)"
+W1-32,32,СОЛЬ,"Россия, СПб/Москва",https://saltpro.ru/,1,21,37,6,Частично,00_EXCLUDED_47_AGENCIES.md,48,"`https://saltpro.ru/` (Россия, СПб/Москва)"
+W1-33,33,Off Group,"Россия, СПб",https://off-group.com/,1,18,19,1,Частично,00_EXCLUDED_47_AGENCIES.md,49,"`https://off-group.com/` (Россия, СПб)"
+W1-34,34,Vitamin C,"Россия, МО",https://vitamine-c.ru/,1,18,25,1,Частично,00_EXCLUDED_47_AGENCIES.md,50,"`https://vitamine-c.ru/` (Россия, МО)"
+W1-35,35,Softwarecenter,"Россия, Москва",https://softwarecenter.ru/,1,29,17,0,Частично,00_EXCLUDED_47_AGENCIES.md,51,"`https://softwarecenter.ru/` (Россия, Москва)"
+W1-36,36,2UP / Ragia,"Россия, Ростов-на-Дону",https://2-up.ru/ https://ragia.ru/,2,13,24,2,Частично,00_EXCLUDED_47_AGENCIES.md,52,"`https://2-up.ru/` и `https://ragia.ru/` (Россия, Ростов-на-Дону)"
+W1-37,37,Adeptum,"Россия, Смоленск/Москва",https://adeptum.ru/,1,14,15,0,Частично,00_EXCLUDED_47_AGENCIES.md,53,"`https://adeptum.ru/` (Россия, Смоленск/Москва)"
+W1-38,38,Doubletapp,"Россия, Екатеринбург",https://doubletapp.ai/,1,17,17,0,Частично,00_EXCLUDED_47_AGENCIES.md,54,"`https://doubletapp.ai/` (Россия, Екатеринбург)"
+W1-39,39,Spectr,"Россия, Пермь/Москва",https://spectr.dev/,1,27,17,0,Частично,00_EXCLUDED_47_AGENCIES.md,55,"`https://spectr.dev/` (Россия, Пермь/Москва)"
+W1-40,40,R77 AI,"Россия, Москва",https://r77.ai/,1,25,30,2,Частично,00_EXCLUDED_47_AGENCIES.md,56,"`https://r77.ai/` (Россия, Москва)"
+W1-41,41,VibeLab,"Россия, СПб",https://vibelab.ru/,1,25,16,0,Частично,00_EXCLUDED_47_AGENCIES.md,57,"`https://vibelab.ru/` (Россия, СПб)"
+W1-42,42,BotCreators,"Россия, Москва",https://botcreators.ru/,1,1,5,2,Частично,00_EXCLUDED_47_AGENCIES.md,58,"`https://botcreators.ru/` (Россия, Москва)"
+W1-43,43,ChatLabs,"Россия, Москва/Смоленск",https://chatlabs.ru/,1,17,17,2,Частично,00_EXCLUDED_47_AGENCIES.md,59,"`https://chatlabs.ru/` (Россия, Москва/Смоленск)"
+W1-44,44,V-AI Labs,"Россия, Москва",https://v-ai-labs.ru/,1,10,14,1,Частично,00_EXCLUDED_47_AGENCIES.md,60,"`https://v-ai-labs.ru/` (Россия, Москва)"
+W1-45,45,i-ERP (РМС24),"Россия, Москва",https://i-erp.ru/,1,16,25,0,Частично,00_EXCLUDED_47_AGENCIES.md,61,"`https://i-erp.ru/` (Россия, Москва)"
+W1-46,46,ТУРБО (КОНСИСТ / ЛАНИТ),"Россия, Москва",https://turbosolution.ru/,1,11,12,0,Частично,00_EXCLUDED_47_AGENCIES.md,62,"`https://turbosolution.ru/` (Россия, Москва)"
+W1-47,47,Yashcher («Ящер»),"Казахстан, Алматы",https://yashcher.com/,1,13,16,2,Частично,00_EXCLUDED_47_AGENCIES.md,63,"`https://yashcher.com/` (Казахстан, Алматы)"
+W2-01-01,01,Ailean,Россия,https://ailean.ru/,1,10,14,3,Частично,01_russia\00_agencies_list.md,18,`https://ailean.ru/`<br>Россия
+W2-01-02,02,Dev-Bot («Дев-бот»),Россия,https://dev-bot.su/,1,43,40,6,Частично,01_russia\00_agencies_list.md,19,`https://dev-bot.su/`<br>Россия
+W2-01-03,03,AI Система (AI Sistema),Россия,https://aisistema.ru/,1,6,18,4,Частично,01_russia\00_agencies_list.md,20,`https://aisistema.ru/`<br>Казань / РФ
+W2-01-04,04,Noltis,Россия,https://noltis.ru/,1,22,24,4,Частично,01_russia\00_agencies_list.md,21,`https://noltis.ru/`<br>Россия
+W2-01-05,05,NeuralOps,Россия,https://neuralops.ru/,1,30,34,2,Частично,01_russia\00_agencies_list.md,22,`https://neuralops.ru/`<br>Москва
+W2-01-06,06,Нейро Альянс (Neyro Alliance),Россия,https://neyroalliance.ru/,1,5,11,0,Частично,01_russia\00_agencies_list.md,23,`https://neyroalliance.ru/`<br>Россия
+W2-01-07,07,Do Digital,Россия,https://dodigital.ru/,1,15,26,1,Частично,01_russia\00_agencies_list.md,24,`https://dodigital.ru/`<br>Россия
+W2-01-08,08,КОД9 (Code9),Россия,https://code9.studio/,1,11,15,0,Частично,01_russia\00_agencies_list.md,25,`https://code9.studio/`<br>Московская обл.
+W2-01-09,09,FirstDev Studio,Россия,https://firstdevstudio.com/,1,12,20,0,Частично,01_russia\00_agencies_list.md,26,`https://firstdevstudio.com/` (`firstdev.ru`)<br>Россия
+W2-01-10,10,AVAT («Студия Ават»),Россия,https://avat.studio/,1,36,35,1,Частично,01_russia\00_agencies_list.md,27,`https://avat.studio/`<br>Россия
+W2-01-11,11,WebSeed / AI Агентство,Россия,https://webseed.ru/ https://ai-agentstvo.ru/,2,43,62,1,Частично,01_russia\00_agencies_list.md,28,`https://webseed.ru/` и `https://ai-agentstvo.ru/`<br>Россия
+W2-01-12,12,Airassvet (студия В. Ломтева),Россия,https://airassvet.ru/,1,4,15,3,Частично,01_russia\00_agencies_list.md,29,`https://airassvet.ru/`<br>Россия
+W2-01-13,13,NWIRE («Энвайр Профешнл»),Россия,https://nwire.ru/,1,12,9,0,Частично,01_russia\00_agencies_list.md,30,`https://nwire.ru/`<br>Москва
+W2-01-14,14,3owls,Россия,https://3owls.ru/,1,30,20,0,Частично,01_russia\00_agencies_list.md,31,`https://3owls.ru/`<br>Россия
+W2-01-15,15,Insight AI,Россия,https://insightai.ru/,1,1,3,0,Частично,01_russia\00_agencies_list.md,39,`https://insightai.ru/`<br>Москва
+W2-01-16,16,Epsilon Metrics,Россия,https://epsilonmetrics.ru/,1,11,17,1,Частично,01_russia\00_agencies_list.md,40,`https://epsilonmetrics.ru/`<br>Москва (Сколково)
+W2-01-17,17,OSMI IT (OSMI AI),Россия,https://osmi-it.ru/,1,23,8,0,Частично,01_russia\00_agencies_list.md,41,`https://osmi-it.ru/` (`osmi-ai.ru`)<br>Россия
+W2-01-18,18,Lia AI («Лия»),Россия,https://lia.chat/,1,19,27,1,Частично,01_russia\00_agencies_list.md,42,`https://lia.chat/` (`lialive.ai`)<br>Москва (Сколково)
+W2-01-19,19,AIDA Tech,Россия,https://aidatech.pro/,1,11,10,0,Частично,01_russia\00_agencies_list.md,43,`https://aidatech.pro/`<br>Россия
+W2-01-20,20,Salyev IT Group,Россия,https://salyev-group.ru/,1,23,31,1,Частично,01_russia\00_agencies_list.md,44,`https://salyev-group.ru/`<br>Россия
+W2-01-21,21,Secret Agents,Россия,https://secret-agents.ru/,1,18,20,1,Частично,01_russia\00_agencies_list.md,52,`https://secret-agents.ru/`<br>СПб / Москва
+W2-01-22,22,KT.Team,Россия,https://kt-team.ru/,1,47,43,1,Частично,01_russia\00_agencies_list.md,53,`https://kt-team.ru/`<br>Россия
+W2-01-23,23,KTS,Россия,https://kts.tech/,1,20,22,0,Частично,01_russia\00_agencies_list.md,54,`https://kts.tech/`<br>Москва
+W2-01-24,24,Атвинта (Atwinta),Россия,https://atwinta.ru/,1,25,13,0,Частично,01_russia\00_agencies_list.md,55,`https://atwinta.ru/`<br>Кемерово / Москва
+W2-01-25,25,Аспирити (Aspirity),Россия,https://aspirity.ru/,1,28,24,0,Частично,01_russia\00_agencies_list.md,56,`https://aspirity.ru/`<br>Красноярск / Москва
+W2-01-26,26,EORA,Россия,https://eora.ru/,1,9,14,1,Частично,01_russia\00_agencies_list.md,57,`https://eora.ru/`<br>Москва / Иннополис
+W2-01-27,27,Cleverbots,Россия,https://cleverbots.ru/,1,30,24,0,Частично,01_russia\00_agencies_list.md,58,`https://cleverbots.ru/`<br>Москва
+W2-01-28,28,VVERH.DIGITAL,Россия,https://vverh.digital/,1,15,21,0,Частично,01_russia\00_agencies_list.md,59,`https://vverh.digital/`<br>Екатеринбург
+W2-01-29,29,Oxem,Россия,https://oxem.ru/,1,10,7,0,Частично,01_russia\00_agencies_list.md,60,`https://oxem.ru/`<br>Москва
+W2-01-30,30,Unistory,Россия,https://unistory.app/,1,16,19,0,Частично,01_russia\00_agencies_list.md,61,`https://unistory.app/`<br>СПб / Нижний Новгород
+W2-02-01,01,AiSol,Казахстан,https://aisol.kz/,1,31,37,6,Частично,02_kazakhstan\00_agencies_list.md,18,`https://aisol.kz/`<br>Астана
+W2-02-02,02,Azamat.ai,Казахстан,https://azamat.ai/,1,19,25,6,Частично,02_kazakhstan\00_agencies_list.md,19,`https://azamat.ai/`<br>Алматы
+W2-02-03,03,ИИ.KZ,Казахстан,https://ии.kz/,1,14,22,1,Частично,02_kazakhstan\00_agencies_list.md,20,`https://ии.kz/` (`xn--h1aa.kz`)<br>Казахстан
+W2-02-04,04,Buzinov.tech,Казахстан,https://buzinov.tech/,1,18,30,0,Частично,02_kazakhstan\00_agencies_list.md,21,`https://buzinov.tech/` (`buzinov.kz`)<br>Казахстан
+W2-02-05,05,SAV AI,Казахстан,https://savai.kz/,1,5,9,1,Частично,02_kazakhstan\00_agencies_list.md,22,`https://savai.kz/`<br>Казахстан / РФ
+W2-02-06,06,Koktem-AI,Казахстан,https://koktem-ai.kz/,1,14,13,0,Частично,02_kazakhstan\00_agencies_list.md,23,`https://koktem-ai.kz/`<br>Алматы
+W2-02-07,07,Technokod,Казахстан,https://technokod.kz/,1,26,24,1,Частично,02_kazakhstan\00_agencies_list.md,24,`https://technokod.kz/`<br>Астана / Алматы
+W2-02-08,08,NeuroX AI,Казахстан,https://neurox.asia/,1,1,4,0,Частично,02_kazakhstan\00_agencies_list.md,25,`https://neurox.asia/` (`neuroxai.com`)<br>Казахстан
+W2-02-09,09,ININ (Intellect Innovations),Казахстан,https://inin.kz/,1,12,13,0,Частично,02_kazakhstan\00_agencies_list.md,26,`https://inin.kz/`<br>Алматы
+W2-02-10,10,Aspan Digital,Казахстан,https://aspandigital.kz/,1,13,13,0,Частично,02_kazakhstan\00_agencies_list.md,34,`https://aspandigital.kz/`<br>Казахстан
+W2-02-11,11,Aspex (Aspex AI),Казахстан,https://aspex.kz/,1,17,21,1,Частично,02_kazakhstan\00_agencies_list.md,35,`https://aspex.kz/` (`aspex.cloud`)<br>Алматы / Астана
+W2-02-12,12,OpenSky (OSN.KZ),Казахстан,https://osn.kz/,1,23,26,0,Частично,02_kazakhstan\00_agencies_list.md,36,`https://osn.kz/`<br>Астана
+W2-02-13,13,Serp.kz,Казахстан,https://serp.kz/,1,1,6,0,Частично,02_kazakhstan\00_agencies_list.md,37,`https://serp.kz/`<br>Алматы
+W2-02-14,14,Appify KZ,Казахстан,https://appify.kz/,1,10,14,2,Частично,02_kazakhstan\00_agencies_list.md,38,`https://appify.kz/`<br>Алматы
+W2-02-15,15,PLAVNO,Казахстан,https://plavno.io/,1,5,9,0,Частично,02_kazakhstan\00_agencies_list.md,39,`https://plavno.io/`<br>Астана (`Astana Hub`)
+W2-03-01,01,JS Global,Беларусь,https://jsglobal.by/,1,30,30,5,Частично,03_belarus\00_agencies_list.md,18,`https://jsglobal.by/`<br>Минск
+W2-03-02,02,Martin LAB,Беларусь,https://martinlab.by/,1,14,18,0,Частично,03_belarus\00_agencies_list.md,19,`https://martinlab.by/`<br>Минск
+W2-03-03,03,Проект Андрея Цыгана (atsyhan.by),Беларусь,https://atsyhan.by/,1,4,11,2,Частично,03_belarus\00_agencies_list.md,20,`https://atsyhan.by/`<br>Минск
+W2-03-04,04,AI 24 (ООО «АИ 24»),Беларусь,https://ai24.by/,1,5,7,1,Частично,03_belarus\00_agencies_list.md,21,`https://ai24.by/`<br>Минск
+W2-03-05,05,KUKI Agency,Беларусь,https://kuki.agency/,1,22,9,0,Частично,03_belarus\00_agencies_list.md,22,`https://kuki.agency/` (`kukiagency.com`)<br>Минск (ПВТ)
+W2-03-06,06,Glanit,Беларусь,https://glanit.by/,1,25,32,2,Частично,03_belarus\00_agencies_list.md,23,`https://glanit.by/` (`glanit.com`)<br>Беларусь
+W2-03-07,07,Berezovski.by,Беларусь,https://berezovski.by/,1,16,12,1,Частично,03_belarus\00_agencies_list.md,24,`https://berezovski.by/`<br>Минск
+W2-03-08,08,PRAS,Беларусь,https://pras.by/,1,26,11,1,Частично,03_belarus\00_agencies_list.md,32,`https://pras.by/`<br>Минск (ПВТ)
+W2-03-09,09,Веб ВИКИ (Webviki),Беларусь,https://webviki.by/,1,22,11,0,Частично,03_belarus\00_agencies_list.md,33,`https://webviki.by/`<br>Минск (ПВТ)
+W2-03-10,10,Akveo,Беларусь,https://www.akveo.com/,1,32,29,0,Частично,03_belarus\00_agencies_list.md,34,`https://www.akveo.com/`<br>Беларусь / ЕС (~100–150 чел.)
+W2-03-11,11,XB Software,Беларусь,https://xbsoftware.com/,1,34,27,1,Частично,03_belarus\00_agencies_list.md,35,`https://xbsoftware.com/`<br>Минск (ПВТ) / ЕС
+W2-03-12,12,Belitsoft,Беларусь,https://belitsoft.com/,1,0,0,0,Недоступно,03_belarus\00_agencies_list.md,36,`https://belitsoft.com/`<br>Минск (ПВТ) / ЕС
+W2-04-01,01,2V Automation,США,https://www.2vautomation.ai/,1,26,26,4,Частично,04_usa\00_agencies_list.md,18,`https://www.2vautomation.ai/`<br>США
+W2-04-02,02,Streamline Agency,США,https://streamlineagency.ai/,1,15,15,0,Частично,04_usa\00_agencies_list.md,19,"`https://streamlineagency.ai/`<br>Майами, Флорида"
+W2-04-03,03,Forgent Systems,США,https://www.forgentsystems.com/,1,20,18,2,Частично,04_usa\00_agencies_list.md,20,`https://www.forgentsystems.com/`<br>США
+W2-04-04,04,Workiflow,США,https://www.workiflow.com/,1,34,21,1,Частично,04_usa\00_agencies_list.md,21,`https://www.workiflow.com/`<br>США
+W2-04-05,05,Connex Digital,США,https://connex.digital/,1,19,0,0,Частично,04_usa\00_agencies_list.md,22,`https://connex.digital/`<br>Мичиган (`6 чел.`)
+W2-04-06,06,Flow Digital,США,https://flow.digital/,1,22,21,1,Частично,04_usa\00_agencies_list.md,23,"`https://flow.digital/` (`flowdigitalagency.co`)<br>Атланта, Джорджия"
+W2-04-07,07,Ace Workflow,США,https://aceworkflow.io/,1,28,30,0,Частично,04_usa\00_agencies_list.md,24,`https://aceworkflow.io/`<br>США
+W2-04-08,08,Optimize IS,США,https://optimizeis.com/,1,19,17,1,Частично,04_usa\00_agencies_list.md,25,"`https://optimizeis.com/`<br>Сан-Франциско, Калифорния"
+W2-04-09,09,Paramint,США,https://paramint.ai/,1,15,13,0,Частично,04_usa\00_agencies_list.md,26,`https://paramint.ai/`<br>США
+W2-04-10,10,Stradia Partners,США,https://stradiapartners.com/,1,1,4,0,Частично,04_usa\00_agencies_list.md,27,`https://stradiapartners.com/`<br>США
+W2-04-11,11,Buildberg,США,https://buildberg.co/,1,6,12,0,Частично,04_usa\00_agencies_list.md,28,"`https://buildberg.co/`<br>Вирджиния-Бич, Вирджиния"
+W2-04-12,12,BrainBox Automations,США,https://www.brainboxautomations.com/,1,25,13,0,Частично,04_usa\00_agencies_list.md,29,`https://www.brainboxautomations.com/`<br>США
+W2-04-13,13,Esipick,США,https://esipick.tech/,1,38,27,2,Частично,04_usa\00_agencies_list.md,30,"`https://esipick.tech/`<br>Норт-Кантон, Огайо"
+W2-04-14,14,Agent Architects,США,https://agentarchitects.io/,1,9,14,0,Частично,04_usa\00_agencies_list.md,31,`https://agentarchitects.io/`<br>Джорджия
+W2-04-15,15,AutoDrive Systems,США,https://autodrivesystems.com/,1,3,6,0,Частично,04_usa\00_agencies_list.md,39,`https://autodrivesystems.com/`<br>Южная Каролина
+W2-04-16,16,SwiftBiz,США,https://www.swiftbiz.ai/,1,29,32,0,Частично,04_usa\00_agencies_list.md,40,`https://www.swiftbiz.ai/`<br>США
+W2-04-17,17,Amplence,США,https://amplence.com/,1,20,28,0,Частично,04_usa\00_agencies_list.md,41,"`https://amplence.com/`<br>Шеридан, Вайоминг"
+W2-04-18,18,Metacto,США,https://metacto.com/,1,54,39,1,Частично,04_usa\00_agencies_list.md,42,"`https://metacto.com/`<br>Орандж-Каунти, Калифорния"
+W2-04-19,19,EdgeFirm,США,https://www.edgefirm.io/,1,44,46,0,Частично,04_usa\00_agencies_list.md,43,`https://www.edgefirm.io/`<br>США
+W2-04-20,20,RTS Labs,США,https://rtslabs.com/,1,27,23,1,Частично,04_usa\00_agencies_list.md,44,"`https://rtslabs.com/`<br>Ричмонд, Вирджиния"
+W2-04-21,21,Authority AI,США,https://authorityai.ai/,1,4,7,0,Частично,04_usa\00_agencies_list.md,45,"`https://authorityai.ai/`<br>Форт-Лодердейл, Флорида"
+W2-04-22,22,Uniamos,США,https://uniamos.com/,1,14,10,0,Частично,04_usa\00_agencies_list.md,46,"`https://uniamos.com/`<br>Остин, Техас"
+W2-04-23,23,Clear Pilot Consulting,США,https://clearpilotconsulting.com/,1,12,22,1,Частично,04_usa\00_agencies_list.md,47,"`https://clearpilotconsulting.com/`<br>Сан-Маркос, Калифорния"
+W2-04-24,24,NineTwoThree AI Studio,США,https://ninetwothree.co/,1,24,18,0,Частично,04_usa\00_agencies_list.md,55,`https://ninetwothree.co/`<br>Массачусетс
+W2-04-25,25,FullFunnel,США,https://fullfunnel.co/,1,16,13,0,Частично,04_usa\00_agencies_list.md,56,"`https://fullfunnel.co/` (`fullfunnel.io`)<br>Бостон, Массачусетс"
+W2-04-26,26,RevOps HQ,США,https://revopshq.com/,1,42,35,0,Частично,04_usa\00_agencies_list.md,57,"`https://revopshq.com/`<br>Бостон, Массачусетс"
+W2-04-27,27,Go Nimbly,США,https://gonimbly.com/,1,5,9,0,Частично,04_usa\00_agencies_list.md,58,"`https://gonimbly.com/`<br>Сан-Франциско, Калифорния"
+W2-04-28,28,SoftSnow,США,https://softsnow.ai/,1,17,9,0,Частично,04_usa\00_agencies_list.md,59,`https://softsnow.ai/`<br>США
+W2-04-29,29,OperatorZero,США,https://operatorzero.ai/,1,24,19,1,Частично,04_usa\00_agencies_list.md,60,"`https://operatorzero.ai/`<br>Атланта, Джорджия"
+W2-04-30,30,HatchWorks AI,США,https://hatchworks.com/,1,24,22,0,Частично,04_usa\00_agencies_list.md,61,"`https://hatchworks.com/`<br>Атланта, Джорджия"
+W2-05-01,01,Flowio,Великобритания,https://www.flowio.co.uk/,1,2,0,2,Частично,05_uk\00_agencies_list.md,18,"`https://www.flowio.co.uk/`<br>Глазго и Эдинбург, Шотландия"
+W2-05-02,02,Solvaa,Великобритания,https://www.solvaa.co.uk/,1,12,13,0,Частично,05_uk\00_agencies_list.md,19,"`https://www.solvaa.co.uk/`<br>Уэст-Суссекс, Англия"
+W2-05-03,03,Flowmondo,Великобритания,https://www.flowmondo.com/,1,0,0,0,Недоступно,05_uk\00_agencies_list.md,20,`https://www.flowmondo.com/`<br>Великобритания
+W2-05-04,04,AImpress,Великобритания,https://ai-impress.com/,1,11,13,0,Частично,05_uk\00_agencies_list.md,21,`https://ai-impress.com/`<br>Лондон
+W2-05-05,05,Aristral,Великобритания,https://aristral.com/,1,18,15,0,Частично,05_uk\00_agencies_list.md,22,"`https://aristral.com/`<br>Бристоль, Англия"
+W2-05-06,06,Ampliflow,Великобритания,https://ampliflow.ai/,1,34,35,1,Частично,05_uk\00_agencies_list.md,23,`https://ampliflow.ai/`<br>Солихалл (Бирмингем)
+W2-05-07,07,FlowGenix Automations,Великобритания,https://flowgenixautomations.com/,1,20,20,1,Частично,05_uk\00_agencies_list.md,24,`https://flowgenixautomations.com/`<br>Эдинбург / Хэмпшир
+W2-05-08,08,Luhhu,Великобритания,https://luhhu.com/,1,3,5,0,Частично,05_uk\00_agencies_list.md,25,`https://luhhu.com/`<br>Великобритания (`соло-бутик`)
+W2-05-09,09,The AI Consultancy,Великобритания,https://theaiconsultancy.ai/,1,28,34,0,Частично,05_uk\00_agencies_list.md,26,`https://theaiconsultancy.ai/`<br>Лондон
+W2-05-10,10,Automaly,Великобритания,https://automaly.io/,1,13,26,0,Частично,05_uk\00_agencies_list.md,27,`https://automaly.io/` (`automaly.com`)<br>Лондон / междунар.
+W2-05-11,11,CodeLeap,Великобритания,https://codeleap.co.uk/,1,32,34,0,Частично,05_uk\00_agencies_list.md,35,`https://codeleap.co.uk/`<br>Лондон (`CodeLeap Ltd`)
+W2-05-12,12,Ronins,Великобритания,https://www.ronins.co.uk/,1,21,18,0,Частично,05_uk\00_agencies_list.md,36,"`https://www.ronins.co.uk/`<br>Лондон и Гилфорд, Суррей"
+W2-05-13,13,Steer73,Великобритания,https://steer73.com/,1,20,10,0,Частично,05_uk\00_agencies_list.md,37,`https://steer73.com/`<br>Лондон
+W2-05-14,14,&above,Великобритания,https://andabove.com/,1,14,12,0,Частично,05_uk\00_agencies_list.md,38,`https://andabove.com/`<br>Лондон (Боро)
+W2-05-15,15,Digital Souls Studios,Великобритания,https://thedigitalsouls.com/,1,9,10,0,Частично,05_uk\00_agencies_list.md,39,`https://thedigitalsouls.com/`<br>Лондон (`Digital Souls Studios LTD`)
+W2-05-16,16,Deeper Insights,Великобритания,https://deeperinsights.com/,1,13,28,0,Частично,05_uk\00_agencies_list.md,40,`https://deeperinsights.com/`<br>Лондон
+W2-05-17,17,Fuzzy Labs,Великобритания,https://fuzzylabs.ai/,1,18,13,0,Частично,05_uk\00_agencies_list.md,41,`https://fuzzylabs.ai/`<br>Манчестер
+W2-05-18,18,Magora (Thinking Fish Ltd),Великобритания,https://magora-systems.com/,1,41,43,1,Частично,05_uk\00_agencies_list.md,42,`https://magora-systems.com/`<br>Лондон (Шордич)
+W2-05-19,19,Advanced Client,Великобритания,https://advancedclient.io/,1,13,16,0,Частично,05_uk\00_agencies_list.md,43,`https://advancedclient.io/`<br>Лондон (`Advanced Client Ltd`)
+W2-05-20,20,Six & Flow,Великобритания,https://www.sixandflow.com/,1,24,24,0,Частично,05_uk\00_agencies_list.md,44,`https://www.sixandflow.com/`<br>Манчестер и Лондон
+W2-05-21,21,Digital Litmus,Великобритания,https://www.digitallitmus.com/,1,18,17,1,Частично,05_uk\00_agencies_list.md,45,`https://www.digitallitmus.com/`<br>Лондон
+W2-06-01,01,Symplytics,Канада,https://symplytics.com/,1,20,18,1,Частично,06_canada\00_agencies_list.md,18,"`https://symplytics.com/`<br>Торонто, Онтарио"
+W2-06-02,02,The Automators,Канада,https://theautomators.ai/,1,31,30,5,Частично,06_canada\00_agencies_list.md,19,"`https://theautomators.ai/`<br>Калгари, Альберта"
+W2-06-03,03,MAKEITFLOW,Канада,https://makeitflow.ca/,1,6,8,0,Частично,06_canada\00_agencies_list.md,20,"`https://makeitflow.ca/`<br>Монреаль, Квебек"
+W2-06-04,04,The Penguin Group,Канада,https://thepenguin.group/,1,22,19,0,Частично,06_canada\00_agencies_list.md,21,`https://thepenguin.group/`<br>Канада
+W2-06-05,05,Sodelia,Канада,https://sodelia.ca/,1,32,31,0,Частично,06_canada\00_agencies_list.md,22,"`https://sodelia.ca/`<br>Торонто, Онтарио"
+W2-06-06,06,The Automation Company,Канада,https://theautomation.ca/,1,18,20,1,Частично,06_canada\00_agencies_list.md,23,`https://theautomation.ca/`<br>Канада
+W2-06-07,07,HypeStudio,Канада,https://hypestudio.org/,1,18,27,0,Частично,06_canada\00_agencies_list.md,24,"`https://hypestudio.org/`<br>Торонто, Онтарио"
+W2-06-08,08,Salient AI,Канада,https://salientai.ca/,1,26,30,0,Частично,06_canada\00_agencies_list.md,25,"`https://salientai.ca/`<br>Оттава, Онтарио"
+W2-06-09,09,NOVAIO,Канада,https://novaio.ca/,1,14,13,0,Частично,06_canada\00_agencies_list.md,26,"`https://novaio.ca/`<br>Миссиссога (Торонто), Онтарио"
+W2-06-10,10,Mihron AI,Канада,https://mihronai.ca/,1,18,34,0,Частично,06_canada\00_agencies_list.md,27,"`https://mihronai.ca/`<br>Торонто, Онтарио"
+W2-06-11,11,Applure,Канада,https://applure.ca/,1,11,9,0,Частично,06_canada\00_agencies_list.md,35,"`https://applure.ca/`<br>Брантфорд, Онтарио"
+W2-06-12,12,PacificAI Systems,Канада,https://pacificai.systems/,1,22,37,0,Частично,06_canada\00_agencies_list.md,36,"`https://pacificai.systems/`<br>Ванкувер, Брит. Колумбия"
+W2-06-13,13,Compass AI Group,Канада,https://compassaigroup.com/,1,18,36,5,Частично,06_canada\00_agencies_list.md,37,"`https://compassaigroup.com/`<br>Торонто, Онтарио"
+W2-06-14,14,Vanwebdev LTD,Канада,https://vanwebdev.ca/,1,24,17,0,Частично,06_canada\00_agencies_list.md,38,"`https://vanwebdev.ca/`<br>Ванкувер, Брит. Колумбия"
+W2-06-15,15,ITwill Solutions,Канада,https://itwill.ca/,1,17,18,0,Частично,06_canada\00_agencies_list.md,39,"`https://itwill.ca/`<br>Саскатун, Саскачеван"
+W2-06-16,16,IISTEC Inc.,Канада,https://iistec.ca/,1,27,33,0,Частично,06_canada\00_agencies_list.md,40,`https://iistec.ca/`<br>Канада
+W2-06-17,17,EZAT Technology,Канада,https://ezat.io/,1,16,15,0,Частично,06_canada\00_agencies_list.md,41,`https://ezat.io/` (`ezat.ca`)<br>Канада
+W2-06-18,18,Proxen,Канада,https://proxen.ca/,1,21,14,0,Частично,06_canada\00_agencies_list.md,42,"`https://proxen.ca/`<br>Гамильтон / Торонто, Онтарио"
+W2-06-19,19,DigiBenders,Канада,https://digibenders.com/,1,20,15,0,Частично,06_canada\00_agencies_list.md,43,"`https://digibenders.com/`<br>Сент-Джон, Нью-Брансуик"
+W2-07-01,01,Flowtivity,Австралия,https://flowtivity.ai/,1,13,21,1,Частично,07_australia\00_agencies_list.md,17,"`https://flowtivity.ai/`<br>Голд-Кост, Квинсленд"
+W2-07-02,02,Fruition,Австралия,https://fruitionservices.io/,1,9,23,1,Частично,07_australia\00_agencies_list.md,18,"`https://fruitionservices.io/`<br>Сидней, Новый Юж. Уэльс"
+W2-07-03,03,Osher Digital,Австралия,https://osher.com.au/,1,42,38,3,Частично,07_australia\00_agencies_list.md,19,"`https://osher.com.au/`<br>Брисбен, Квинсленд"
+W2-07-04,04,NexFlow,Австралия,https://nex-flow.io/,1,23,16,0,Частично,07_australia\00_agencies_list.md,20,`https://nex-flow.io/`<br>Сидней
+W2-07-05,05,Agility HQ,Австралия,https://agilityhq.au/,1,13,14,0,Частично,07_australia\00_agencies_list.md,21,`https://agilityhq.au/`<br>Сидней
+W2-07-06,06,FUZN,Австралия,https://fuzn.com.au/,1,30,25,0,Частично,07_australia\00_agencies_list.md,22,`https://fuzn.com.au/`<br>Сидней (Александрия)
+W2-07-07,07,AI Lab Australia,Австралия,https://www.ailabaustralia.com/,1,32,19,1,Частично,07_australia\00_agencies_list.md,23,`https://www.ailabaustralia.com/`<br>Сидней (`Pty Ltd`)
+W2-07-08,08,AI Automation Agency (AIAA),Австралия,https://aiautomationagency.com.au/,1,1,5,1,Частично,07_australia\00_agencies_list.md,24,`https://aiautomationagency.com.au/`<br>Сидней / вся Австралия
+W2-07-09,09,Digitalon AI,Австралия,https://digitalon.ai/,1,13,9,0,Частично,07_australia\00_agencies_list.md,25,"`https://digitalon.ai/` (`digitalon.com.au`)<br>Саншайн-Кост, Квинсленд"
+W2-07-10,10,Get In The Cloud,Австралия,https://getinthecloud.com.au/,1,19,20,1,Частично,07_australia\00_agencies_list.md,33,`https://getinthecloud.com.au/`<br>Брисбен
+W2-07-11,11,Yes AI (YesAI Automation),Австралия,https://yesai.au/,1,35,40,0,Частично,07_australia\00_agencies_list.md,34,`https://yesai.au/` (`yesaiautomation.com`)<br>Мельбурн и Сидней
+W2-07-12,12,Aivy Automations,Австралия,https://aivy.com.au/,1,29,45,0,Частично,07_australia\00_agencies_list.md,35,`https://aivy.com.au/`<br>Мельбурн (Кенсингтон)
+W2-07-13,13,Lightning Ventures,Австралия,https://www.lightningventures.com.au/,1,29,30,0,Частично,07_australia\00_agencies_list.md,36,`https://www.lightningventures.com.au/`<br>Мельбурн и Сидней
+W2-07-14,14,AI4Tradies,Австралия,https://ai4tradies.au/,1,0,0,0,Недоступно,07_australia\00_agencies_list.md,37,`https://ai4tradies.au/`<br>Австралия
+W2-07-15,15,Advancer (The AI Agency),Австралия,https://www.advancer.com.au/,1,15,18,0,Частично,07_australia\00_agencies_list.md,38,`https://www.advancer.com.au/`<br>Брисбен
+W2-07-16,16,Team 400,Австралия,https://team400.ai/,1,22,23,0,Частично,07_australia\00_agencies_list.md,39,"`https://team400.ai/`<br>Брисбен, Сидней, Мельбурн"
+W2-07-17,17,BamLabs,Австралия,https://www.bamlabs.ai/,1,5,6,0,Частично,07_australia\00_agencies_list.md,40,`https://www.bamlabs.ai/`<br>Сидней (Сарри-Хиллс)
+W2-07-18,18,Neighbourhood,Австралия,https://www.nbh.co/,1,10,0,0,Частично,07_australia\00_agencies_list.md,41,`https://www.nbh.co/`<br>Австралия
+W2-07-19,19,Quantana,Австралия,https://quantana.com.au/,1,30,28,0,Частично,07_australia\00_agencies_list.md,42,`https://quantana.com.au/`<br>Австралия
+W2-08-01,01,Prozessgesteuert,Германия,https://prozessgesteuert.de/,1,15,12,1,Частично,08_germany\00_agencies_list.md,18,`https://prozessgesteuert.de/`<br>Зигбург (Кёльн)
+W2-08-02,02,Context Studios,Германия,https://contextstudios.ai/,1,33,20,0,Частично,08_germany\00_agencies_list.md,19,`https://contextstudios.ai/`<br>Берлин
+W2-08-03,03,NordFlux,Германия,https://nordflux.de/,1,30,24,1,Частично,08_germany\00_agencies_list.md,20,`https://nordflux.de/`<br>Висмар
+W2-08-04,04,Xmethod,Германия,https://xmethod.de/,1,28,13,0,Частично,08_germany\00_agencies_list.md,21,`https://xmethod.de/`<br>Берлин
+W2-08-05,05,8awake GmbH,Германия,https://www.8awake.com/,1,0,0,0,Недоступно,08_germany\00_agencies_list.md,22,`https://www.8awake.com/`<br>Мюнхен
+W2-08-06,06,TK-Agency.dev,Германия,https://tk-agency.dev/,1,12,11,1,Частично,08_germany\00_agencies_list.md,23,`https://tk-agency.dev/`<br>Мюнхен
+W2-08-07,07,KI Agentur (Sequator),Германия,https://ki-agentur.com/,1,6,11,0,Частично,08_germany\00_agencies_list.md,24,`https://ki-agentur.com/`<br>Хайнсберг (NRW)
+W2-08-08,08,9x (nx UG),Германия,https://go9x.com/,1,16,14,0,Частично,08_germany\00_agencies_list.md,25,`https://go9x.com/`<br>Берлин
+W2-08-09,09,Sailrs GmbH,Германия,https://sailrs.io/,1,28,19,0,Частично,08_germany\00_agencies_list.md,33,`https://sailrs.io/`<br>Штутгарт
+W2-08-10,10,DigiRift GmbH,Германия,https://digirift.com/,1,16,17,0,Частично,08_germany\00_agencies_list.md,34,`https://digirift.com/`<br>Гамбург
+W2-08-11,11,BLAID GmbH,Германия,https://www.blaid.eu/,1,10,9,0,Частично,08_germany\00_agencies_list.md,35,`https://www.blaid.eu/`<br>Лейпциг
+W2-08-12,12,hAiner GmbH,Германия,https://hainer.io/,1,5,8,0,Частично,08_germany\00_agencies_list.md,36,`https://hainer.io/`<br>Лейпциг
+W2-08-13,13,InnoGE GmbH,Германия,https://innoge.de/,1,14,17,0,Частично,08_germany\00_agencies_list.md,37,`https://innoge.de/`<br>Фульда
+W2-08-14,14,dida,Германия,https://dida.do/,1,24,21,0,Частично,08_germany\00_agencies_list.md,38,`https://dida.do/`<br>Берлин
+W2-08-15,15,KI-Helden,Германия,https://www.ki-helden.net/,1,27,38,0,Частично,08_germany\00_agencies_list.md,39,`https://www.ki-helden.net/`<br>Оснабрюк
+W2-08-16,16,Future AI Solutions,Германия,https://futureaisolutions.de/,1,2,0,1,Частично,08_germany\00_agencies_list.md,40,`https://futureaisolutions.de/`<br>Дюссельдорф
+W2-08-17,17,Voisento,Германия,https://voisento.de/,1,11,11,0,Частично,08_germany\00_agencies_list.md,41,`https://voisento.de/`<br>Бёблинген (Штутгарт)
+W2-08-18,18,Mandanten.KI,Германия,https://mandanten.ki/,1,9,15,0,Частично,08_germany\00_agencies_list.md,42,`https://mandanten.ki/`<br>Германия
+W2-08-19,19,simon&co,Германия,https://simonand.co/,1,10,8,0,Частично,08_germany\00_agencies_list.md,50,`https://simonand.co/`<br>Мюнхен
+W2-08-20,20,AutomateDemand,Германия,https://www.automatedemand.com/,1,10,10,0,Частично,08_germany\00_agencies_list.md,51,`https://www.automatedemand.com/`<br>Дюссельдорф
+W2-09-01,01,ALPENIQ,Швейцария,https://alpeniq.ch/,1,26,29,0,Частично,09_switzerland\00_agencies_list.md,17,`https://alpeniq.ch/`<br>Бюлах (Цюрих)
+W2-09-02,02,vant.ch,Швейцария,https://vant.ch/,1,10,9,1,Частично,09_switzerland\00_agencies_list.md,18,`https://vant.ch/`<br>Женева
+W2-09-03,03,Weissmann AI,Швейцария,https://weissmann.ai/,1,36,27,1,Частично,09_switzerland\00_agencies_list.md,19,`https://weissmann.ai/`<br>Цюрих
+W2-09-04,04,INFLECT,Швейцария,https://inflect.ch/,1,22,17,0,Частично,09_switzerland\00_agencies_list.md,20,`https://inflect.ch/`<br>Арау / Большой Цюрих
+W2-09-05,05,NexaLab,Швейцария,https://nexa-lab.ch/,1,18,15,0,Частично,09_switzerland\00_agencies_list.md,21,`https://nexa-lab.ch/`<br>Женева
+W2-09-06,06,Finalyn,Швейцария,https://finalyn.ch/,1,6,9,0,Частично,09_switzerland\00_agencies_list.md,22,`https://finalyn.ch/`<br>Роль (кантон Во)
+W2-09-07,07,Olai Interactive,Швейцария,https://olai.com/,1,19,17,0,Частично,09_switzerland\00_agencies_list.md,23,`https://olai.com/`<br>Золотурн / Базель / Цюрих
+W2-09-08,08,VIDARO,Швейцария,https://vidaro.ch/,1,7,7,0,Частично,09_switzerland\00_agencies_list.md,24,`https://vidaro.ch/`<br>Гебенсторф (Аргау)
+W2-09-09,09,Evoya AI (Avaia),Швейцария,https://evoya.ai/,1,42,48,0,Частично,09_switzerland\00_agencies_list.md,32,`https://evoya.ai/`<br>Устер (Цюрих)
+W2-09-10,10,AlpineAI,Швейцария,https://alpineai.ch/,1,10,8,0,Частично,09_switzerland\00_agencies_list.md,33,`https://alpineai.ch/`<br>Давос и Цюрих
+W2-09-11,11,Swiss Digital Science,Швейцария,https://www.swissdigitalscience.ch/,1,8,12,0,Частично,09_switzerland\00_agencies_list.md,34,`https://www.swissdigitalscience.ch/`<br>Риш-Роткройц (Цуг)
+W2-09-12,12,AETHER Digital,Швейцария,https://aetherdigital.ch/,1,22,13,0,Частично,09_switzerland\00_agencies_list.md,35,`https://aetherdigital.ch/`<br>Винтертур (Цюрих)
+W2-09-13,13,smartive AG,Швейцария,https://smartive.ch/,1,25,15,0,Частично,09_switzerland\00_agencies_list.md,36,`https://smartive.ch/`<br>Цюрих / Санкт-Галлен / Кур
+W2-09-14,14,Realization Zone,Швейцария,https://realization.zone/,1,17,26,0,Частично,09_switzerland\00_agencies_list.md,37,`https://realization.zone/`<br>Кур (Граубюнден)
+W2-09-15,15,NORDFABRIK AG,Швейцария,https://nordfabrik.ch/,1,17,14,0,Частично,09_switzerland\00_agencies_list.md,38,`https://nordfabrik.ch/`<br>Берн
+W2-10-01,01,modernagents,Австрия,https://modernagents.ai/,1,25,20,4,Частично,10_austria\00_agencies_list.md,19,`https://modernagents.ai/`<br>Обервальтерсдорф (Вена)
+W2-10-02,02,Provem AI,Австрия,https://provem.ai/,1,20,14,1,Частично,10_austria\00_agencies_list.md,20,`https://provem.ai/`<br>Вена
+W2-10-03,03,automatisierung.at,Австрия,https://automatisierung.at/,1,19,20,2,Частично,10_austria\00_agencies_list.md,21,`https://automatisierung.at/`<br>Вена
+W2-10-04,04,Zagnex,Австрия,https://zagnex.com/,1,8,15,1,Частично,10_austria\00_agencies_list.md,22,`https://zagnex.com/`<br>Вена
+W2-10-05,05,Agency28,Австрия,https://agency28.eu/,1,15,15,0,Частично,10_austria\00_agencies_list.md,23,`https://agency28.eu/`<br>Вена
+W2-10-06,06,AI Direkt,Австрия,https://aidirekt.at/,1,4,6,0,Частично,10_austria\00_agencies_list.md,24,`https://aidirekt.at/`<br>Грац (Штирия)
+W2-10-07,07,AI Innovation,Австрия,https://ainnovation.at/,1,2,4,0,Частично,10_austria\00_agencies_list.md,25,`https://ainnovation.at/`<br>Зальцбург / Хойберг
+W2-10-08,08,WILHELM MEDIA,Австрия,https://wilhelm-media.at/,1,10,17,0,Частично,10_austria\00_agencies_list.md,26,`https://wilhelm-media.at/`<br>Тернберг (Штайр)
+W2-10-09,09,Xolvix,Австрия,https://xolvix.ai/,1,6,7,0,Частично,10_austria\00_agencies_list.md,34,`https://xolvix.ai/`<br>Вена
+W2-10-10,10,Dotbite,Австрия,https://dotbite.at/,1,24,25,1,Частично,10_austria\00_agencies_list.md,35,`https://dotbite.at/`<br>Вена
+W2-10-11,11,Waterglass,Австрия,https://www.waterglass.ai/,1,19,13,0,Частично,10_austria\00_agencies_list.md,36,`https://www.waterglass.ai/`<br>Вена
+W2-10-12,12,Soverius AI,Австрия,https://soverius.ai/,1,16,15,0,Частично,10_austria\00_agencies_list.md,37,`https://soverius.ai/`<br>Вена
+W2-10-13,13,psquared,Австрия,https://psquared.dev/,1,8,8,0,Частично,10_austria\00_agencies_list.md,38,`https://psquared.dev/`<br>Линц
+W2-10-14,14,Ahoi Kapptn!,Австрия,https://ahoikapptn.com/,1,20,16,0,Частично,10_austria\00_agencies_list.md,39,`https://ahoikapptn.com/`<br>Линц и Вена
+W2-10-15,15,Wavect,Австрия,https://wavect.io/,1,51,40,0,Частично,10_austria\00_agencies_list.md,40,`https://wavect.io/`<br>Ампасс / Инсбрук (Тироль)
+W2-10-16,16,holzweg,Австрия,https://holzweg.com/,1,21,9,0,Частично,10_austria\00_agencies_list.md,41,`https://holzweg.com/`<br>Инсбрук (Тироль)
+W2-10-17,17,Clickservice,Австрия,https://clickservice.at/,1,31,18,0,Частично,10_austria\00_agencies_list.md,42,`https://clickservice.at/`<br>Вена
+W2-10-18,18,Vivid Planet,Австрия,https://vivid-planet.com/,1,21,11,0,Частично,10_austria\00_agencies_list.md,43,`https://vivid-planet.com/`<br>Хенндорф (Зальцбург)
+W2-11-01,01,n8n Solutions,Нидерланды,https://n8nsolutions.nl/,1,25,31,6,Частично,11_netherlands\00_agencies_list.md,19,`https://n8nsolutions.nl/`<br>Нидерланды
+W2-11-02,02,NinA AI,Нидерланды,https://nina-ai.nl/,1,32,36,1,Частично,11_netherlands\00_agencies_list.md,20,`https://nina-ai.nl/`<br>Амстердам
+W2-11-03,03,NEXTRIQ,Нидерланды,https://nextriq.nl/,1,39,33,0,Частично,11_netherlands\00_agencies_list.md,21,`https://nextriq.nl/`<br>Роттердам
+W2-11-04,04,Montari,Нидерланды,https://www.montari.nl/,1,17,16,1,Частично,11_netherlands\00_agencies_list.md,22,`https://www.montari.nl/`<br>Апелдорн
+W2-11-05,05,Sevenai,Нидерланды,https://sevenai.nl/,1,24,24,1,Частично,11_netherlands\00_agencies_list.md,23,`https://sevenai.nl/`<br>Эрбек (Гелдерланд)
+W2-11-06,06,Tamboer AI,Нидерланды,https://tamboerai.nl/,1,21,17,0,Частично,11_netherlands\00_agencies_list.md,24,`https://tamboerai.nl/`<br>Утрехт
+W2-11-07,07,SynAI,Нидерланды,https://synai.eu/,1,19,14,0,Частично,11_netherlands\00_agencies_list.md,25,`https://synai.eu/`<br>Недерверт (Лимбург)
+W2-11-08,08,iReclam,Нидерланды,https://ireclam.nl/,1,31,33,0,Частично,11_netherlands\00_agencies_list.md,26,`https://ireclam.nl/`<br>Эйндховен
+W2-11-09,09,AIFAIS,Нидерланды,https://www.aifais.com/,1,14,11,0,Частично,11_netherlands\00_agencies_list.md,34,`https://www.aifais.com/`<br>Ваддинксвен
+W2-11-10,10,Productized,Нидерланды,https://productized.nl/,1,1,3,1,Частично,11_netherlands\00_agencies_list.md,35,`https://productized.nl/`<br>Гауда
+W2-11-11,11,Crux Digits,Нидерланды,https://cruxdigits.nl/,1,40,25,0,Частично,11_netherlands\00_agencies_list.md,36,`https://cruxdigits.nl/`<br>Ньивегейн (Утрехт)
+W2-11-12,12,Codelevate,Нидерланды,https://codelevate.com/,1,30,29,0,Частично,11_netherlands\00_agencies_list.md,37,`https://codelevate.com/`<br>Амстердам
+W2-11-13,13,What's Next,Нидерланды,https://whatsnext-ai.com/,1,26,19,0,Частично,11_netherlands\00_agencies_list.md,38,`https://whatsnext-ai.com/`<br>Роттердам / Девентер
+W2-11-14,14,AI Wolf,Нидерланды,https://aiwolf.nl/,1,1,4,0,Частично,11_netherlands\00_agencies_list.md,39,`https://aiwolf.nl/`<br>Роттердам
+W2-11-15,15,NedDev,Нидерланды,https://neddev.com/,1,23,12,1,Частично,11_netherlands\00_agencies_list.md,40,`https://neddev.com/`<br>Рейсвейк (Гаага)
+W2-11-16,16,Green Creatives,Нидерланды,https://greencreatives.nl/,1,18,16,0,Частично,11_netherlands\00_agencies_list.md,41,`https://greencreatives.nl/`<br>Амстердам
+W2-11-17,17,Flux Revenue,Нидерланды,https://www.fluxrevenue.com/,1,1,3,0,Частично,11_netherlands\00_agencies_list.md,49,`https://www.fluxrevenue.com/`<br>Амстердам
+W2-11-18,18,closed:in,Нидерланды,https://www.closedin.io/,1,17,18,0,Частично,11_netherlands\00_agencies_list.md,50,`https://www.closedin.io/`<br>Амстердам
+W2-12-01,01,Flowful AI,Бельгия,https://flowful.ai/,1,0,0,0,Недоступно,12_belgium\00_agencies_list.md,19,`https://flowful.ai/`<br>Ватерлоо (Брюссель)
+W2-12-02,02,VNCK,Бельгия,https://vnck.be/,1,10,9,0,Частично,12_belgium\00_agencies_list.md,20,`https://vnck.be/`<br>Виллебрук (Фландрия)
+W2-12-03,03,ScaleOps,Бельгия,https://scaleops.be/,1,2,5,0,Частично,12_belgium\00_agencies_list.md,21,`https://scaleops.be/`<br>Беринген (Фландрия)
+W2-12-04,04,Autonoom,Бельгия,https://autonoom.ai/,1,12,9,0,Частично,12_belgium\00_agencies_list.md,22,`https://autonoom.ai/`<br>Хейст-оп-ден-Берг (Антверпен)
+W2-12-05,05,CAIKMO,Бельгия,https://caikmo.be/,1,10,7,0,Частично,12_belgium\00_agencies_list.md,23,`https://caikmo.be/`<br>Яббеке (Зап. Фландрия)
+W2-12-06,06,ClickForest,Бельгия,https://clickforest.com/,1,29,24,0,Частично,12_belgium\00_agencies_list.md,24,`https://clickforest.com/`<br>Бонхейден (Мехелен)
+W2-12-07,07,Hugarro,Бельгия,https://hugarro.be/,1,20,26,1,Частично,12_belgium\00_agencies_list.md,25,`https://hugarro.be/`<br>Локерен (Вост. Фландрия)
+W2-12-08,08,Aïves Consulting,Бельгия,https://aivesconsulting.com/,1,24,12,0,Частично,12_belgium\00_agencies_list.md,26,`https://aivesconsulting.com/`<br>Ла-Лувьер (Валлония)
+W2-12-09,09,Faktion,Бельгия,https://www.faktion.com/,1,23,27,0,Частично,12_belgium\00_agencies_list.md,34,`https://www.faktion.com/`<br>Антверпен
+W2-12-10,10,Sagacify,Бельгия,https://www.sagacify.com/,1,1,3,0,Частично,12_belgium\00_agencies_list.md,35,`https://www.sagacify.com/`<br>Брюссель
+W2-12-11,11,Brainjar,Бельгия,https://brainjar.ai/,1,20,24,0,Частично,12_belgium\00_agencies_list.md,36,`https://brainjar.ai/`<br>Лёвен
+W2-12-12,12,B12 Consulting,Бельгия,https://www.b12-consulting.com/,1,25,16,0,Частично,12_belgium\00_agencies_list.md,37,`https://www.b12-consulting.com/`<br>Лувен-ла-Нёв (Валлония)
+W2-12-13,13,Superlinear,Бельгия,https://superlinear.tech/,1,2,8,0,Частично,12_belgium\00_agencies_list.md,38,`https://superlinear.tech/`<br>Брюссель и Гент
+W2-12-14,14,iterates,Бельгия,https://iterates.be/,1,34,18,0,Частично,12_belgium\00_agencies_list.md,39,`https://iterates.be/`<br>Брюссель
+W2-12-15,15,KERN-IT,Бельгия,https://kern-it.be/,1,25,25,0,Частично,12_belgium\00_agencies_list.md,40,`https://kern-it.be/`<br>Брюссель
+W2-12-16,16,Zenjoy,Бельгия,https://zenjoy.be/,1,20,18,0,Частично,12_belgium\00_agencies_list.md,41,`https://zenjoy.be/`<br>Лёвен
+W2-13-01,01,Agence Scroll,Франция,https://agence-scroll.com/,1,25,22,0,Частично,13_france\00_agencies_list.md,19,`https://agence-scroll.com/`<br>Франция
+W2-13-02,02,Hyperstack,Франция,https://hyperstack.studio/,1,21,20,0,Частично,13_france\00_agencies_list.md,20,`https://hyperstack.studio/`<br>Париж и Туар
+W2-13-03,03,Tandem,Франция,https://wearetandem.ai/,1,22,24,1,Частично,13_france\00_agencies_list.md,21,`https://wearetandem.ai/`<br>Париж (75002)
+W2-13-04,04,Waimia,Франция,https://waimia.com/,1,40,30,0,Частично,13_france\00_agencies_list.md,22,`https://waimia.com/`<br>Бордо / Монпелье
+W2-13-05,05,NoxCod,Франция,https://noxcod.com/,1,28,17,0,Частично,13_france\00_agencies_list.md,23,`https://noxcod.com/`<br>Лион
+W2-13-06,06,Naotech,Франция,https://naotech.io/,1,9,10,0,Частично,13_france\00_agencies_list.md,24,`https://naotech.io/`<br>Кемпер и Париж
+W2-13-07,07,Contournement,Франция,https://contournement.io/,1,12,12,0,Частично,13_france\00_agencies_list.md,25,`https://contournement.io/`<br>Париж
+W2-13-08,08,turnK,Франция,https://turnk.co/,1,14,11,0,Частично,13_france\00_agencies_list.md,26,`https://turnk.co/`<br>Франция
+W2-13-09,09,Hack'celeration,Франция,https://hackceleration.com/,1,36,22,0,Частично,13_france\00_agencies_list.md,27,`https://hackceleration.com/`<br>Ла-Рошель
+W2-13-10,10,Nocode Factory,Франция,https://nocodefactory.fr/,1,23,18,0,Частично,13_france\00_agencies_list.md,28,`https://nocodefactory.fr/`<br>Париж (75013)
+W2-13-11,11,Alegria.tech,Франция,https://alegria.group/,1,30,14,0,Частично,13_france\00_agencies_list.md,29,`https://alegria.group/`<br>Клиши (Париж)
+W2-13-12,12,Gensai,Франция,https://gensai.ai/,1,18,19,0,Частично,13_france\00_agencies_list.md,37,`https://gensai.ai/`<br>Париж (75010)
+W2-13-13,13,ILLUIN Technology,Франция,https://illuin.tech/,1,1,2,0,Частично,13_france\00_agencies_list.md,38,`https://illuin.tech/`<br>Рюэй-Мальмезон (Париж)
+W2-13-14,14,Novasion,Франция,https://novasion.fr/,1,4,7,0,Частично,13_france\00_agencies_list.md,39,`https://novasion.fr/`<br>Вьен (регион Лиона)
+W2-13-15,15,AetherIA,Франция,https://agenceaetheria.com/,1,0,0,0,Недоступно,13_france\00_agencies_list.md,40,`https://agenceaetheria.com/`<br>Нанси (Гранд-Эст)
+W2-13-16,16,MTECH Paris,Франция,https://www.mtechparis.com/,1,29,25,0,Частично,13_france\00_agencies_list.md,41,`https://www.mtechparis.com/`<br>Париж
+W2-13-17,17,Selego,Франция,https://selego.co/,1,22,20,0,Частично,13_france\00_agencies_list.md,42,`https://selego.co/`<br>Париж (75008)
+W2-13-18,18,IZZY Agency,Франция,https://izzy.agency/,1,23,22,0,Частично,13_france\00_agencies_list.md,43,`https://izzy.agency/`<br>Серан (Бретань)
+W2-14-01,01,Zimply,Швеция,https://zimply.ai/,1,0,0,0,Недоступно,14_sweden\00_agencies_list.md,19,`https://zimply.ai/`<br>Стокгольм и Гётеборг
+W2-14-02,02,AI Hackers,Швеция,https://aihackers.se/,1,13,16,0,Частично,14_sweden\00_agencies_list.md,20,`https://aihackers.se/`<br>Гётеборг
+W2-14-03,03,SNM Integrations,Швеция,https://snmintegrations.se/,1,1,4,0,Частично,14_sweden\00_agencies_list.md,21,`https://snmintegrations.se/`<br>Билльдаль (Гётеборг)
+W2-14-04,04,Astrevi,Швеция,https://astrevi.com/,1,13,9,0,Частично,14_sweden\00_agencies_list.md,22,`https://astrevi.com/`<br>Стокгольм
+W2-14-05,05,Nimo AI,Швеция,https://nimoai.com/,1,1,2,0,Частично,14_sweden\00_agencies_list.md,23,`https://nimoai.com/`<br>Вестерос
+W2-14-06,06,Automationshuset,Швеция,https://automationshuset.se/,1,11,11,0,Частично,14_sweden\00_agencies_list.md,24,`https://automationshuset.se/`<br>Лунд (Сконе)
+W2-14-07,07,Level Up Studio,Швеция,https://levelupstudio.io/,1,14,6,0,Частично,14_sweden\00_agencies_list.md,25,`https://levelupstudio.io/`<br>Аским (Гётеборг)
+W2-14-08,08,NAT5,Швеция,https://nat5.com/,1,17,20,0,Частично,14_sweden\00_agencies_list.md,26,`https://nat5.com/`<br>Стокгольм
+W2-14-09,09,Walma AI,Швеция,https://walma.ai/,1,13,14,1,Частично,14_sweden\00_agencies_list.md,34,`https://walma.ai/`<br>Стокгольм
+W2-14-10,10,Violet AI,Швеция,https://www.violet.ai/,1,5,6,0,Частично,14_sweden\00_agencies_list.md,35,`https://www.violet.ai/`<br>Стокгольм
+W2-14-11,11,Alice Labs,Швеция,https://alicelabs.ai/,1,17,13,0,Частично,14_sweden\00_agencies_list.md,36,`https://alicelabs.ai/`<br>Стокгольм
+W2-14-12,12,Fiive,Швеция,https://www.fiive.se/,1,17,8,0,Частично,14_sweden\00_agencies_list.md,37,`https://www.fiive.se/`<br>Гётеборг
+W2-14-13,13,Modulai,Швеция,https://modulai.io/,1,8,14,0,Частично,14_sweden\00_agencies_list.md,38,`https://modulai.io/`<br>Стокгольм и Гётеборг
+W2-14-14,14,Tenfifty,Швеция,https://www.tenfifty.io/,1,13,8,0,Частично,14_sweden\00_agencies_list.md,39,`https://www.tenfifty.io/`<br>Гётеборг
+W2-14-15,15,NordAxon,Швеция,https://nordaxon.com/,1,7,11,0,Частично,14_sweden\00_agencies_list.md,40,`https://nordaxon.com/`<br>Мальмё
+W2-15-01,01,LynBro,Дания,https://lynbro.dk/,1,21,18,0,Частично,15_denmark\00_agencies_list.md,19,`https://lynbro.dk/`<br>Рёдовре (Копенгаген)
+W2-15-02,02,Implement AI,Дания,https://www.implement-ai.dk/,1,6,7,1,Частично,15_denmark\00_agencies_list.md,20,`https://www.implement-ai.dk/`<br>Копенгаген
+W2-15-03,03,Mugisha AI,Дания,https://mugishamarketing.com/,1,11,14,0,Частично,15_denmark\00_agencies_list.md,21,`https://mugishamarketing.com/`<br>Копенгаген
+W2-15-04,04,AI-AG,Дания,https://ai-ag.dk/,1,12,15,0,Частично,15_denmark\00_agencies_list.md,22,`https://ai-ag.dk/`<br>Хёйбьерг (Орхус)
+W2-15-05,05,NoWorkr,Дания,https://noworkr.com/,1,15,21,1,Частично,15_denmark\00_agencies_list.md,23,`https://noworkr.com/`<br>Марибо
+W2-15-06,06,Automate Systems,Дания,https://www.automatesystems.ai/,1,7,11,0,Частично,15_denmark\00_agencies_list.md,24,`https://www.automatesystems.ai/`<br>Орхус
+W2-15-07,07,RepeatFlow,Дания,https://repeatflow.dk/,1,13,6,0,Частично,15_denmark\00_agencies_list.md,25,`https://repeatflow.dk/`<br>Брённбю (Копенгаген)
+W2-15-08,08,Lai Solutions,Дания,https://laisolutions.dk/,1,6,6,0,Частично,15_denmark\00_agencies_list.md,26,`https://laisolutions.dk/`<br>Вальбю (Копенгаген)
+W2-15-09,09,TwinCurrent,Дания,https://www.twincurrent.dk/,1,5,8,0,Частично,15_denmark\00_agencies_list.md,34,`https://www.twincurrent.dk/`<br>Оденсе
+W2-15-10,10,DreamItAI,Дания,https://www.dreamitai.com/,1,20,8,0,Частично,15_denmark\00_agencies_list.md,35,`https://www.dreamitai.com/`<br>Копенгаген
+W2-15-11,11,Unravel AI,Дания,https://uai.dk/,1,1,2,0,Частично,15_denmark\00_agencies_list.md,36,`https://uai.dk/`<br>Копенгаген
+W2-15-12,12,CPH Agentic,Дания,https://www.cpha.dk/,1,2,3,0,Частично,15_denmark\00_agencies_list.md,37,`https://www.cpha.dk/`<br>Ведбек (Копенгаген)
+W2-15-13,13,Nornilo,Дания,https://nornilo.com/,1,9,12,0,Частично,15_denmark\00_agencies_list.md,38,`https://nornilo.com/`<br>Копенгаген
+W2-15-14,14,Heyra,Дания,https://heyra.ai/,1,16,15,0,Частично,15_denmark\00_agencies_list.md,39,`https://heyra.ai/`<br>Копенгаген
+W2-15-15,15,Neurospace,Дания,https://neurospace.io/,1,16,9,0,Частично,15_denmark\00_agencies_list.md,40,`https://neurospace.io/`<br>Хёрнинг (Орхус)
+W2-15-16,16,Abtion,Дания,https://abtion.com/,1,16,9,0,Частично,15_denmark\00_agencies_list.md,41,`https://abtion.com/`<br>Копенгаген и Оденсе
+W2-16-01,01,AIKI,Норвегия,https://www.aikias.no/,1,32,28,1,Частично,16_norway\00_agencies_list.md,19,`https://www.aikias.no/`<br>Осло
+W2-16-02,02,DevAI,Норвегия,https://devai.no/,1,17,11,0,Частично,16_norway\00_agencies_list.md,20,`https://devai.no/`<br>Тронхейм
+W2-16-03,03,Tenk Digitalt,Норвегия,https://tenkdigitalt.no/,1,8,12,0,Частично,16_norway\00_agencies_list.md,21,`https://tenkdigitalt.no/`<br>Хвалер (Вост. Норвегия)
+W2-16-04,04,Echo Algori Data,Норвегия,https://echoalgoridata.no/,1,16,10,0,Частично,16_norway\00_agencies_list.md,22,`https://echoalgoridata.no/`<br>Осло
+W2-16-05,05,Agentas,Норвегия,https://agentas.net/,1,15,9,0,Частично,16_norway\00_agencies_list.md,23,`https://agentas.net/`<br>Ставангер
+W2-16-06,06,Attentio,Норвегия,https://attentio.no/,1,11,11,0,Частично,16_norway\00_agencies_list.md,24,`https://attentio.no/`<br>Берген
+W2-16-07,07,Avalia Digital,Норвегия,https://avalia.no/,1,0,0,0,Недоступно,16_norway\00_agencies_list.md,25,`https://avalia.no/`<br>Эйдсволл (Осло-регион)
+W2-16-08,08,AI Agenten,Норвегия,https://aiagenten.no/,1,9,8,0,Частично,16_norway\00_agencies_list.md,26,`https://aiagenten.no/`<br>Конгсберг
+W2-16-09,09,People Made Machines,Норвегия,https://peoplemademachines.com/,1,15,23,0,Частично,16_norway\00_agencies_list.md,34,`https://peoplemademachines.com/`<br>Осло
+W2-16-10,10,AISolutions,Норвегия,https://aisolutions.no/,1,14,17,0,Частично,16_norway\00_agencies_list.md,35,`https://aisolutions.no/`<br>Хёугесунн и Осло
+W2-16-11,11,Dalai Solutions,Норвегия,https://dalai.no/,1,5,11,0,Частично,16_norway\00_agencies_list.md,36,`https://dalai.no/`<br>Тронхейм и Осло
+W2-16-12,12,Schjønhaug,Норвегия,https://www.schjonhaug.com/,1,13,14,0,Частично,16_norway\00_agencies_list.md,37,`https://www.schjonhaug.com/`<br>Осло
+W2-16-13,13,Breathe IT,Норвегия,https://breathe.no/,1,21,11,0,Частично,16_norway\00_agencies_list.md,38,`https://breathe.no/`<br>Ставерн (Ларвик)
+W2-16-14,14,Point Taken (Team Agentic),Норвегия,https://pointtaken.no/,1,17,12,0,Частично,16_norway\00_agencies_list.md,39,`https://pointtaken.no/`<br>Осло
+W2-16-15,15,Avo Consulting,Норвегия,https://avoconsulting.no/,1,12,8,0,Частично,16_norway\00_agencies_list.md,40,`https://avoconsulting.no/`<br>Берген / Осло / Тронхейм
+W2-17-01,01,KajoAI,Финляндия,https://www.kajoai.com/,1,3,7,0,Частично,17_finland\00_agencies_list.md,19,`https://www.kajoai.com/`<br>Турку и Хельсинки
+W2-17-02,02,Agentify (Havu AI),Финляндия,https://agentify.fi/,1,5,7,0,Частично,17_finland\00_agencies_list.md,20,`https://agentify.fi/`<br>Оулу
+W2-17-03,03,Aitomation,Финляндия,https://www.aitomation.fi/,1,8,7,0,Частично,17_finland\00_agencies_list.md,21,`https://www.aitomation.fi/`<br>Эспоо
+W2-17-04,04,Cocco Agency,Финляндия,https://www.coccoagency.com/,1,2,3,0,Частично,17_finland\00_agencies_list.md,22,`https://www.coccoagency.com/`<br>Хельсинки
+W2-17-05,05,Aisteri,Финляндия,https://aisteri.fi/,1,20,13,0,Частично,17_finland\00_agencies_list.md,23,`https://aisteri.fi/`<br>Вантаа
+W2-17-06,06,Infinity Grow,Финляндия,https://infinitygrow.fi/,1,6,7,0,Частично,17_finland\00_agencies_list.md,24,`https://infinitygrow.fi/`<br>Оулу
+W2-17-07,07,Uhma,Финляндия,https://www.uhma.ai/,1,8,6,0,Частично,17_finland\00_agencies_list.md,25,`https://www.uhma.ai/`<br>Финляндия
+W2-17-08,08,AICA Finland,Финляндия,https://aicafinland.com/,1,1,2,0,Частично,17_finland\00_agencies_list.md,26,`https://aicafinland.com/`<br>Эспоо
+W2-17-09,09,Botlabs,Финляндия,https://botlabs.fi/,1,6,7,0,Частично,17_finland\00_agencies_list.md,34,`https://botlabs.fi/`<br>Оулу
+W2-17-10,10,Poggers,Финляндия,https://poggers.fi/,1,20,16,0,Частично,17_finland\00_agencies_list.md,35,`https://poggers.fi/`<br>Тампере
+W2-17-11,11,Koukku.ai,Финляндия,https://koukku.ai/,1,2,4,0,Частично,17_finland\00_agencies_list.md,36,`https://koukku.ai/`<br>Турку
+W2-17-12,12,Evolver,Финляндия,https://evolver.fi/,1,15,7,0,Частично,17_finland\00_agencies_list.md,37,`https://evolver.fi/`<br>Хельсинки
+W2-17-13,13,Softlandia,Финляндия,https://softlandia.com/,1,16,21,0,Частично,17_finland\00_agencies_list.md,38,`https://softlandia.com/`<br>Тампере и Хельсинки
+W2-17-14,14,Soft Dev,Финляндия,https://softdev.fi/,1,2,3,0,Частично,17_finland\00_agencies_list.md,39,`https://softdev.fi/`<br>Мянтсяля (Уусимаа)
+W2-17-15,15,OstraconAI,Финляндия,https://www.ostracon.ai/,1,15,16,0,Частично,17_finland\00_agencies_list.md,40,`https://www.ostracon.ai/`<br>Хельсинки
+W2-17-16,16,DAIN Studios,Финляндия,https://dainstudios.com/,1,9,0,0,Частично,17_finland\00_agencies_list.md,41,`https://dainstudios.com/`<br>Хельсинки
+W2-17-17,17,Sisua Digital,Финляндия,https://sisuadigital.com/,1,20,25,0,Частично,17_finland\00_agencies_list.md,42,`https://sisuadigital.com/`<br>Хельсинки
+W2-18-01,01,DigitalCube AI,Испания,https://digitalcube.ai/,1,12,13,0,Частично,18_spain\00_agencies_list.md,19,`https://digitalcube.ai/`<br>Мостолес (Мадрид)
+W2-18-02,02,AutomatizaPYME,Испания,https://automatizapyme.com/,1,9,8,2,Частично,18_spain\00_agencies_list.md,20,`https://automatizapyme.com/`<br>Альморади (Аликанте)
+W2-18-03,03,Sobeklab,Испания,https://sobeklab.com/,1,17,12,5,Частично,18_spain\00_agencies_list.md,21,`https://sobeklab.com/`<br>Мурсия
+W2-18-04,04,NoCodeHackers,Испания,https://nocodehackers.es/,1,5,9,0,Частично,18_spain\00_agencies_list.md,22,`https://nocodehackers.es/`<br>Мадрид
+W2-18-05,05,Minimum.run,Испания,https://minimum.run/,1,18,10,0,Частично,18_spain\00_agencies_list.md,23,`https://minimum.run/`<br>Мадрид
+W2-18-06,06,Multiconversion,Испания,https://multiconversion.com/,1,15,14,0,Частично,18_spain\00_agencies_list.md,24,`https://multiconversion.com/`<br>Валенсия
+W2-18-07,07,Obedic,Испания,https://obedic.com/,1,6,8,0,Частично,18_spain\00_agencies_list.md,25,`https://obedic.com/`<br>Уэльва (Андалусия)
+W2-18-08,08,App Design,Испания,https://appdesign.dev/,1,28,14,0,Частично,18_spain\00_agencies_list.md,26,`https://appdesign.dev/`<br>Мадрид и Барселона
+W2-18-09,09,Galileo Studio,Испания,https://galileostudio.ai/,1,19,12,0,Частично,18_spain\00_agencies_list.md,34,`https://galileostudio.ai/`<br>Лас-Росас (Мадрид)
+W2-18-10,10,Sabemos AI,Испания,https://sabemos.ai/,1,30,33,0,Частично,18_spain\00_agencies_list.md,35,`https://sabemos.ai/`<br>Барселона
+W2-18-11,11,Scalability Labs,Испания,https://www.scalability.es/,1,18,10,0,Частично,18_spain\00_agencies_list.md,36,`https://www.scalability.es/`<br>Барселона
+W2-18-12,12,AI Business Group,Испания,https://aibusinessgroup.es/,1,15,0,0,Частично,18_spain\00_agencies_list.md,37,`https://aibusinessgroup.es/`<br>Саламанка
+W2-18-13,13,Sfera AI,Испания,https://www.sfera-ai.com/,1,10,12,0,Частично,18_spain\00_agencies_list.md,38,`https://www.sfera-ai.com/`<br>Барселона (Мальграт)
+W2-18-14,14,AILÁBIKA,Испания,https://ailabika.com/,1,8,12,0,Частично,18_spain\00_agencies_list.md,39,`https://ailabika.com/`<br>Торревьеха (Аликанте)
+W2-18-15,15,Codin,Испания,https://codin.es/,1,10,6,1,Частично,18_spain\00_agencies_list.md,40,`https://codin.es/`<br>Уэльва
+W2-18-16,16,Tailor Hub,Испания,https://tailor-hub.com/,1,11,4,0,Частично,18_spain\00_agencies_list.md,41,`https://tailor-hub.com/`<br>Мадрид
+W2-19-01,01,Data4Prime,Италия,https://www.data4prime.com/,1,1,2,0,Частично,19_italy\00_agencies_list.md,19,`https://www.data4prime.com/`<br>Виченца (Венето)
+W2-19-02,02,Liquid Agency,Италия,https://liquidagency.eu/,1,6,9,2,Частично,19_italy\00_agencies_list.md,20,`https://liquidagency.eu/`<br>Милан
+W2-19-03,03,M-AI,Италия,https://m-ai.it/,1,4,4,0,Частично,19_italy\00_agencies_list.md,21,`https://m-ai.it/`<br>Гротталье и Милан
+W2-19-04,04,URETECH,Италия,https://www.uretech.it/,1,29,15,0,Частично,19_italy\00_agencies_list.md,22,`https://www.uretech.it/`<br>Болонья
+W2-19-05,05,AI Automation Italia,Италия,https://www.aiautomationitalia.com/,1,0,0,0,Недоступно,19_italy\00_agencies_list.md,23,`https://www.aiautomationitalia.com/`<br>Кастельфранко-Венето (Тревизо)
+W2-19-06,06,Pasquali Informatica,Италия,https://www.pasqualinformatica.com/,1,16,10,0,Частично,19_italy\00_agencies_list.md,24,`https://www.pasqualinformatica.com/`<br>Ластра-а-Синья (Флоренция)
+W2-19-07,07,Talea Consulting,Италия,https://www.taleaconsulting.it/,1,21,0,0,Частично,19_italy\00_agencies_list.md,25,`https://www.taleaconsulting.it/`<br>Фаэнца (Эмилия-Романья)
+W2-19-08,08,BizStudio,Италия,https://www.bizstudio.it/,1,29,14,0,Частично,19_italy\00_agencies_list.md,26,`https://www.bizstudio.it/`<br>Неаполь
+W2-19-09,09,PugliAI,Италия,https://www.pugliai.com/,1,18,17,0,Частично,19_italy\00_agencies_list.md,34,`https://www.pugliai.com/`<br>Бриндизи (Апулия)
+W2-19-10,10,Marco.Soft,Италия,https://www.marco-soft.com/,1,1,4,0,Частично,19_italy\00_agencies_list.md,35,`https://www.marco-soft.com/`<br>Пескара (Абруццо)
+W2-19-11,11,Gorilli,Италия,https://www.gorilli.io/,1,18,11,0,Частично,19_italy\00_agencies_list.md,36,`https://www.gorilli.io/`<br>Милан
+W2-19-12,12,Castaldo Solutions,Италия,https://www.castaldosolutions.it/,1,15,14,0,Частично,19_italy\00_agencies_list.md,37,`https://www.castaldosolutions.it/`<br>Милан
+W2-19-13,13,Kode,Италия,https://www.kode-solutions.it/,1,0,0,0,Недоступно,19_italy\00_agencies_list.md,38,`https://www.kode-solutions.it/`<br>Пиза (Тоскана)
+W2-19-14,14,Undici Tech,Италия,https://undici.tech/,1,12,9,0,Частично,19_italy\00_agencies_list.md,39,`https://undici.tech/`<br>Милан
+W2-19-15,15,Syncronika,Италия,https://www.syncronika.it/,1,27,19,0,Частично,19_italy\00_agencies_list.md,40,`https://www.syncronika.it/`<br>Милан
+W2-19-16,16,Vedrai,Италия,https://www.vedrai.com/,1,18,18,0,Частично,19_italy\00_agencies_list.md,41,`https://www.vedrai.com/`<br>Милан
+W2-20-01,01,AiAdvisors,Польша,https://aiadvisors.pl/,1,15,11,2,Частично,20_poland\00_agencies_list.md,19,`https://aiadvisors.pl/`<br>Варшава
+W2-20-02,02,BaseAI (TechnOVO),Польша,https://baseai.pl/,1,13,10,3,Частично,20_poland\00_agencies_list.md,20,`https://baseai.pl/`<br>Нижняя Силезия (Вроцлав)
+W2-20-03,03,Automation House,Польша,https://automation.house/,1,10,8,3,Частично,20_poland\00_agencies_list.md,21,`https://automation.house/`<br>Варшава
+W2-20-04,04,Prospere AI,Польша,https://prospere.ai/,1,9,10,0,Частично,20_poland\00_agencies_list.md,22,`https://prospere.ai/`<br>Вроцлав
+W2-20-05,05,NoCodeWork,Польша,https://nocodework.io/,1,17,9,0,Частично,20_poland\00_agencies_list.md,23,`https://nocodework.io/`<br>Влоцлавек
+W2-20-06,06,Agisona AI,Польша,https://agisona.pl/,1,6,5,0,Частично,20_poland\00_agencies_list.md,24,`https://agisona.pl/`<br>Бяла-Подляска
+W2-20-07,07,EasyAutomate,Польша,https://easyautomate.pl/,1,11,11,0,Частично,20_poland\00_agencies_list.md,25,`https://easyautomate.pl/`<br>Лодзь
+W2-20-08,08,FETCHER Solutions,Польша,https://fetchersolutions.pl/,1,12,12,0,Частично,20_poland\00_agencies_list.md,26,`https://fetchersolutions.pl/`<br>Лодзь
+W2-20-09,09,Agencja No-Code.pl,Польша,https://no-code.pl/,1,2,4,0,Частично,20_poland\00_agencies_list.md,27,`https://no-code.pl/`<br>Коморники (Познань)
+W2-20-10,10,Automaize,Польша,https://www.automaize.pl/,1,6,9,0,Частично,20_poland\00_agencies_list.md,28,`https://www.automaize.pl/`<br>Гданьск
+W2-20-11,11,Talknbot,Польша,https://talknbot.pl/,1,9,10,0,Частично,20_poland\00_agencies_list.md,36,`https://talknbot.pl/`<br>Познань
+W2-20-12,12,INNOVIX,Польша,https://innovix.pl/,1,2,0,1,Частично,20_poland\00_agencies_list.md,37,`https://innovix.pl/`<br>Вроцлав
+W2-20-13,13,Prodaut,Польша,https://www.prodaut.pl/,1,11,8,0,Частично,20_poland\00_agencies_list.md,38,`https://www.prodaut.pl/`<br>Сулкув (Краков)
+W2-20-14,14,Startup House,Польша,https://startup-house.com/,1,29,29,0,Частично,20_poland\00_agencies_list.md,39,`https://startup-house.com/`<br>Варшава
+W2-20-15,15,EMBIQ,Польша,https://embiq.com/,1,30,15,0,Частично,20_poland\00_agencies_list.md,40,`https://embiq.com/`<br>Люблин
+W2-20-16,16,Develtio,Польша,https://develtio.com/,1,19,14,0,Частично,20_poland\00_agencies_list.md,41,`https://develtio.com/`<br>Варшава и Катовице
+W2-20-17,17,deepsense.ai,Польша,https://deepsense.ai/,1,1,3,0,Частично,20_poland\00_agencies_list.md,42,`https://deepsense.ai/`<br>Варшава
+W2-21-01,01,Value Added Tech (VATECH),Чехия,https://vatech.io/,1,6,13,0,Частично,21_czechia\00_agencies_list.md,19,`https://vatech.io/`<br>Прага
+W2-21-02,02,DigiTale (Plexima),Чехия,https://digitale.dev/,1,18,22,0,Частично,21_czechia\00_agencies_list.md,20,`https://digitale.dev/`<br>Здиби (Большая Прага)
+W2-21-03,03,Buinsoft,Чехия,https://buinsoft.com/,1,12,12,0,Частично,21_czechia\00_agencies_list.md,21,`https://buinsoft.com/`<br>Прага (Винограды)
+W2-21-04,04,flylight.ai,Чехия,https://flylight.ai/,1,1,2,0,Частично,21_czechia\00_agencies_list.md,22,`https://flylight.ai/`<br>Прага
+W2-21-05,05,Duck Agency,Чехия,https://duck-agency.com/,1,5,8,0,Частично,21_czechia\00_agencies_list.md,23,`https://duck-agency.com/`<br>Прага
+W2-21-06,06,Inovaflow,Чехия,https://inovaflow.io/,1,9,8,0,Частично,21_czechia\00_agencies_list.md,24,`https://inovaflow.io/`<br>Прага (Карлин)
+W2-21-07,07,AutomateHQ,Чехия,https://automatehq.eu/,1,14,15,0,Частично,21_czechia\00_agencies_list.md,25,`https://automatehq.eu/`<br>Прага 5
+W2-21-08,08,Digital Agents,Чехия,https://digitalagents.cz/,1,1,2,0,Частично,21_czechia\00_agencies_list.md,26,`https://digitalagents.cz/`<br>Прага
+W2-21-09,09,IBOMEA,Чехия,https://ibomea.com/,1,5,12,0,Частично,21_czechia\00_agencies_list.md,27,`https://ibomea.com/`<br>Прага
+W2-21-10,10,Rag AI,Чехия,https://rag.ai/,1,1,3,0,Частично,21_czechia\00_agencies_list.md,35,`https://rag.ai/`<br>Прага
+W2-21-11,11,NUWORA,Чехия,https://nuwora.cz/,1,6,5,0,Частично,21_czechia\00_agencies_list.md,36,`https://nuwora.cz/`<br>Орлик-над-Влтавоу
+W2-21-12,12,nextap,Чехия,https://nextap.eu/,1,9,12,0,Частично,21_czechia\00_agencies_list.md,37,`https://nextap.eu/`<br>Прага
+W2-21-13,13,CGP Systems,Чехия,https://cgpsystems.cz/,1,0,0,0,Недоступно,21_czechia\00_agencies_list.md,38,`https://cgpsystems.cz/`<br>Прага
+W2-21-14,14,Gauss Algorithmic,Чехия,https://gaussalgo.com/,1,22,24,0,Частично,21_czechia\00_agencies_list.md,39,`https://gaussalgo.com/`<br>Брно и Прага
+W2-21-15,15,Datamole,Чехия,https://datamole.ai/,1,12,15,0,Частично,21_czechia\00_agencies_list.md,40,`https://datamole.ai/`<br>Прага
+W2-22-01,01,ShichifukuTekx,ОАЭ (Дубай и Абу-Даби),https://shichifukutekx.ai/,1,33,33,3,Частично,22_uae\00_agencies_list.md,18,`https://shichifukutekx.ai/`<br>Дубай
+W2-22-02,02,Boardroom AI,ОАЭ (Дубай и Абу-Даби),https://boardroom-ai.ae/,1,29,28,0,Частично,22_uae\00_agencies_list.md,19,`https://boardroom-ai.ae/`<br>Аджман / Дубай
+W2-22-03,03,Cloud Concept,ОАЭ (Дубай и Абу-Даби),https://cloudconceptgroup.com/,1,22,16,0,Частично,22_uae\00_agencies_list.md,20,`https://cloudconceptgroup.com/`<br>Дубай
+W2-22-04,04,FI Digital,ОАЭ (Дубай и Абу-Даби),https://fidigital.ae/,1,26,24,0,Частично,22_uae\00_agencies_list.md,21,`https://fidigital.ae/`<br>Дубай
+W2-22-05,05,APPSGATE,ОАЭ (Дубай и Абу-Даби),https://appsgate.ae/,1,28,23,0,Частично,22_uae\00_agencies_list.md,22,"`https://appsgate.ae/`<br>Дубай (`Iris Bay, Business Bay`)"
+W2-22-06,06,Bridges Creatives,ОАЭ (Дубай и Абу-Даби),https://bridgesuae.com/,1,1,0,1,Частично,22_uae\00_agencies_list.md,23,`https://bridgesuae.com/`<br>Дубай (`Dubai Silicon Oasis`)
+W2-22-07,07,DBS Digital Hub,ОАЭ (Дубай и Абу-Даби),https://dbsdigitalhub.com/,1,1,3,0,Частично,22_uae\00_agencies_list.md,24,`https://dbsdigitalhub.com/`<br>Дубай
+W2-22-08,08,Zainlee Technologies,ОАЭ (Дубай и Абу-Даби),https://zainlee.com/,1,27,17,0,Частично,22_uae\00_agencies_list.md,25,`https://zainlee.com/`<br>Дубай (`Sheikh Zayed Rd`)
+W2-22-09,09,NeuronUAE,ОАЭ (Дубай и Абу-Даби),https://neuronuae.com/,1,19,25,0,Частично,22_uae\00_agencies_list.md,26,"`https://neuronuae.com/`<br>Дубай (`Deira, Unit 203`)"
+W2-22-10,10,Agentic for Business,ОАЭ (Дубай и Абу-Даби),https://agenticforbusiness.com/,1,9,10,1,Частично,22_uae\00_agencies_list.md,34,`https://agenticforbusiness.com/`<br>Дубай (`DIFC AI Campus`)
+W2-22-11,11,Exequte AI,ОАЭ (Дубай и Абу-Даби),https://exequte.ai/,1,16,13,0,Частично,22_uae\00_agencies_list.md,35,`https://exequte.ai/`<br>Дубай (`Dubai Silicon Oasis`)
+W2-22-12,12,Birbal AI,ОАЭ (Дубай и Абу-Даби),https://birbalai.com/,1,45,38,0,Частично,22_uae\00_agencies_list.md,36,`https://birbalai.com/`<br>Абу-Даби (`Al Zahiya`)
+W2-22-13,13,GridStudio,ОАЭ (Дубай и Абу-Даби),https://gridstudio.ai/,1,20,22,0,Частично,22_uae\00_agencies_list.md,37,`https://gridstudio.ai/`<br>Дубай (`DIFC` и `Dubai Internet City`)
+W2-22-14,14,Soluvide,ОАЭ (Дубай и Абу-Даби),https://soluvide.com/,1,0,0,0,Недоступно,22_uae\00_agencies_list.md,38,`https://soluvide.com/`<br>Дубай
+W2-22-15,15,Digital Graphiks,ОАЭ (Дубай и Абу-Даби),https://digitalgraphiks.ae/,1,21,15,0,Частично,22_uae\00_agencies_list.md,39,`https://digitalgraphiks.ae/`<br>Дубай (`Business Bay / Al Barsha`)

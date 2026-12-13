@@ -1,0 +1,441 @@
+﻿aid,agency,country,start,now,pages0,pages,new_pages,shots0,shots,new_shots,cards0,cards,new_cards,source,report
+W1-01,LeftClick AI,США/Канада,Частично,Частично,18,20,2,12,13,1,1,1,0,https://leftclick.ai/,../12_Agency_Reports/W1-01.md
+W1-02,Axe Automation,США,Частично,Частично,8,8,0,12,12,0,2,2,0,https://www.axeautomation.co/,../12_Agency_Reports/W1-02.md
+W1-03,XRay.Tech,США,Частично,Частично,18,30,12,14,16,2,1,1,0,https://www.xray.tech/,../12_Agency_Reports/W1-03.md
+W1-04,LowCode Agency,США/ЛатАм,Частично,Частично,26,98,72,13,17,4,1,1,0,https://www.lowcode.agency/,../12_Agency_Reports/W1-04.md
+W1-05,Markovate,США/Канада/Индия,Частично,Частично,45,158,113,24,38,14,0,1,1,https://markovate.com/,../12_Agency_Reports/W1-05.md
+W1-06,Goji Labs,США,Частично,Частично,37,135,98,21,34,13,0,1,1,https://gojilabs.com/,../12_Agency_Reports/W1-06.md
+W1-07,LuMay AI,США/Великобритания,Частично,Частично,34,85,51,24,34,10,1,1,0,https://lumay.ai/,../12_Agency_Reports/W1-07.md
+W1-08,CloudMotiv,США,Частично,Частично,34,85,51,35,45,10,0,1,1,https://cloudmotiv.ai/,../12_Agency_Reports/W1-08.md
+W1-09,SuperDupr,США,Частично,Частично,29,80,51,22,33,11,1,1,0,https://superdupr.com/,../12_Agency_Reports/W1-09.md
+W1-10,Zyene,США,Частично,Частично,17,19,2,26,30,4,0,2,2,https://zyene.com/,../12_Agency_Reports/W1-10.md
+W1-11,Autoesta,США,Частично,Частично,46,153,107,40,56,16,0,1,1,https://www.autoesta.com/,../12_Agency_Reports/W1-11.md
+W1-12,CustomAI Studio,США,Частично,Частично,27,63,36,20,29,9,0,1,1,https://customaistudio.io/,../12_Agency_Reports/W1-12.md
+W1-13,RevPartners,США,Частично,Частично,22,38,16,16,25,9,0,1,1,https://revpartners.io/,../12_Agency_Reports/W1-13.md
+W1-14,The Kiln,США,Частично,Частично,8,14,6,10,13,3,0,1,1,https://www.thekiln.com/,../12_Agency_Reports/W1-14.md
+W1-15,Understory Agency,США,Частично,Частично,11,14,3,21,23,2,0,1,1,https://www.understoryagency.com/,../12_Agency_Reports/W1-15.md
+W1-16,ColdIQ / Frontal,США/Европа,Частично,Частично,19,484,465,19,28,9,0,1,1,https://www.coldiq.com/,../12_Agency_Reports/W1-16.md
+W1-17,Makeitfuture,Румыния/ЕС/Британия,Частично,Частично,40,183,143,38,55,17,1,2,1,https://www.makeitfuture.com/,../12_Agency_Reports/W1-17.md
+W1-18,Margins,Европа/Великобритания,Частично,Частично,28,51,23,31,40,9,0,1,1,https://margins.agency/,../12_Agency_Reports/W1-18.md
+W1-19,Brainpool AI,Великобритания,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://brainpool.ai/,../12_Agency_Reports/W1-19.md
+W1-20,Goodspeed Studio,Великобритания,Частично,Частично,41,109,68,23,35,12,0,1,1,https://www.goodspeed.studio/,../12_Agency_Reports/W1-20.md
+W1-21,Ovidius AI,Нидерланды/ЕС/США,Частично,Частично,39,63,24,32,40,8,1,1,0,https://ovidius.ai/,../12_Agency_Reports/W1-21.md
+W1-22,ennoia GmbH,Германия,Частично,Частично,7,7,0,6,6,0,0,1,1,https://ennoia.ai/,../12_Agency_Reports/W1-22.md
+W1-23,Flowlyn,ЕС/Германия,Частично,Частично,23,49,26,21,26,5,0,1,1,https://flowlyn.com/,../12_Agency_Reports/W1-23.md
+W1-24,elasticbrains (n8n-agentur.de),Германия,Частично,Частично,44,96,52,27,39,12,2,2,0,https://www.elasticbrains.de/,../12_Agency_Reports/W1-24.md
+W1-25,Unlocking Tech,Португалия/Европа,Частично,Частично,33,110,77,30,42,12,0,1,1,https://www.unlockingtech.com/,../12_Agency_Reports/W1-25.md
+W1-26,&act (andact.io),Германия/Австрия,Частично,Частично,23,31,8,18,20,2,0,1,1,https://andact.io/,../12_Agency_Reports/W1-26.md
+W1-27,AI Heroes,Нидерланды,Частично,Частично,25,48,23,22,29,7,0,1,1,https://aiheroes.io/,../12_Agency_Reports/W1-27.md
+W1-28,Nebor,Нидерланды,Частично,Частично,22,276,254,18,29,11,0,1,1,https://www.nebor.ai/,../12_Agency_Reports/W1-28.md
+W1-29,LeadGem,Нидерланды,Частично,Частично,9,11,2,14,16,2,0,1,1,https://leadgem.nl/,../12_Agency_Reports/W1-29.md
+W1-30,Addepto,Польша,Частично,Частично,25,89,64,19,31,12,0,1,1,https://addepto.com/,../12_Agency_Reports/W1-30.md
+W1-31,PinscherCRM,"Россия, Нижний Новгород",Частично,Частично,22,50,28,28,40,12,3,3,0,https://pinschercrm.ru/,../12_Agency_Reports/W1-31.md
+W1-32,СОЛЬ,"Россия, СПб/Москва",Частично,Частично,21,34,13,37,45,8,6,6,0,https://saltpro.ru/,../12_Agency_Reports/W1-32.md
+W1-33,Off Group,"Россия, СПб",Частично,Частично,18,29,11,19,22,3,1,1,0,https://off-group.com/,../12_Agency_Reports/W1-33.md
+W1-34,Vitamin C,"Россия, МО",Частично,Частично,18,66,48,25,41,16,1,1,0,https://vitamine-c.ru/,../12_Agency_Reports/W1-34.md
+W1-35,Softwarecenter,"Россия, Москва",Частично,Частично,29,92,63,17,48,31,0,1,1,https://softwarecenter.ru/,../12_Agency_Reports/W1-35.md
+W1-36,2UP / Ragia,"Россия, Ростов-на-Дону",Частично,Частично,13,33,20,24,26,2,2,2,0,https://2-up.ru/ https://ragia.ru/,../12_Agency_Reports/W1-36.md
+W1-37,Adeptum,"Россия, Смоленск/Москва",Частично,Частично,14,30,16,15,23,8,0,1,1,https://adeptum.ru/,../12_Agency_Reports/W1-37.md
+W1-38,Doubletapp,"Россия, Екатеринбург",Частично,Частично,17,47,30,17,22,5,0,1,1,https://doubletapp.ai/,../12_Agency_Reports/W1-38.md
+W1-39,Spectr,"Россия, Пермь/Москва",Частично,Частично,27,47,20,17,28,11,0,1,1,https://spectr.dev/,../12_Agency_Reports/W1-39.md
+W1-40,R77 AI,"Россия, Москва",Частично,Частично,25,31,6,30,34,4,2,2,0,https://r77.ai/,../12_Agency_Reports/W1-40.md
+W1-41,VibeLab,"Россия, СПб",Частично,Частично,25,91,66,16,37,21,0,1,1,https://vibelab.ru/,../12_Agency_Reports/W1-41.md
+W1-42,BotCreators,"Россия, Москва",Частично,Частично,1,1,0,5,5,0,2,2,0,https://botcreators.ru/,../12_Agency_Reports/W1-42.md
+W1-43,ChatLabs,"Россия, Москва/Смоленск",Частично,Частично,17,46,29,17,25,8,2,2,0,https://chatlabs.ru/,../12_Agency_Reports/W1-43.md
+W1-44,V-AI Labs,"Россия, Москва",Частично,Частично,10,15,5,14,16,2,1,1,0,https://v-ai-labs.ru/,../12_Agency_Reports/W1-44.md
+W1-45,i-ERP (РМС24),"Россия, Москва",Частично,Частично,16,18,2,25,28,3,0,1,1,https://i-erp.ru/,../12_Agency_Reports/W1-45.md
+W1-46,ТУРБО (КОНСИСТ / ЛАНИТ),"Россия, Москва",Частично,Частично,11,21,10,12,15,3,0,1,1,https://turbosolution.ru/,../12_Agency_Reports/W1-46.md
+W1-47,Yashcher («Ящер»),"Казахстан, Алматы",Частично,Частично,13,13,0,16,16,0,2,2,0,https://yashcher.com/,../12_Agency_Reports/W1-47.md
+W2-01-01,Ailean,Россия,Частично,Частично,10,21,11,14,19,5,3,3,0,https://ailean.ru/,../12_Agency_Reports/W2-01-01.md
+W2-01-02,Dev-Bot («Дев-бот»),Россия,Частично,Частично,43,99,56,40,64,24,6,6,0,https://dev-bot.su/,../12_Agency_Reports/W2-01-02.md
+W2-01-03,AI Система (AI Sistema),Россия,Частично,Частично,6,6,0,18,18,0,4,4,0,https://aisistema.ru/,../12_Agency_Reports/W2-01-03.md
+W2-01-04,Noltis,Россия,Частично,Частично,22,127,105,24,44,20,4,4,0,https://noltis.ru/,../12_Agency_Reports/W2-01-04.md
+W2-01-05,NeuralOps,Россия,Частично,Частично,30,55,25,34,50,16,2,2,0,https://neuralops.ru/,../12_Agency_Reports/W2-01-05.md
+W2-01-06,Нейро Альянс (Neyro Alliance),Россия,Частично,Частично,5,5,0,11,12,1,0,1,1,https://neyroalliance.ru/,../12_Agency_Reports/W2-01-06.md
+W2-01-07,Do Digital,Россия,Частично,Частично,15,16,1,26,28,2,1,1,0,https://dodigital.ru/,../12_Agency_Reports/W2-01-07.md
+W2-01-08,КОД9 (Code9),Россия,Частично,Частично,11,30,19,15,22,7,0,1,1,https://code9.studio/,../12_Agency_Reports/W2-01-08.md
+W2-01-09,FirstDev Studio,Россия,Частично,Частично,12,16,4,20,22,2,0,1,1,https://firstdevstudio.com/,../12_Agency_Reports/W2-01-09.md
+W2-01-10,AVAT («Студия Ават»),Россия,Частично,Частично,36,88,52,35,60,25,1,1,0,https://avat.studio/,../12_Agency_Reports/W2-01-10.md
+W2-01-11,WebSeed / AI Агентство,Россия,Частично,Частично,43,127,84,62,80,18,1,1,0,https://webseed.ru/ https://ai-agentstvo.ru/,../12_Agency_Reports/W2-01-11.md
+W2-01-12,Airassvet (студия В. Ломтева),Россия,Частично,Частично,4,4,0,15,15,0,3,3,0,https://airassvet.ru/,../12_Agency_Reports/W2-01-12.md
+W2-01-13,NWIRE («Энвайр Профешнл»),Россия,Частично,Частично,12,14,2,9,10,1,0,1,1,https://nwire.ru/,../12_Agency_Reports/W2-01-13.md
+W2-01-14,3owls,Россия,Частично,Частично,30,175,145,20,37,17,0,1,1,https://3owls.ru/,../12_Agency_Reports/W2-01-14.md
+W2-01-15,Insight AI,Россия,Частично,Частично,1,1,0,3,3,0,0,1,1,https://insightai.ru/,../12_Agency_Reports/W2-01-15.md
+W2-01-16,Epsilon Metrics,Россия,Частично,Частично,11,11,0,17,17,0,1,1,0,https://epsilonmetrics.ru/,../12_Agency_Reports/W2-01-16.md
+W2-01-17,OSMI IT (OSMI AI),Россия,Частично,Частично,23,47,24,8,8,0,0,1,1,https://osmi-it.ru/,../12_Agency_Reports/W2-01-17.md
+W2-01-18,Lia AI («Лия»),Россия,Частично,Частично,19,26,7,27,31,4,1,1,0,https://lia.chat/,../12_Agency_Reports/W2-01-18.md
+W2-01-19,AIDA Tech,Россия,Частично,Частично,11,15,4,10,12,2,0,1,1,https://aidatech.pro/,../12_Agency_Reports/W2-01-19.md
+W2-01-20,Salyev IT Group,Россия,Частично,Частично,23,49,26,31,37,6,1,1,0,https://salyev-group.ru/,../12_Agency_Reports/W2-01-20.md
+W2-01-21,Secret Agents,Россия,Частично,Частично,18,45,27,20,28,8,1,1,0,https://secret-agents.ru/,../12_Agency_Reports/W2-01-21.md
+W2-01-22,KT.Team,Россия,Частично,Частично,47,326,279,43,87,44,1,5,4,https://kt-team.ru/,../12_Agency_Reports/W2-01-22.md
+W2-01-23,KTS,Россия,Частично,Частично,20,31,11,22,27,5,0,1,1,https://kts.tech/,../12_Agency_Reports/W2-01-23.md
+W2-01-24,Атвинта (Atwinta),Россия,Частично,Частично,25,115,90,13,30,17,0,1,1,https://atwinta.ru/,../12_Agency_Reports/W2-01-24.md
+W2-01-25,Аспирити (Aspirity),Россия,Частично,Частично,28,97,69,24,51,27,0,1,1,https://aspirity.ru/,../12_Agency_Reports/W2-01-25.md
+W2-01-26,EORA,Россия,Частично,Частично,9,14,5,14,15,1,1,1,0,https://eora.ru/,../12_Agency_Reports/W2-01-26.md
+W2-01-27,Cleverbots,Россия,Частично,Частично,30,69,39,24,43,19,0,1,1,https://cleverbots.ru/,../12_Agency_Reports/W2-01-27.md
+W2-01-28,VVERH.DIGITAL,Россия,Частично,Частично,15,38,23,21,27,6,0,1,1,https://vverh.digital/,../12_Agency_Reports/W2-01-28.md
+W2-01-29,Oxem,Россия,Частично,Частично,10,31,21,7,9,2,0,1,1,https://oxem.ru/,../12_Agency_Reports/W2-01-29.md
+W2-01-30,Unistory,Россия,Частично,Частично,16,78,62,19,34,15,0,1,1,https://unistory.app/,../12_Agency_Reports/W2-01-30.md
+W2-02-01,AiSol,Казахстан,Частично,Частично,31,43,12,37,46,9,6,6,0,https://aisol.kz/,../12_Agency_Reports/W2-02-01.md
+W2-02-02,Azamat.ai,Казахстан,Частично,Частично,19,52,33,25,31,6,6,6,0,https://azamat.ai/,../12_Agency_Reports/W2-02-02.md
+W2-02-03,ИИ.KZ,Казахстан,Частично,Частично,14,16,2,22,24,2,1,1,0,https://ии.kz/,../12_Agency_Reports/W2-02-03.md
+W2-02-04,Buzinov.tech,Казахстан,Частично,Частично,18,67,49,30,48,18,0,1,1,https://buzinov.tech/,../12_Agency_Reports/W2-02-04.md
+W2-02-05,SAV AI,Казахстан,Частично,Частично,5,5,0,9,9,0,1,1,0,https://savai.kz/,../12_Agency_Reports/W2-02-05.md
+W2-02-06,Koktem-AI,Казахстан,Частично,Частично,14,17,3,13,15,2,0,1,1,https://koktem-ai.kz/,../12_Agency_Reports/W2-02-06.md
+W2-02-07,Technokod,Казахстан,Частично,Частично,26,40,14,24,28,4,1,1,0,https://technokod.kz/,../12_Agency_Reports/W2-02-07.md
+W2-02-08,NeuroX AI,Казахстан,Частично,Частично,1,1,0,4,4,0,0,1,1,https://neurox.asia/,../12_Agency_Reports/W2-02-08.md
+W2-02-09,ININ (Intellect Innovations),Казахстан,Частично,Частично,12,20,8,13,15,2,0,1,1,https://inin.kz/,../12_Agency_Reports/W2-02-09.md
+W2-02-10,Aspan Digital,Казахстан,Частично,Частично,13,17,4,13,17,4,0,1,1,https://aspandigital.kz/,../12_Agency_Reports/W2-02-10.md
+W2-02-11,Aspex (Aspex AI),Казахстан,Частично,Частично,17,23,6,21,25,4,1,1,0,https://aspex.kz/,../12_Agency_Reports/W2-02-11.md
+W2-02-12,OpenSky (OSN.KZ),Казахстан,Частично,Частично,23,40,17,26,34,8,0,1,1,https://osn.kz/,../12_Agency_Reports/W2-02-12.md
+W2-02-13,Serp.kz,Казахстан,Частично,Частично,1,1,0,6,6,0,0,1,1,https://serp.kz/,../12_Agency_Reports/W2-02-13.md
+W2-02-14,Appify KZ,Казахстан,Частично,Частично,10,14,4,14,16,2,2,2,0,https://appify.kz/,../12_Agency_Reports/W2-02-14.md
+W2-02-15,PLAVNO,Казахстан,Частично,Частично,5,5,0,9,9,0,0,1,1,https://plavno.io/,../12_Agency_Reports/W2-02-15.md
+W2-03-01,JS Global,Беларусь,Частично,Частично,30,46,16,30,39,9,5,5,0,https://jsglobal.by/,../12_Agency_Reports/W2-03-01.md
+W2-03-02,Martin LAB,Беларусь,Частично,Частично,14,21,7,18,21,3,0,1,1,https://martinlab.by/,../12_Agency_Reports/W2-03-02.md
+W2-03-03,Проект Андрея Цыгана (atsyhan.by),Беларусь,Частично,Частично,4,4,0,11,11,0,2,2,0,https://atsyhan.by/,../12_Agency_Reports/W2-03-03.md
+W2-03-04,AI 24 (ООО «АИ 24»),Беларусь,Частично,Частично,5,5,0,7,7,0,1,1,0,https://ai24.by/,../12_Agency_Reports/W2-03-04.md
+W2-03-05,KUKI Agency,Беларусь,Частично,Частично,22,41,19,9,12,3,0,1,1,https://kuki.agency/,../12_Agency_Reports/W2-03-05.md
+W2-03-06,Glanit,Беларусь,Частично,Частично,25,36,11,32,40,8,2,2,0,https://glanit.by/,../12_Agency_Reports/W2-03-06.md
+W2-03-07,Berezovski.by,Беларусь,Частично,Частично,16,22,6,12,15,3,1,1,0,https://berezovski.by/,../12_Agency_Reports/W2-03-07.md
+W2-03-08,PRAS,Беларусь,Частично,Частично,26,117,91,11,32,21,1,1,0,https://pras.by/,../12_Agency_Reports/W2-03-08.md
+W2-03-09,Веб ВИКИ (Webviki),Беларусь,Частично,Частично,22,77,55,11,26,15,0,1,1,https://webviki.by/,../12_Agency_Reports/W2-03-09.md
+W2-03-10,Akveo,Беларусь,Частично,Частично,32,181,149,29,69,40,0,1,1,https://www.akveo.com/,../12_Agency_Reports/W2-03-10.md
+W2-03-11,XB Software,Беларусь,Частично,Частично,34,137,103,27,46,19,1,1,0,https://xbsoftware.com/,../12_Agency_Reports/W2-03-11.md
+W2-03-12,Belitsoft,Беларусь,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://belitsoft.com/,../12_Agency_Reports/W2-03-12.md
+W2-04-01,2V Automation,США,Частично,Частично,26,34,8,26,29,3,4,4,0,https://www.2vautomation.ai/,../12_Agency_Reports/W2-04-01.md
+W2-04-02,Streamline Agency,США,Частично,Частично,15,17,2,15,16,1,0,1,1,https://streamlineagency.ai/,../12_Agency_Reports/W2-04-02.md
+W2-04-03,Forgent Systems,США,Частично,Частично,20,58,38,18,24,6,2,2,0,https://www.forgentsystems.com/,../12_Agency_Reports/W2-04-03.md
+W2-04-04,Workiflow,США,Частично,Частично,34,118,84,21,35,14,1,1,0,https://www.workiflow.com/,../12_Agency_Reports/W2-04-04.md
+W2-04-05,Connex Digital,США,Частично,Частично,19,28,9,0,0,0,0,1,1,https://connex.digital/,../12_Agency_Reports/W2-04-05.md
+W2-04-06,Flow Digital,США,Частично,Частично,22,32,10,21,25,4,1,1,0,https://flow.digital/,../12_Agency_Reports/W2-04-06.md
+W2-04-07,Ace Workflow,США,Частично,Частично,28,54,26,30,38,8,0,1,1,https://aceworkflow.io/,../12_Agency_Reports/W2-04-07.md
+W2-04-08,Optimize IS,США,Частично,Частично,19,27,8,17,21,4,1,1,0,https://optimizeis.com/,../12_Agency_Reports/W2-04-08.md
+W2-04-09,Paramint,США,Частично,Частично,15,19,4,13,18,5,0,1,1,https://paramint.ai/,../12_Agency_Reports/W2-04-09.md
+W2-04-10,Stradia Partners,США,Частично,Частично,1,1,0,4,4,0,0,1,1,https://stradiapartners.com/,../12_Agency_Reports/W2-04-10.md
+W2-04-11,Buildberg,США,Частично,Частично,6,8,2,12,16,4,0,1,1,https://buildberg.co/,../12_Agency_Reports/W2-04-11.md
+W2-04-12,BrainBox Automations,США,Частично,Частично,25,63,38,13,23,10,0,1,1,https://www.brainboxautomations.com/,../12_Agency_Reports/W2-04-12.md
+W2-04-13,Esipick,США,Частично,Частично,38,59,21,27,31,4,2,2,0,https://esipick.tech/,../12_Agency_Reports/W2-04-13.md
+W2-04-14,Agent Architects,США,Частично,Частично,9,9,0,14,15,1,0,1,1,https://agentarchitects.io/,../12_Agency_Reports/W2-04-14.md
+W2-04-15,AutoDrive Systems,США,Частично,Частично,3,3,0,6,6,0,0,1,1,https://autodrivesystems.com/,../12_Agency_Reports/W2-04-15.md
+W2-04-16,SwiftBiz,США,Частично,Частично,29,40,11,32,34,2,0,1,1,https://www.swiftbiz.ai/,../12_Agency_Reports/W2-04-16.md
+W2-04-17,Amplence,США,Частично,Частично,20,36,16,28,34,6,0,1,1,https://amplence.com/,../12_Agency_Reports/W2-04-17.md
+W2-04-18,Metacto,США,Частично,Частично,54,400,346,39,60,21,1,1,0,https://metacto.com/,../12_Agency_Reports/W2-04-18.md
+W2-04-19,EdgeFirm,США,Частично,Частично,44,109,65,46,62,16,0,1,1,https://www.edgefirm.io/,../12_Agency_Reports/W2-04-19.md
+W2-04-20,RTS Labs,США,Частично,Частично,27,69,42,23,31,8,1,1,0,https://rtslabs.com/,../12_Agency_Reports/W2-04-20.md
+W2-04-21,Authority AI,США,Частично,Частично,4,4,0,7,7,0,0,1,1,https://authorityai.ai/,../12_Agency_Reports/W2-04-21.md
+W2-04-22,Uniamos,США,Частично,Частично,14,14,0,10,10,0,0,1,1,https://uniamos.com/,../12_Agency_Reports/W2-04-22.md
+W2-04-23,Clear Pilot Consulting,США,Частично,Частично,12,21,9,22,23,1,1,1,0,https://clearpilotconsulting.com/,../12_Agency_Reports/W2-04-23.md
+W2-04-24,NineTwoThree AI Studio,США,Частично,Частично,24,114,90,18,29,11,0,1,1,https://ninetwothree.co/,../12_Agency_Reports/W2-04-24.md
+W2-04-25,FullFunnel,США,Частично,Частично,16,27,11,13,15,2,0,1,1,https://fullfunnel.co/,../12_Agency_Reports/W2-04-25.md
+W2-04-26,RevOps HQ,США,Частично,Частично,42,108,66,35,48,13,0,1,1,https://revopshq.com/,../12_Agency_Reports/W2-04-26.md
+W2-04-27,Go Nimbly,США,Частично,Частично,5,5,0,9,10,1,0,1,1,https://gonimbly.com/,../12_Agency_Reports/W2-04-27.md
+W2-04-28,SoftSnow,США,Частично,Частично,17,31,14,9,11,2,0,1,1,https://softsnow.ai/,../12_Agency_Reports/W2-04-28.md
+W2-04-29,OperatorZero,США,Частично,Частично,24,47,23,19,24,5,1,1,0,https://operatorzero.ai/,../12_Agency_Reports/W2-04-29.md
+W2-04-30,HatchWorks AI,США,Частично,Частично,24,61,37,22,35,13,0,1,1,https://hatchworks.com/,../12_Agency_Reports/W2-04-30.md
+W2-05-01,Flowio,Великобритания,Частично,Частично,2,2,0,0,0,0,2,2,0,https://www.flowio.co.uk/,../12_Agency_Reports/W2-05-01.md
+W2-05-02,Solvaa,Великобритания,Частично,Частично,12,13,1,13,16,3,0,1,1,https://www.solvaa.co.uk/,../12_Agency_Reports/W2-05-02.md
+W2-05-03,Flowmondo,Великобритания,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://www.flowmondo.com/,../12_Agency_Reports/W2-05-03.md
+W2-05-04,AImpress,Великобритания,Частично,Частично,11,14,3,13,16,3,0,1,1,https://ai-impress.com/,../12_Agency_Reports/W2-05-04.md
+W2-05-05,Aristral,Великобритания,Частично,Частично,18,62,44,15,27,12,0,1,1,https://aristral.com/,../12_Agency_Reports/W2-05-05.md
+W2-05-06,Ampliflow,Великобритания,Частично,Частично,34,61,27,35,40,5,1,1,0,https://ampliflow.ai/,../12_Agency_Reports/W2-05-06.md
+W2-05-07,FlowGenix Automations,Великобритания,Частично,Частично,20,22,2,20,21,1,1,1,0,https://flowgenixautomations.com/,../12_Agency_Reports/W2-05-07.md
+W2-05-08,Luhhu,Великобритания,Частично,Частично,3,3,0,5,5,0,0,1,1,https://luhhu.com/,../12_Agency_Reports/W2-05-08.md
+W2-05-09,The AI Consultancy,Великобритания,Частично,Частично,28,56,28,34,43,9,0,1,1,https://theaiconsultancy.ai/,../12_Agency_Reports/W2-05-09.md
+W2-05-10,Automaly,Великобритания,Частично,Частично,13,16,3,26,30,4,0,1,1,https://automaly.io/,../12_Agency_Reports/W2-05-10.md
+W2-05-11,CodeLeap,Великобритания,Частично,Частично,32,142,110,34,47,13,0,1,1,https://codeleap.co.uk/,../12_Agency_Reports/W2-05-11.md
+W2-05-12,Ronins,Великобритания,Частично,Частично,21,37,16,18,25,7,0,1,1,https://www.ronins.co.uk/,../12_Agency_Reports/W2-05-12.md
+W2-05-13,Steer73,Великобритания,Частично,Частично,20,39,19,10,17,7,0,1,1,https://steer73.com/,../12_Agency_Reports/W2-05-13.md
+W2-05-14,&above,Великобритания,Частично,Частично,14,15,1,12,15,3,0,1,1,https://andabove.com/,../12_Agency_Reports/W2-05-14.md
+W2-05-15,Digital Souls Studios,Великобритания,Частично,Частично,9,12,3,10,11,1,0,1,1,https://thedigitalsouls.com/,../12_Agency_Reports/W2-05-15.md
+W2-05-16,Deeper Insights,Великобритания,Частично,Частично,13,30,17,28,33,5,0,1,1,https://deeperinsights.com/,../12_Agency_Reports/W2-05-16.md
+W2-05-17,Fuzzy Labs,Великобритания,Частично,Частично,18,30,12,13,17,4,0,1,1,https://fuzzylabs.ai/,../12_Agency_Reports/W2-05-17.md
+W2-05-18,Magora (Thinking Fish Ltd),Великобритания,Частично,Частично,41,91,50,43,55,12,1,1,0,https://magora-systems.com/,../12_Agency_Reports/W2-05-18.md
+W2-05-19,Advanced Client,Великобритания,Частично,Частично,13,21,8,16,20,4,0,1,1,https://advancedclient.io/,../12_Agency_Reports/W2-05-19.md
+W2-05-20,Six & Flow,Великобритания,Частично,Частично,24,50,26,24,31,7,0,1,1,https://www.sixandflow.com/,../12_Agency_Reports/W2-05-20.md
+W2-05-21,Digital Litmus,Великобритания,Частично,Частично,18,26,8,17,21,4,1,1,0,https://www.digitallitmus.com/,../12_Agency_Reports/W2-05-21.md
+W2-06-01,Symplytics,Канада,Частично,Частично,20,33,13,18,21,3,1,1,0,https://symplytics.com/,../12_Agency_Reports/W2-06-01.md
+W2-06-02,The Automators,Канада,Частично,Частично,31,551,520,30,39,9,5,5,0,https://theautomators.ai/,../12_Agency_Reports/W2-06-02.md
+W2-06-03,MAKEITFLOW,Канада,Частично,Частично,6,6,0,8,9,1,0,1,1,https://makeitflow.ca/,../12_Agency_Reports/W2-06-03.md
+W2-06-04,The Penguin Group,Канада,Частично,Частично,22,28,6,19,21,2,0,1,1,https://thepenguin.group/,../12_Agency_Reports/W2-06-04.md
+W2-06-05,Sodelia,Канада,Частично,Частично,32,45,13,31,35,4,0,1,1,https://sodelia.ca/,../12_Agency_Reports/W2-06-05.md
+W2-06-06,The Automation Company,Канада,Частично,Частично,18,45,27,20,28,8,1,1,0,https://theautomation.ca/,../12_Agency_Reports/W2-06-06.md
+W2-06-07,HypeStudio,Канада,Частично,Частично,18,52,34,27,36,9,0,1,1,https://hypestudio.org/,../12_Agency_Reports/W2-06-07.md
+W2-06-08,Salient AI,Канада,Частично,Частично,26,94,68,30,42,12,0,1,1,https://salientai.ca/,../12_Agency_Reports/W2-06-08.md
+W2-06-09,NOVAIO,Канада,Частично,Частично,14,21,7,13,15,2,0,1,1,https://novaio.ca/,../12_Agency_Reports/W2-06-09.md
+W2-06-10,Mihron AI,Канада,Частично,Частично,18,52,34,34,42,8,0,1,1,https://mihronai.ca/,../12_Agency_Reports/W2-06-10.md
+W2-06-11,Applure,Канада,Частично,Частично,11,16,5,9,12,3,0,1,1,https://applure.ca/,../12_Agency_Reports/W2-06-11.md
+W2-06-12,PacificAI Systems,Канада,Частично,Частично,22,59,37,37,46,9,0,1,1,https://pacificai.systems/,../12_Agency_Reports/W2-06-12.md
+W2-06-13,Compass AI Group,Канада,Частично,Частично,18,29,11,36,40,4,5,5,0,https://compassaigroup.com/,../12_Agency_Reports/W2-06-13.md
+W2-06-14,Vanwebdev LTD,Канада,Частично,Частично,24,35,11,17,19,2,0,1,1,https://vanwebdev.ca/,../12_Agency_Reports/W2-06-14.md
+W2-06-15,ITwill Solutions,Канада,Частично,Частично,17,29,12,18,22,4,0,1,1,https://itwill.ca/,../12_Agency_Reports/W2-06-15.md
+W2-06-16,IISTEC Inc.,Канада,Частично,Частично,27,108,81,33,49,16,0,1,1,https://iistec.ca/,../12_Agency_Reports/W2-06-16.md
+W2-06-17,EZAT Technology,Канада,Частично,Частично,16,32,16,15,18,3,0,1,1,https://ezat.io/,../12_Agency_Reports/W2-06-17.md
+W2-06-18,Proxen,Канада,Частично,Частично,21,58,37,14,23,9,0,1,1,https://proxen.ca/,../12_Agency_Reports/W2-06-18.md
+W2-06-19,DigiBenders,Канада,Частично,Частично,20,74,54,15,27,12,0,1,1,https://digibenders.com/,../12_Agency_Reports/W2-06-19.md
+W2-07-01,Flowtivity,Австралия,Частично,Частично,13,13,0,21,21,0,1,1,0,https://flowtivity.ai/,../12_Agency_Reports/W2-07-01.md
+W2-07-02,Fruition,Австралия,Частично,Частично,9,13,4,23,31,8,1,1,0,https://fruitionservices.io/,../12_Agency_Reports/W2-07-02.md
+W2-07-03,Osher Digital,Австралия,Частично,Частично,42,614,572,38,50,12,3,3,0,https://osher.com.au/,../12_Agency_Reports/W2-07-03.md
+W2-07-04,NexFlow,Австралия,Частично,Частично,23,54,31,16,22,6,0,1,1,https://nex-flow.io/,../12_Agency_Reports/W2-07-04.md
+W2-07-05,Agility HQ,Австралия,Частично,Частично,13,17,4,14,15,1,0,1,1,https://agilityhq.au/,../12_Agency_Reports/W2-07-05.md
+W2-07-06,FUZN,Австралия,Частично,Частично,30,71,41,25,34,9,0,1,1,https://fuzn.com.au/,../12_Agency_Reports/W2-07-06.md
+W2-07-07,AI Lab Australia,Австралия,Частично,Частично,32,270,238,19,28,9,1,1,0,https://www.ailabaustralia.com/,../12_Agency_Reports/W2-07-07.md
+W2-07-08,AI Automation Agency (AIAA),Австралия,Частично,Частично,1,1,0,5,5,0,1,1,0,https://aiautomationagency.com.au/,../12_Agency_Reports/W2-07-08.md
+W2-07-09,Digitalon AI,Австралия,Частично,Частично,13,34,21,9,14,5,0,1,1,https://digitalon.ai/,../12_Agency_Reports/W2-07-09.md
+W2-07-10,Get In The Cloud,Австралия,Частично,Частично,19,36,17,20,26,6,1,1,0,https://getinthecloud.com.au/,../12_Agency_Reports/W2-07-10.md
+W2-07-11,Yes AI (YesAI Automation),Австралия,Частично,Частично,35,265,230,40,52,12,0,1,1,https://yesai.au/,../12_Agency_Reports/W2-07-11.md
+W2-07-12,Aivy Automations,Австралия,Частично,Частично,29,63,34,45,52,7,0,1,1,https://aivy.com.au/,../12_Agency_Reports/W2-07-12.md
+W2-07-13,Lightning Ventures,Австралия,Частично,Частично,29,90,61,30,46,16,0,1,1,https://www.lightningventures.com.au/,../12_Agency_Reports/W2-07-13.md
+W2-07-14,AI4Tradies,Австралия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://ai4tradies.au/,../12_Agency_Reports/W2-07-14.md
+W2-07-15,Advancer (The AI Agency),Австралия,Частично,Частично,15,38,23,18,24,6,0,1,1,https://www.advancer.com.au/,../12_Agency_Reports/W2-07-15.md
+W2-07-16,Team 400,Австралия,Частично,Частично,22,67,45,23,35,12,0,1,1,https://team400.ai/,../12_Agency_Reports/W2-07-16.md
+W2-07-17,BamLabs,Австралия,Частично,Частично,5,10,5,6,7,1,0,1,1,https://www.bamlabs.ai/,../12_Agency_Reports/W2-07-17.md
+W2-07-18,Neighbourhood,Австралия,Частично,Частично,10,17,7,0,0,0,0,1,1,https://www.nbh.co/,../12_Agency_Reports/W2-07-18.md
+W2-07-19,Quantana,Австралия,Частично,Частично,30,82,52,28,38,10,0,1,1,https://quantana.com.au/,../12_Agency_Reports/W2-07-19.md
+W2-08-01,Prozessgesteuert,Германия,Частично,Частично,15,92,77,12,21,9,1,1,0,https://prozessgesteuert.de/,../12_Agency_Reports/W2-08-01.md
+W2-08-02,Context Studios,Германия,Частично,Частично,33,176,143,20,34,14,0,1,1,https://contextstudios.ai/,../12_Agency_Reports/W2-08-02.md
+W2-08-03,NordFlux,Германия,Частично,Частично,30,115,85,24,35,11,1,1,0,https://nordflux.de/,../12_Agency_Reports/W2-08-03.md
+W2-08-04,Xmethod,Германия,Частично,Частично,28,76,48,13,19,6,0,1,1,https://xmethod.de/,../12_Agency_Reports/W2-08-04.md
+W2-08-05,8awake GmbH,Германия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://www.8awake.com/,../12_Agency_Reports/W2-08-05.md
+W2-08-06,TK-Agency.dev,Германия,Частично,Частично,12,27,15,11,15,4,1,1,0,https://tk-agency.dev/,../12_Agency_Reports/W2-08-06.md
+W2-08-07,KI Agentur (Sequator),Германия,Частично,Частично,6,6,0,11,11,0,0,1,1,https://ki-agentur.com/,../12_Agency_Reports/W2-08-07.md
+W2-08-08,9x (nx UG),Германия,Частично,Частично,16,19,3,14,18,4,0,1,1,https://go9x.com/,../12_Agency_Reports/W2-08-08.md
+W2-08-09,Sailrs GmbH,Германия,Частично,Частично,28,90,62,19,30,11,0,1,1,https://sailrs.io/,../12_Agency_Reports/W2-08-09.md
+W2-08-10,DigiRift GmbH,Германия,Частично,Частично,16,22,6,17,22,5,0,1,1,https://digirift.com/,../12_Agency_Reports/W2-08-10.md
+W2-08-11,BLAID GmbH,Германия,Частично,Частично,10,16,6,9,11,2,0,1,1,https://www.blaid.eu/,../12_Agency_Reports/W2-08-11.md
+W2-08-12,hAiner GmbH,Германия,Частично,Частично,5,5,0,8,8,0,0,1,1,https://hainer.io/,../12_Agency_Reports/W2-08-12.md
+W2-08-13,InnoGE GmbH,Германия,Частично,Частично,14,18,4,17,21,4,0,1,1,https://innoge.de/,../12_Agency_Reports/W2-08-13.md
+W2-08-14,dida,Германия,Частично,Частично,24,89,65,21,35,14,0,1,1,https://dida.do/,../12_Agency_Reports/W2-08-14.md
+W2-08-15,KI-Helden,Германия,Частично,Частично,27,63,36,38,46,8,0,1,1,https://www.ki-helden.net/,../12_Agency_Reports/W2-08-15.md
+W2-08-16,Future AI Solutions,Германия,Частично,Частично,2,2,0,0,0,0,1,1,0,https://futureaisolutions.de/,../12_Agency_Reports/W2-08-16.md
+W2-08-17,Voisento,Германия,Частично,Частично,11,12,1,11,13,2,0,1,1,https://voisento.de/,../12_Agency_Reports/W2-08-17.md
+W2-08-18,Mandanten.KI,Германия,Частично,Частично,9,9,0,15,15,0,0,1,1,https://mandanten.ki/,../12_Agency_Reports/W2-08-18.md
+W2-08-19,simon&co,Германия,Частично,Частично,10,12,2,8,10,2,0,1,1,https://simonand.co/,../12_Agency_Reports/W2-08-19.md
+W2-08-20,AutomateDemand,Германия,Частично,Частично,10,14,4,10,12,2,0,1,1,https://www.automatedemand.com/,../12_Agency_Reports/W2-08-20.md
+W2-09-01,ALPENIQ,Швейцария,Частично,Частично,26,50,24,29,37,8,0,1,1,https://alpeniq.ch/,../12_Agency_Reports/W2-09-01.md
+W2-09-02,vant.ch,Швейцария,Частично,Частично,10,15,5,9,11,2,1,1,0,https://vant.ch/,../12_Agency_Reports/W2-09-02.md
+W2-09-03,Weissmann AI,Швейцария,Частично,Частично,36,91,55,27,38,11,1,1,0,https://weissmann.ai/,../12_Agency_Reports/W2-09-03.md
+W2-09-04,INFLECT,Швейцария,Частично,Частично,22,30,8,17,19,2,0,1,1,https://inflect.ch/,../12_Agency_Reports/W2-09-04.md
+W2-09-05,NexaLab,Швейцария,Частично,Частично,18,24,6,15,19,4,0,1,1,https://nexa-lab.ch/,../12_Agency_Reports/W2-09-05.md
+W2-09-06,Finalyn,Швейцария,Частично,Частично,6,9,3,9,12,3,0,1,1,https://finalyn.ch/,../12_Agency_Reports/W2-09-06.md
+W2-09-07,Olai Interactive,Швейцария,Частично,Частично,19,32,13,17,20,3,0,1,1,https://olai.com/,../12_Agency_Reports/W2-09-07.md
+W2-09-08,VIDARO,Швейцария,Частично,Частично,7,7,0,7,8,1,0,1,1,https://vidaro.ch/,../12_Agency_Reports/W2-09-08.md
+W2-09-09,Evoya AI (Avaia),Швейцария,Частично,Частично,42,167,125,48,64,16,0,1,1,https://evoya.ai/,../12_Agency_Reports/W2-09-09.md
+W2-09-10,AlpineAI,Швейцария,Частично,Частично,10,20,10,8,10,2,0,1,1,https://alpineai.ch/,../12_Agency_Reports/W2-09-10.md
+W2-09-11,Swiss Digital Science,Швейцария,Частично,Частично,8,18,10,12,16,4,0,1,1,https://www.swissdigitalscience.ch/,../12_Agency_Reports/W2-09-11.md
+W2-09-12,AETHER Digital,Швейцария,Частично,Частично,22,48,26,13,19,6,0,1,1,https://aetherdigital.ch/,../12_Agency_Reports/W2-09-12.md
+W2-09-13,smartive AG,Швейцария,Частично,Частично,25,129,104,15,27,12,0,1,1,https://smartive.ch/,../12_Agency_Reports/W2-09-13.md
+W2-09-14,Realization Zone,Швейцария,Частично,Частично,17,25,8,26,29,3,0,1,1,https://realization.zone/,../12_Agency_Reports/W2-09-14.md
+W2-09-15,NORDFABRIK AG,Швейцария,Частично,Частично,17,23,6,14,19,5,0,1,1,https://nordfabrik.ch/,../12_Agency_Reports/W2-09-15.md
+W2-10-01,modernagents,Австрия,Частично,Частично,25,34,9,20,24,4,4,4,0,https://modernagents.ai/,../12_Agency_Reports/W2-10-01.md
+W2-10-02,Provem AI,Австрия,Частично,Частично,20,56,36,14,18,4,1,1,0,https://provem.ai/,../12_Agency_Reports/W2-10-02.md
+W2-10-03,automatisierung.at,Австрия,Частично,Частично,19,29,10,20,24,4,2,2,0,https://automatisierung.at/,../12_Agency_Reports/W2-10-03.md
+W2-10-04,Zagnex,Австрия,Частично,Частично,8,9,1,15,17,2,1,1,0,https://zagnex.com/,../12_Agency_Reports/W2-10-04.md
+W2-10-05,Agency28,Австрия,Частично,Частично,15,22,7,15,19,4,0,1,1,https://agency28.eu/,../12_Agency_Reports/W2-10-05.md
+W2-10-06,AI Direkt,Австрия,Частично,Частично,4,4,0,6,7,1,0,1,1,https://aidirekt.at/,../12_Agency_Reports/W2-10-06.md
+W2-10-07,AI Innovation,Австрия,Частично,Частично,2,2,0,4,5,1,0,1,1,https://ainnovation.at/,../12_Agency_Reports/W2-10-07.md
+W2-10-08,WILHELM MEDIA,Австрия,Частично,Частично,10,17,7,17,20,3,0,1,1,https://wilhelm-media.at/,../12_Agency_Reports/W2-10-08.md
+W2-10-09,Xolvix,Австрия,Частично,Частично,6,6,0,7,8,1,0,1,1,https://xolvix.ai/,../12_Agency_Reports/W2-10-09.md
+W2-10-10,Dotbite,Австрия,Частично,Частично,24,60,36,25,36,11,1,1,0,https://dotbite.at/,../12_Agency_Reports/W2-10-10.md
+W2-10-11,Waterglass,Австрия,Частично,Частично,19,34,15,13,16,3,0,1,1,https://www.waterglass.ai/,../12_Agency_Reports/W2-10-11.md
+W2-10-12,Soverius AI,Австрия,Частично,Частично,16,24,8,15,18,3,0,1,1,https://soverius.ai/,../12_Agency_Reports/W2-10-12.md
+W2-10-13,psquared,Австрия,Частично,Частично,8,14,6,8,10,2,0,1,1,https://psquared.dev/,../12_Agency_Reports/W2-10-13.md
+W2-10-14,Ahoi Kapptn!,Австрия,Частично,Частично,20,66,46,16,26,10,0,1,1,https://ahoikapptn.com/,../12_Agency_Reports/W2-10-14.md
+W2-10-15,Wavect,Австрия,Частично,Частично,51,259,208,40,57,17,0,1,1,https://wavect.io/,../12_Agency_Reports/W2-10-15.md
+W2-10-16,holzweg,Австрия,Частично,Частично,21,48,27,9,12,3,0,1,1,https://holzweg.com/,../12_Agency_Reports/W2-10-16.md
+W2-10-17,Clickservice,Австрия,Частично,Частично,31,53,22,18,26,8,0,1,1,https://clickservice.at/,../12_Agency_Reports/W2-10-17.md
+W2-10-18,Vivid Planet,Австрия,Частично,Частично,21,39,18,11,16,5,0,1,1,https://vivid-planet.com/,../12_Agency_Reports/W2-10-18.md
+W2-11-01,n8n Solutions,Нидерланды,Частично,Частично,25,36,11,31,35,4,6,6,0,https://n8nsolutions.nl/,../12_Agency_Reports/W2-11-01.md
+W2-11-02,NinA AI,Нидерланды,Частично,Частично,32,112,80,36,51,15,1,1,0,https://nina-ai.nl/,../12_Agency_Reports/W2-11-02.md
+W2-11-03,NEXTRIQ,Нидерланды,Частично,Частично,39,125,86,33,44,11,0,1,1,https://nextriq.nl/,../12_Agency_Reports/W2-11-03.md
+W2-11-04,Montari,Нидерланды,Частично,Частично,17,36,19,16,23,7,1,1,0,https://www.montari.nl/,../12_Agency_Reports/W2-11-04.md
+W2-11-05,Sevenai,Нидерланды,Частично,Частично,24,55,31,24,32,8,1,1,0,https://sevenai.nl/,../12_Agency_Reports/W2-11-05.md
+W2-11-06,Tamboer AI,Нидерланды,Частично,Частично,21,36,15,17,21,4,0,1,1,https://tamboerai.nl/,../12_Agency_Reports/W2-11-06.md
+W2-11-07,SynAI,Нидерланды,Частично,Частично,19,48,29,14,20,6,0,1,1,https://synai.eu/,../12_Agency_Reports/W2-11-07.md
+W2-11-08,iReclam,Нидерланды,Частично,Частично,31,60,29,33,42,9,0,1,1,https://ireclam.nl/,../12_Agency_Reports/W2-11-08.md
+W2-11-09,AIFAIS,Нидерланды,Частично,Частично,14,16,2,11,14,3,0,1,1,https://www.aifais.com/,../12_Agency_Reports/W2-11-09.md
+W2-11-10,Productized,Нидерланды,Частично,Частично,1,1,0,3,3,0,1,1,0,https://productized.nl/,../12_Agency_Reports/W2-11-10.md
+W2-11-11,Crux Digits,Нидерланды,Частично,Частично,40,141,101,25,39,14,0,1,1,https://cruxdigits.nl/,../12_Agency_Reports/W2-11-11.md
+W2-11-12,Codelevate,Нидерланды,Частично,Частично,30,78,48,29,38,9,0,1,1,https://codelevate.com/,../12_Agency_Reports/W2-11-12.md
+W2-11-13,What's Next,Нидерланды,Частично,Частично,26,65,39,19,28,9,0,1,1,https://whatsnext-ai.com/,../12_Agency_Reports/W2-11-13.md
+W2-11-14,AI Wolf,Нидерланды,Частично,Частично,1,1,0,4,4,0,0,1,1,https://aiwolf.nl/,../12_Agency_Reports/W2-11-14.md
+W2-11-15,NedDev,Нидерланды,Частично,Частично,23,58,35,12,18,6,1,1,0,https://neddev.com/,../12_Agency_Reports/W2-11-15.md
+W2-11-16,Green Creatives,Нидерланды,Частично,Частично,18,69,51,16,25,9,0,1,1,https://greencreatives.nl/,../12_Agency_Reports/W2-11-16.md
+W2-11-17,Flux Revenue,Нидерланды,Частично,Частично,1,1,0,3,3,0,0,1,1,https://www.fluxrevenue.com/,../12_Agency_Reports/W2-11-17.md
+W2-11-18,closed:in,Нидерланды,Частично,Частично,17,31,14,18,21,3,0,1,1,https://www.closedin.io/,../12_Agency_Reports/W2-11-18.md
+W2-12-01,Flowful AI,Бельгия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://flowful.ai/,../12_Agency_Reports/W2-12-01.md
+W2-12-02,VNCK,Бельгия,Частично,Частично,10,16,6,9,11,2,0,1,1,https://vnck.be/,../12_Agency_Reports/W2-12-02.md
+W2-12-03,ScaleOps,Бельгия,Частично,Частично,2,3,1,5,7,2,0,1,1,https://scaleops.be/,../12_Agency_Reports/W2-12-03.md
+W2-12-04,Autonoom,Бельгия,Частично,Частично,12,26,14,9,13,4,0,1,1,https://autonoom.ai/,../12_Agency_Reports/W2-12-04.md
+W2-12-05,CAIKMO,Бельгия,Частично,Частично,10,12,2,7,9,2,0,1,1,https://caikmo.be/,../12_Agency_Reports/W2-12-05.md
+W2-12-06,ClickForest,Бельгия,Частично,Частично,29,81,52,24,35,11,0,1,1,https://clickforest.com/,../12_Agency_Reports/W2-12-06.md
+W2-12-07,Hugarro,Бельгия,Частично,Частично,20,37,17,26,34,8,1,1,0,https://hugarro.be/,../12_Agency_Reports/W2-12-07.md
+W2-12-08,Aïves Consulting,Бельгия,Частично,Частично,24,24,0,12,12,0,0,1,1,https://aivesconsulting.com/,../12_Agency_Reports/W2-12-08.md
+W2-12-09,Faktion,Бельгия,Частично,Частично,23,149,126,27,32,5,0,1,1,https://www.faktion.com/,../12_Agency_Reports/W2-12-09.md
+W2-12-10,Sagacify,Бельгия,Частично,Частично,1,1,0,3,4,1,0,1,1,https://www.sagacify.com/,../12_Agency_Reports/W2-12-10.md
+W2-12-11,Brainjar,Бельгия,Частично,Частично,20,31,11,24,28,4,0,1,1,https://brainjar.ai/,../12_Agency_Reports/W2-12-11.md
+W2-12-12,B12 Consulting,Бельгия,Частично,Частично,25,67,42,16,24,8,0,1,1,https://www.b12-consulting.com/,../12_Agency_Reports/W2-12-12.md
+W2-12-13,Superlinear,Бельгия,Частично,Частично,2,2,0,8,8,0,0,1,1,https://superlinear.tech/,../12_Agency_Reports/W2-12-13.md
+W2-12-14,iterates,Бельгия,Частично,Частично,34,153,119,18,30,12,0,1,1,https://iterates.be/,../12_Agency_Reports/W2-12-14.md
+W2-12-15,KERN-IT,Бельгия,Частично,Частично,25,106,81,25,39,14,0,1,1,https://kern-it.be/,../12_Agency_Reports/W2-12-15.md
+W2-12-16,Zenjoy,Бельгия,Частично,Частично,20,61,41,18,27,9,0,1,1,https://zenjoy.be/,../12_Agency_Reports/W2-12-16.md
+W2-13-01,Agence Scroll,Франция,Частично,Частично,25,57,32,22,27,5,0,1,1,https://agence-scroll.com/,../12_Agency_Reports/W2-13-01.md
+W2-13-02,Hyperstack,Франция,Частично,Частично,21,53,32,20,28,8,0,1,1,https://hyperstack.studio/,../12_Agency_Reports/W2-13-02.md
+W2-13-03,Tandem,Франция,Частично,Частично,22,41,19,24,31,7,1,1,0,https://wearetandem.ai/,../12_Agency_Reports/W2-13-03.md
+W2-13-04,Waimia,Франция,Частично,Частично,40,190,150,30,41,11,0,1,1,https://waimia.com/,../12_Agency_Reports/W2-13-04.md
+W2-13-05,NoxCod,Франция,Частично,Частично,28,53,25,17,23,6,0,1,1,https://noxcod.com/,../12_Agency_Reports/W2-13-05.md
+W2-13-06,Naotech,Франция,Частично,Частично,9,9,0,10,10,0,0,1,1,https://naotech.io/,../12_Agency_Reports/W2-13-06.md
+W2-13-07,Contournement,Франция,Частично,Частично,12,16,4,12,15,3,0,1,1,https://contournement.io/,../12_Agency_Reports/W2-13-07.md
+W2-13-08,turnK,Франция,Частично,Частично,14,56,42,11,17,6,0,1,1,https://turnk.co/,../12_Agency_Reports/W2-13-08.md
+W2-13-09,Hack'celeration,Франция,Частично,Частично,36,351,315,22,36,14,0,1,1,https://hackceleration.com/,../12_Agency_Reports/W2-13-09.md
+W2-13-10,Nocode Factory,Франция,Частично,Частично,23,38,15,18,23,5,0,1,1,https://nocodefactory.fr/,../12_Agency_Reports/W2-13-10.md
+W2-13-11,Alegria.tech,Франция,Частично,Частично,30,84,54,14,24,10,0,1,1,https://alegria.group/,../12_Agency_Reports/W2-13-11.md
+W2-13-12,Gensai,Франция,Частично,Частично,18,27,9,19,21,2,0,1,1,https://gensai.ai/,../12_Agency_Reports/W2-13-12.md
+W2-13-13,ILLUIN Technology,Франция,Частично,Частично,1,1,0,2,3,1,0,1,1,https://illuin.tech/,../12_Agency_Reports/W2-13-13.md
+W2-13-14,Novasion,Франция,Частично,Частично,4,4,0,7,8,1,0,1,1,https://novasion.fr/,../12_Agency_Reports/W2-13-14.md
+W2-13-15,AetherIA,Франция,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://agenceaetheria.com/,../12_Agency_Reports/W2-13-15.md
+W2-13-16,MTECH Paris,Франция,Частично,Частично,29,40,11,25,29,4,0,1,1,https://www.mtechparis.com/,../12_Agency_Reports/W2-13-16.md
+W2-13-17,Selego,Франция,Частично,Частично,22,43,21,20,28,8,0,1,1,https://selego.co/,../12_Agency_Reports/W2-13-17.md
+W2-13-18,IZZY Agency,Франция,Частично,Частично,23,40,17,22,25,3,0,1,1,https://izzy.agency/,../12_Agency_Reports/W2-13-18.md
+W2-14-01,Zimply,Швеция,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://zimply.ai/,../12_Agency_Reports/W2-14-01.md
+W2-14-02,AI Hackers,Швеция,Частично,Частично,13,17,4,16,19,3,0,1,1,https://aihackers.se/,../12_Agency_Reports/W2-14-02.md
+W2-14-03,SNM Integrations,Швеция,Частично,Частично,1,1,0,4,4,0,0,1,1,https://snmintegrations.se/,../12_Agency_Reports/W2-14-03.md
+W2-14-04,Astrevi,Швеция,Частично,Частично,13,31,18,9,17,8,0,1,1,https://astrevi.com/,../12_Agency_Reports/W2-14-04.md
+W2-14-05,Nimo AI,Швеция,Частично,Частично,1,1,0,2,2,0,0,1,1,https://nimoai.com/,../12_Agency_Reports/W2-14-05.md
+W2-14-06,Automationshuset,Швеция,Частично,Частично,11,14,3,11,14,3,0,1,1,https://automationshuset.se/,../12_Agency_Reports/W2-14-06.md
+W2-14-07,Level Up Studio,Швеция,Частично,Частично,14,23,9,6,8,2,0,1,1,https://levelupstudio.io/,../12_Agency_Reports/W2-14-07.md
+W2-14-08,NAT5,Швеция,Частично,Частично,17,39,22,20,25,5,0,1,1,https://nat5.com/,../12_Agency_Reports/W2-14-08.md
+W2-14-09,Walma AI,Швеция,Частично,Частично,13,34,21,14,20,6,1,1,0,https://walma.ai/,../12_Agency_Reports/W2-14-09.md
+W2-14-10,Violet AI,Швеция,Частично,Частично,5,5,0,6,6,0,0,1,1,https://www.violet.ai/,../12_Agency_Reports/W2-14-10.md
+W2-14-11,Alice Labs,Швеция,Частично,Частично,17,56,39,13,18,5,0,1,1,https://alicelabs.ai/,../12_Agency_Reports/W2-14-11.md
+W2-14-12,Fiive,Швеция,Частично,Частично,17,34,17,8,16,8,0,1,1,https://www.fiive.se/,../12_Agency_Reports/W2-14-12.md
+W2-14-13,Modulai,Швеция,Частично,Частично,8,15,7,14,16,2,0,1,1,https://modulai.io/,../12_Agency_Reports/W2-14-13.md
+W2-14-14,Tenfifty,Швеция,Частично,Частично,13,27,14,8,10,2,0,1,1,https://www.tenfifty.io/,../12_Agency_Reports/W2-14-14.md
+W2-14-15,NordAxon,Швеция,Частично,Частично,7,12,5,11,13,2,0,1,1,https://nordaxon.com/,../12_Agency_Reports/W2-14-15.md
+W2-15-01,LynBro,Дания,Частично,Частично,21,30,9,18,23,5,0,1,1,https://lynbro.dk/,../12_Agency_Reports/W2-15-01.md
+W2-15-02,Implement AI,Дания,Частично,Частично,6,11,5,7,9,2,1,1,0,https://www.implement-ai.dk/,../12_Agency_Reports/W2-15-02.md
+W2-15-03,Mugisha AI,Дания,Частично,Частично,11,22,11,14,17,3,0,1,1,https://mugishamarketing.com/,../12_Agency_Reports/W2-15-03.md
+W2-15-04,AI-AG,Дания,Частично,Частично,12,12,0,15,16,1,0,1,1,https://ai-ag.dk/,../12_Agency_Reports/W2-15-04.md
+W2-15-05,NoWorkr,Дания,Частично,Частично,15,19,4,21,25,4,1,1,0,https://noworkr.com/,../12_Agency_Reports/W2-15-05.md
+W2-15-06,Automate Systems,Дания,Частично,Частично,7,8,1,11,12,1,0,1,1,https://www.automatesystems.ai/,../12_Agency_Reports/W2-15-06.md
+W2-15-07,RepeatFlow,Дания,Частично,Частично,13,42,29,6,13,7,0,1,1,https://repeatflow.dk/,../12_Agency_Reports/W2-15-07.md
+W2-15-08,Lai Solutions,Дания,Частично,Частично,6,7,1,6,7,1,0,1,1,https://laisolutions.dk/,../12_Agency_Reports/W2-15-08.md
+W2-15-09,TwinCurrent,Дания,Частично,Частично,5,5,0,8,8,0,0,1,1,https://www.twincurrent.dk/,../12_Agency_Reports/W2-15-09.md
+W2-15-10,DreamItAI,Дания,Частично,Частично,20,53,33,8,14,6,0,1,1,https://www.dreamitai.com/,../12_Agency_Reports/W2-15-10.md
+W2-15-11,Unravel AI,Дания,Частично,Частично,1,1,0,2,2,0,0,1,1,https://uai.dk/,../12_Agency_Reports/W2-15-11.md
+W2-15-12,CPH Agentic,Дания,Частично,Частично,2,3,1,3,4,1,0,1,1,https://www.cpha.dk/,../12_Agency_Reports/W2-15-12.md
+W2-15-13,Nornilo,Дания,Частично,Частично,9,11,2,12,15,3,0,1,1,https://nornilo.com/,../12_Agency_Reports/W2-15-13.md
+W2-15-14,Heyra,Дания,Частично,Частично,16,16,0,15,15,0,0,1,1,https://heyra.ai/,../12_Agency_Reports/W2-15-14.md
+W2-15-15,Neurospace,Дания,Частично,Частично,16,26,10,9,12,3,0,1,1,https://neurospace.io/,../12_Agency_Reports/W2-15-15.md
+W2-15-16,Abtion,Дания,Частично,Частично,16,43,27,9,15,6,0,1,1,https://abtion.com/,../12_Agency_Reports/W2-15-16.md
+W2-16-01,AIKI,Норвегия,Частично,Частично,32,52,20,28,35,7,1,1,0,https://www.aikias.no/,../12_Agency_Reports/W2-16-01.md
+W2-16-02,DevAI,Норвегия,Частично,Частично,17,21,4,11,15,4,0,1,1,https://devai.no/,../12_Agency_Reports/W2-16-02.md
+W2-16-03,Tenk Digitalt,Норвегия,Частично,Частично,8,12,4,12,14,2,0,1,1,https://tenkdigitalt.no/,../12_Agency_Reports/W2-16-03.md
+W2-16-04,Echo Algori Data,Норвегия,Частично,Частично,16,23,7,10,15,5,0,1,1,https://echoalgoridata.no/,../12_Agency_Reports/W2-16-04.md
+W2-16-05,Agentas,Норвегия,Частично,Частично,15,24,9,9,13,4,0,1,1,https://agentas.net/,../12_Agency_Reports/W2-16-05.md
+W2-16-06,Attentio,Норвегия,Частично,Частично,11,17,6,11,12,1,0,1,1,https://attentio.no/,../12_Agency_Reports/W2-16-06.md
+W2-16-07,Avalia Digital,Норвегия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://avalia.no/,../12_Agency_Reports/W2-16-07.md
+W2-16-08,AI Agenten,Норвегия,Частично,Частично,9,10,1,8,9,1,0,1,1,https://aiagenten.no/,../12_Agency_Reports/W2-16-08.md
+W2-16-09,People Made Machines,Норвегия,Частично,Частично,15,24,9,23,27,4,0,1,1,https://peoplemademachines.com/,../12_Agency_Reports/W2-16-09.md
+W2-16-10,AISolutions,Норвегия,Частично,Частично,14,19,5,17,21,4,0,1,1,https://aisolutions.no/,../12_Agency_Reports/W2-16-10.md
+W2-16-11,Dalai Solutions,Норвегия,Частично,Частично,5,5,0,11,11,0,0,1,1,https://dalai.no/,../12_Agency_Reports/W2-16-11.md
+W2-16-12,Schjønhaug,Норвегия,Частично,Частично,13,19,6,14,17,3,0,1,1,https://www.schjonhaug.com/,../12_Agency_Reports/W2-16-12.md
+W2-16-13,Breathe IT,Норвегия,Частично,Частично,21,44,23,11,17,6,0,1,1,https://breathe.no/,../12_Agency_Reports/W2-16-13.md
+W2-16-14,Point Taken (Team Agentic),Норвегия,Частично,Частично,17,46,29,12,17,5,0,1,1,https://pointtaken.no/,../12_Agency_Reports/W2-16-14.md
+W2-16-15,Avo Consulting,Норвегия,Частично,Частично,12,18,6,8,12,4,0,1,1,https://avoconsulting.no/,../12_Agency_Reports/W2-16-15.md
+W2-17-01,KajoAI,Финляндия,Частично,Частично,3,3,0,7,7,0,0,1,1,https://www.kajoai.com/,../12_Agency_Reports/W2-17-01.md
+W2-17-02,Agentify (Havu AI),Финляндия,Частично,Частично,5,5,0,7,8,1,0,1,1,https://agentify.fi/,../12_Agency_Reports/W2-17-02.md
+W2-17-03,Aitomation,Финляндия,Частично,Частично,8,8,0,7,9,2,0,1,1,https://www.aitomation.fi/,../12_Agency_Reports/W2-17-03.md
+W2-17-04,Cocco Agency,Финляндия,Частично,Частично,2,2,0,3,3,0,0,1,1,https://www.coccoagency.com/,../12_Agency_Reports/W2-17-04.md
+W2-17-05,Aisteri,Финляндия,Частично,Частично,20,39,19,13,21,8,0,1,1,https://aisteri.fi/,../12_Agency_Reports/W2-17-05.md
+W2-17-06,Infinity Grow,Финляндия,Частично,Частично,6,6,0,7,8,1,0,1,1,https://infinitygrow.fi/,../12_Agency_Reports/W2-17-06.md
+W2-17-07,Uhma,Финляндия,Частично,Частично,8,11,3,6,7,1,0,1,1,https://www.uhma.ai/,../12_Agency_Reports/W2-17-07.md
+W2-17-08,AICA Finland,Финляндия,Частично,Частично,1,1,0,2,2,0,0,1,1,https://aicafinland.com/,../12_Agency_Reports/W2-17-08.md
+W2-17-09,Botlabs,Финляндия,Частично,Частично,6,6,0,7,7,0,0,1,1,https://botlabs.fi/,../12_Agency_Reports/W2-17-09.md
+W2-17-10,Poggers,Финляндия,Частично,Частично,20,44,24,16,21,5,0,1,1,https://poggers.fi/,../12_Agency_Reports/W2-17-10.md
+W2-17-11,Koukku.ai,Финляндия,Частично,Частично,2,3,1,4,5,1,0,1,1,https://koukku.ai/,../12_Agency_Reports/W2-17-11.md
+W2-17-12,Evolver,Финляндия,Частично,Частично,15,25,10,7,11,4,0,1,1,https://evolver.fi/,../12_Agency_Reports/W2-17-12.md
+W2-17-13,Softlandia,Финляндия,Частично,Частично,16,38,22,21,30,9,0,1,1,https://softlandia.com/,../12_Agency_Reports/W2-17-13.md
+W2-17-14,Soft Dev,Финляндия,Частично,Частично,2,3,1,3,4,1,0,1,1,https://softdev.fi/,../12_Agency_Reports/W2-17-14.md
+W2-17-15,OstraconAI,Финляндия,Частично,Частично,15,25,10,16,18,2,0,1,1,https://www.ostracon.ai/,../12_Agency_Reports/W2-17-15.md
+W2-17-16,DAIN Studios,Финляндия,Частично,Частично,9,14,5,0,0,0,0,1,1,https://dainstudios.com/,../12_Agency_Reports/W2-17-16.md
+W2-17-17,Sisua Digital,Финляндия,Частично,Частично,20,74,54,25,33,8,0,1,1,https://sisuadigital.com/,../12_Agency_Reports/W2-17-17.md
+W2-18-01,DigitalCube AI,Испания,Частично,Частично,12,20,8,13,15,2,0,1,1,https://digitalcube.ai/,../12_Agency_Reports/W2-18-01.md
+W2-18-02,AutomatizaPYME,Испания,Частично,Частично,9,11,2,8,9,1,2,2,0,https://automatizapyme.com/,../12_Agency_Reports/W2-18-02.md
+W2-18-03,Sobeklab,Испания,Частично,Частично,17,17,0,12,12,0,5,5,0,https://sobeklab.com/,../12_Agency_Reports/W2-18-03.md
+W2-18-04,NoCodeHackers,Испания,Частично,Частично,5,5,0,9,9,0,0,1,1,https://nocodehackers.es/,../12_Agency_Reports/W2-18-04.md
+W2-18-05,Minimum.run,Испания,Частично,Частично,18,60,42,10,15,5,0,1,1,https://minimum.run/,../12_Agency_Reports/W2-18-05.md
+W2-18-06,Multiconversion,Испания,Частично,Частично,15,22,7,14,23,9,0,1,1,https://multiconversion.com/,../12_Agency_Reports/W2-18-06.md
+W2-18-07,Obedic,Испания,Частично,Частично,6,6,0,8,9,1,0,1,1,https://obedic.com/,../12_Agency_Reports/W2-18-07.md
+W2-18-08,App Design,Испания,Частично,Частично,28,75,47,14,26,12,0,1,1,https://appdesign.dev/,../12_Agency_Reports/W2-18-08.md
+W2-18-09,Galileo Studio,Испания,Частично,Частично,19,28,9,12,16,4,0,1,1,https://galileostudio.ai/,../12_Agency_Reports/W2-18-09.md
+W2-18-10,Sabemos AI,Испания,Частично,Частично,30,85,55,33,42,9,0,1,1,https://sabemos.ai/,../12_Agency_Reports/W2-18-10.md
+W2-18-11,Scalability Labs,Испания,Частично,Частично,18,39,21,10,19,9,0,1,1,https://www.scalability.es/,../12_Agency_Reports/W2-18-11.md
+W2-18-12,AI Business Group,Испания,Частично,Частично,15,27,12,0,0,0,0,1,1,https://aibusinessgroup.es/,../12_Agency_Reports/W2-18-12.md
+W2-18-13,Sfera AI,Испания,Частично,Частично,10,11,1,12,13,1,0,1,1,https://www.sfera-ai.com/,../12_Agency_Reports/W2-18-13.md
+W2-18-14,AILÁBIKA,Испания,Частично,Частично,8,9,1,12,14,2,0,1,1,https://ailabika.com/,../12_Agency_Reports/W2-18-14.md
+W2-18-15,Codin,Испания,Частично,Частично,10,19,9,6,8,2,1,1,0,https://codin.es/,../12_Agency_Reports/W2-18-15.md
+W2-18-16,Tailor Hub,Испания,Частично,Частично,11,25,14,4,5,1,0,1,1,https://tailor-hub.com/,../12_Agency_Reports/W2-18-16.md
+W2-19-01,Data4Prime,Италия,Частично,Частично,1,1,0,2,3,1,0,1,1,https://www.data4prime.com/,../12_Agency_Reports/W2-19-01.md
+W2-19-02,Liquid Agency,Италия,Частично,Частично,6,13,7,9,11,2,2,2,0,https://liquidagency.eu/,../12_Agency_Reports/W2-19-02.md
+W2-19-03,M-AI,Италия,Частично,Частично,4,4,0,4,5,1,0,1,1,https://m-ai.it/,../12_Agency_Reports/W2-19-03.md
+W2-19-04,URETECH,Италия,Частично,Частично,29,117,88,15,25,10,0,1,1,https://www.uretech.it/,../12_Agency_Reports/W2-19-04.md
+W2-19-05,AI Automation Italia,Италия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://www.aiautomationitalia.com/,../12_Agency_Reports/W2-19-05.md
+W2-19-06,Pasquali Informatica,Италия,Частично,Частично,16,17,1,10,12,2,0,1,1,https://www.pasqualinformatica.com/,../12_Agency_Reports/W2-19-06.md
+W2-19-07,Talea Consulting,Италия,Частично,Частично,21,76,55,0,0,0,0,1,1,https://www.taleaconsulting.it/,../12_Agency_Reports/W2-19-07.md
+W2-19-08,BizStudio,Италия,Частично,Частично,29,96,67,14,21,7,0,1,1,https://www.bizstudio.it/,../12_Agency_Reports/W2-19-08.md
+W2-19-09,PugliAI,Италия,Частично,Частично,18,31,13,17,21,4,0,1,1,https://www.pugliai.com/,../12_Agency_Reports/W2-19-09.md
+W2-19-10,Marco.Soft,Италия,Частично,Частично,1,1,0,4,4,0,0,1,1,https://www.marco-soft.com/,../12_Agency_Reports/W2-19-10.md
+W2-19-11,Gorilli,Италия,Частично,Частично,18,26,8,11,15,4,0,1,1,https://www.gorilli.io/,../12_Agency_Reports/W2-19-11.md
+W2-19-12,Castaldo Solutions,Италия,Частично,Частично,15,28,13,14,17,3,0,1,1,https://www.castaldosolutions.it/,../12_Agency_Reports/W2-19-12.md
+W2-19-13,Kode,Италия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://www.kode-solutions.it/,../12_Agency_Reports/W2-19-13.md
+W2-19-14,Undici Tech,Италия,Частично,Частично,12,13,1,9,11,2,0,1,1,https://undici.tech/,../12_Agency_Reports/W2-19-14.md
+W2-19-15,Syncronika,Италия,Частично,Частично,27,144,117,19,35,16,0,1,1,https://www.syncronika.it/,../12_Agency_Reports/W2-19-15.md
+W2-19-16,Vedrai,Италия,Частично,Частично,18,30,12,18,21,3,0,1,1,https://www.vedrai.com/,../12_Agency_Reports/W2-19-16.md
+W2-20-01,AiAdvisors,Польша,Частично,Частично,15,68,53,11,16,5,2,2,0,https://aiadvisors.pl/,../12_Agency_Reports/W2-20-01.md
+W2-20-02,BaseAI (TechnOVO),Польша,Частично,Частично,13,16,3,10,11,1,3,3,0,https://baseai.pl/,../12_Agency_Reports/W2-20-02.md
+W2-20-03,Automation House,Польша,Частично,Частично,10,22,12,8,9,1,3,3,0,https://automation.house/,../12_Agency_Reports/W2-20-03.md
+W2-20-04,Prospere AI,Польша,Частично,Частично,9,9,0,10,11,1,0,1,1,https://prospere.ai/,../12_Agency_Reports/W2-20-04.md
+W2-20-05,NoCodeWork,Польша,Частично,Частично,17,29,12,9,12,3,0,1,1,https://nocodework.io/,../12_Agency_Reports/W2-20-05.md
+W2-20-06,Agisona AI,Польша,Частично,Частично,6,6,0,5,5,0,0,1,1,https://agisona.pl/,../12_Agency_Reports/W2-20-06.md
+W2-20-07,EasyAutomate,Польша,Частично,Частично,11,55,44,11,16,5,0,1,1,https://easyautomate.pl/,../12_Agency_Reports/W2-20-07.md
+W2-20-08,FETCHER Solutions,Польша,Частично,Частично,12,17,5,12,17,5,0,1,1,https://fetchersolutions.pl/,../12_Agency_Reports/W2-20-08.md
+W2-20-09,Agencja No-Code.pl,Польша,Частично,Частично,2,2,0,4,4,0,0,1,1,https://no-code.pl/,../12_Agency_Reports/W2-20-09.md
+W2-20-10,Automaize,Польша,Частично,Частично,6,11,5,9,12,3,0,1,1,https://www.automaize.pl/,../12_Agency_Reports/W2-20-10.md
+W2-20-11,Talknbot,Польша,Частично,Частично,9,11,2,10,11,1,0,1,1,https://talknbot.pl/,../12_Agency_Reports/W2-20-11.md
+W2-20-12,INNOVIX,Польша,Частично,Частично,2,2,0,0,0,0,1,1,0,https://innovix.pl/,../12_Agency_Reports/W2-20-12.md
+W2-20-13,Prodaut,Польша,Частично,Частично,11,21,10,8,13,5,0,1,1,https://www.prodaut.pl/,../12_Agency_Reports/W2-20-13.md
+W2-20-14,Startup House,Польша,Частично,Частично,29,56,27,29,37,8,0,1,1,https://startup-house.com/,../12_Agency_Reports/W2-20-14.md
+W2-20-15,EMBIQ,Польша,Частично,Частично,30,150,120,15,21,6,0,1,1,https://embiq.com/,../12_Agency_Reports/W2-20-15.md
+W2-20-16,Develtio,Польша,Частично,Частично,19,31,12,14,18,4,0,1,1,https://develtio.com/,../12_Agency_Reports/W2-20-16.md
+W2-20-17,deepsense.ai,Польша,Частично,Частично,1,1,0,3,4,1,0,1,1,https://deepsense.ai/,../12_Agency_Reports/W2-20-17.md
+W2-21-01,Value Added Tech (VATECH),Чехия,Частично,Частично,6,6,0,13,13,0,0,1,1,https://vatech.io/,../12_Agency_Reports/W2-21-01.md
+W2-21-02,DigiTale (Plexima),Чехия,Частично,Частично,18,28,10,22,27,5,0,1,1,https://digitale.dev/,../12_Agency_Reports/W2-21-02.md
+W2-21-03,Buinsoft,Чехия,Частично,Частично,12,19,7,12,17,5,0,1,1,https://buinsoft.com/,../12_Agency_Reports/W2-21-03.md
+W2-21-04,flylight.ai,Чехия,Частично,Частично,1,1,0,2,3,1,0,1,1,https://flylight.ai/,../12_Agency_Reports/W2-21-04.md
+W2-21-05,Duck Agency,Чехия,Частично,Частично,5,5,0,8,9,1,0,1,1,https://duck-agency.com/,../12_Agency_Reports/W2-21-05.md
+W2-21-06,Inovaflow,Чехия,Частично,Частично,9,11,2,8,9,1,0,1,1,https://inovaflow.io/,../12_Agency_Reports/W2-21-06.md
+W2-21-07,AutomateHQ,Чехия,Частично,Частично,14,43,29,15,19,4,0,1,1,https://automatehq.eu/,../12_Agency_Reports/W2-21-07.md
+W2-21-08,Digital Agents,Чехия,Частично,Частично,1,1,0,2,3,1,0,1,1,https://digitalagents.cz/,../12_Agency_Reports/W2-21-08.md
+W2-21-09,IBOMEA,Чехия,Частично,Частично,5,5,0,12,12,0,0,1,1,https://ibomea.com/,../12_Agency_Reports/W2-21-09.md
+W2-21-10,Rag AI,Чехия,Частично,Частично,1,1,0,3,3,0,0,1,1,https://rag.ai/,../12_Agency_Reports/W2-21-10.md
+W2-21-11,NUWORA,Чехия,Частично,Частично,6,7,1,5,8,3,0,1,1,https://nuwora.cz/,../12_Agency_Reports/W2-21-11.md
+W2-21-12,nextap,Чехия,Частично,Частично,9,19,10,12,14,2,0,1,1,https://nextap.eu/,../12_Agency_Reports/W2-21-12.md
+W2-21-13,CGP Systems,Чехия,Недоступно,Недоступно,0,0,0,0,0,0,0,0,0,https://cgpsystems.cz/,../12_Agency_Reports/W2-21-13.md
+W2-21-14,Gauss Algorithmic,Чехия,Частично,Частично,22,48,26,24,34,10,0,1,1,https://gaussalgo.com/,../12_Agency_Reports/W2-21-14.md
+W2-21-15,Datamole,Чехия,Частично,Частично,12,13,1,15,18,3,0,1,1,https://datamole.ai/,../12_Agency_Reports/W2-21-15.md
+W2-22-01,ShichifukuTekx,ОАЭ (Дубай и Абу-Даби),Частично,Частично,33,61,28,33,37,4,3,3,0,https://shichifukutekx.ai/,../12_Agency_Reports/W2-22-01.md
+W2-22-02,Boardroom AI,ОАЭ (Дубай и Абу-Даби),Частично,Частично,29,98,69,28,41,13,0,1,1,https://boardroom-ai.ae/,../12_Agency_Reports/W2-22-02.md
+W2-22-03,Cloud Concept,ОАЭ (Дубай и Абу-Даби),Частично,Частично,22,38,16,16,23,7,0,1,1,https://cloudconceptgroup.com/,../12_Agency_Reports/W2-22-03.md
+W2-22-04,FI Digital,ОАЭ (Дубай и Абу-Даби),Частично,Частично,26,45,19,24,32,8,0,1,1,https://fidigital.ae/,../12_Agency_Reports/W2-22-04.md
+W2-22-05,APPSGATE,ОАЭ (Дубай и Абу-Даби),Частично,Частично,28,116,88,23,35,12,0,1,1,https://appsgate.ae/,../12_Agency_Reports/W2-22-05.md
+W2-22-06,Bridges Creatives,ОАЭ (Дубай и Абу-Даби),Частично,Частично,1,1,0,0,0,0,1,1,0,https://bridgesuae.com/,../12_Agency_Reports/W2-22-06.md
+W2-22-07,DBS Digital Hub,ОАЭ (Дубай и Абу-Даби),Частично,Частично,1,1,0,3,3,0,0,1,1,https://dbsdigitalhub.com/,../12_Agency_Reports/W2-22-07.md
+W2-22-08,Zainlee Technologies,ОАЭ (Дубай и Абу-Даби),Частично,Частично,27,37,10,17,22,5,0,1,1,https://zainlee.com/,../12_Agency_Reports/W2-22-08.md
+W2-22-09,NeuronUAE,ОАЭ (Дубай и Абу-Даби),Частично,Частично,19,23,4,25,29,4,0,1,1,https://neuronuae.com/,../12_Agency_Reports/W2-22-09.md
+W2-22-10,Agentic for Business,ОАЭ (Дубай и Абу-Даби),Частично,Частично,9,18,9,10,12,2,1,1,0,https://agenticforbusiness.com/,../12_Agency_Reports/W2-22-10.md
+W2-22-11,Exequte AI,ОАЭ (Дубай и Абу-Даби),Частично,Частично,16,18,2,13,17,4,0,1,1,https://exequte.ai/,../12_Agency_Reports/W2-22-11.md
+W2-22-12,Birbal AI,ОАЭ (Дубай и Абу-Даби),Частично,Частично,45,350,305,38,56,18,0,1,1,https://birbalai.com/,../12_Agency_Reports/W2-22-12.md
+W2-22-13,GridStudio,ОАЭ (Дубай и Абу-Даби),Частично,Частично,20,35,15,22,25,3,0,1,1,https://gridstudio.ai/,../12_Agency_Reports/W2-22-13.md
+W2-22-14,Soluvide,ОАЭ (Дубай и Абу-Даби),Недоступно,Частично,0,131,131,0,50,50,0,3,3,https://soluvide.com/,../12_Agency_Reports/W2-22-14.md
+W2-22-15,Digital Graphiks,ОАЭ (Дубай и Абу-Даби),Частично,Частично,21,79,58,15,25,10,0,1,1,https://digitalgraphiks.ae/,../12_Agency_Reports/W2-22-15.md

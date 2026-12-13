@@ -1,4 +1,6 @@
-# Local copies of full source bundles are restored from GitHub Releases.
+# JPEGs restored from the private release and local transfer scratch files.
+/sources/marketing/v1/**/*.jpg
+/sources/marketing/v2/**/*.jpg
 /local-archives/
 /.transfer/
 /_structura_review/

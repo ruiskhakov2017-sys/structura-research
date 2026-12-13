@@ -1,0 +1,62 @@
+{
+  "repository": "ruiskhakov2017-sys/structura-research",
+  "release": "research-2026-12-13",
+  "assets": [
+    {
+      "name": "screens-01.zip",
+      "size": 114168215,
+      "sha256": "71bf3072383bde079a4f580557d48b6a0f041191176444330d7cb3bd37d31aa2",
+      "images": 1056
+    },
+    {
+      "name": "screens-02.zip",
+      "size": 114183235,
+      "sha256": "cdc860b1ed7b38d9d037170f677903554fe67315f877cc8d847c829eb22d2fa1",
+      "images": 1073
+    },
+    {
+      "name": "screens-03.zip",
+      "size": 114218049,
+      "sha256": "8244ec407887a40c97316fd99fc20159daadb96afd83b562c74b81455332e670",
+      "images": 1155
+    },
+    {
+      "name": "screens-04.zip",
+      "size": 114235594,
+      "sha256": "4b0585730c1497d75274d4002e29b8078c80e99a45e56298781505c06adf69cd",
+      "images": 1126
+    },
+    {
+      "name": "screens-05.zip",
+      "size": 114196864,
+      "sha256": "74533ee75a87b0e9a9e68d9d3fb07d7a9225ddf14020deda20470b1da84373d0",
+      "images": 1148
+    },
+    {
+      "name": "screens-06.zip",
+      "size": 114181750,
+      "sha256": "c2af6146a2a91e0ba060e86b1265c55d7199fa6c818bb2e5bb503160b2545715",
+      "images": 1137
+    },
+    {
+      "name": "screens-07.zip",
+      "size": 114086851,
+      "sha256": "56c4f358742fde1a193b14048cc424bf94fdd34ae4ba27afdee0847b4e7513c0",
+      "images": 1111
+    },
+    {
+      "name": "screens-08.zip",
+      "size": 114214910,
+      "sha256": "a20653e4c32fff1bd6a0a44c1278fb3c56f97e7fc13941acfe45c02ace7712e4",
+      "images": 1184
+    },
+    {
+      "name": "screens-09.zip",
+      "size": 77361566,
+      "sha256": "9f5015443e0c594085c244898b04cbf2a86d07b9a9eb2657518e808c428531af",
+      "images": 761
+    }
+  ],
+  "files": 16903,
+  "unique": 9751
+}
